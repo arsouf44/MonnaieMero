@@ -1,0 +1,19 @@
+{
+  "n": 1512,
+  "king": "Childebert II",
+  "mint": "Cerilia",
+  "year": 575,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B01512",
+  "king_normalized": "Childebert II",
+  "notice": {
+    "n": 1512,
+    "texte": "CH..DIBIRTHYS RIX. Croix latine soudée sur un globe et -\naccostée des lettres RV, dans un grènetis. Trait simple au pourtour.\nR. MAVRINO. Personnage tenant une couronne ; dessous , A; à droite et\nà gauche de la tête, VI . Trait simple au pourtour.\nColl. de P. d'Amécourt.",
+    "tome": 1,
+    "page_pdf": 448,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "photographic_specimens": [],
+  "path": "catalogue\\Childebert_II\\Cerilia\\B01512"
+}

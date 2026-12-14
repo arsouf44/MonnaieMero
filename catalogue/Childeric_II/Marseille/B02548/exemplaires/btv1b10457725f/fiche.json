@@ -1,0 +1,22 @@
+{
+  "index": 42,
+  "roi": "Childéric II",
+  "atelier": "Marseille",
+  "belfort": [
+    2548
+  ],
+  "avers_lu": "CHILDER + ICVS R[…] ",
+  "revers_lu": "MASILIE CIVITAT[…] ",
+  "details": "Buste à droite, cheveux et rubans longs, croix au sommet du diadème ; pas de signe en sablier devant le visage ; croix latine, M/A, petits groupes de points, base et globe aplati ; deux grandes fissures.",
+  "controle": "Comparaison des deux types B2548 et B6258 : le champ devant le profil et le portrait correspondent à B2548. La référence précédente B6258 a été transférée à l’exemplaire qui porte réellement son signe distinctif.",
+  "prou": "1416",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457725f",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Childeric_II\\Marseille\\B02548\\exemplaires\\btv1b10457725f\\avers.jpg",
+    "catalogue\\Childeric_II\\Marseille\\B02548\\exemplaires\\btv1b10457725f\\revers.jpg"
+  ]
+}

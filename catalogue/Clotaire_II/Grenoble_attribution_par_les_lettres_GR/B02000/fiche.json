@@ -1,0 +1,30 @@
+{
+  "n": 2000,
+  "king": "Clotaire II",
+  "mint": "Grenoble, attribution par les lettres GR",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    10
+  ],
+  "id": "B02000",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 2000,
+    "transcription": {
+      "avers": "CLOLVYYH IV2U. Buste diadémé, à droite. Trait au pourtour.",
+      "revers": "Y LIONCIV2 MWOHE. Croix grecque sur un globe, accostée de GR, dans un grènetis. Trait simple au pourtour.",
+      "collections": "Cab. de France, orig. d'Amécourt, antea Dassy. Tiers de sou",
+      "bibliographie": "Prou, Inv., 21.",
+      "observations": "",
+      "texte": "CLOLVYYH IV2U. Buste diadémé, à droite. Trait au pourtour.\n\nY LIONCIV2 MWOHE. Croix grecque sur un globe, accostée de GR, dans un grènetis. Trait simple au pourtour.\n\nCab. de France, orig. d'Amécourt, antea Dassy. Tiers de sou\n\nProu, Inv., 21."
+    },
+    "texte": "CLOLVYYH IV2U. Buste diadémé, à droite. Trait au pourtour.\n\nY LIONCIV2 MWOHE. Croix grecque sur un globe, accostée de GR, dans un grènetis. Trait simple au pourtour.\n\nCab. de France, orig. d'Amécourt, antea Dassy. Tiers de sou\n\nProu, Inv., 21.",
+    "source": "Belfort, n° 2000 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Grenoble_attribution_par_les_lettres_GR\\B02000\\exemplaires\\btv1b104560994\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Grenoble_attribution_par_les_lettres_GR\\B02000"
+}

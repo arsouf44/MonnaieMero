@@ -1,0 +1,24 @@
+{
+  "index": 54,
+  "roi": "Caribert II",
+  "atelier": "Banassac",
+  "belfort": [
+    685
+  ],
+  "avers_lu": "NTARIBERTVS REX",
+  "revers_lu": "BANNIACIACO FIIT",
+  "details": "Début NT gravé avant ARIBERTVS ; tête à droite et diadème perlé, cou terminé par des perles ; absence de cercle séparateur autour du portrait ; calice surmonté d’une croix.",
+  "controle": "La graphie NTARIBERTVS et le cou perlé sont ceux de B685. B700, ancien candidat, est rejeté : sa croisette après CH et sa couronne végétale ne correspondent pas.",
+  "prou": "",
+  "niveau": "Correspondance avec la notice et la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104584011",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,20"
+  ],
+  "photos": [
+    "catalogue\\Caribert_II\\Banassac\\B00685\\exemplaires\\btv1b104584011\\avers.jpg",
+    "catalogue\\Caribert_II\\Banassac\\B00685\\exemplaires\\btv1b104584011\\revers.jpg"
+  ]
+}

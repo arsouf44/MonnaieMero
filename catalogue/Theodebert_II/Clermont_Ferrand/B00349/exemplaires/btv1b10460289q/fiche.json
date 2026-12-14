@@ -1,0 +1,24 @@
+{
+  "index": 70,
+  "roi": "Théodebert II",
+  "atelier": "Clermont-Ferrand",
+  "belfort": [
+    349
+  ],
+  "avers_lu": "THEODOBERTO RE[…] ",
+  "revers_lu": "MANILEOBO MONET[…] ; CIVIS/CIVIT, dernière lettre faible",
+  "details": "Buste à droite, grand œil en goutte et double bande du vêtement ; A/R séparés par un globule sur deux degrés ; R du champ surmonté d’un petit signe ; grandes lettres à l’exergue.",
+  "controle": "Lecture THEODOBERTO et signature MANILEOBO, portrait, double degré et AR/globule concordent avec B349. Comparé séparément au n°51 : titulature et buste différents, deux exemplaires conservés.",
+  "prou": "",
+  "niveau": "Correspondance de type ; fin de titulature partielle",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10460289q",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,30"
+  ],
+  "photos": [
+    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349\\exemplaires\\btv1b10460289q\\avers.jpg",
+    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349\\exemplaires\\btv1b10460289q\\revers.jpg"
+  ]
+}

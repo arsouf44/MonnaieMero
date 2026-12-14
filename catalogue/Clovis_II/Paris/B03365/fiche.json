@@ -1,0 +1,34 @@
+{
+  "n": 3365,
+  "king": "Clovis II",
+  "mint": "Paris",
+  "year": 639,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    65
+  ],
+  "id": "B03365",
+  "king_normalized": "Clovis II",
+  "notice": {
+    "n": 3365,
+    "transcription": {
+      "avers": "CHLODOVEVSREX. Buste diadémé, à droite.",
+      "revers": "PARISIVSINCIVE +. Croix latine ancrée, fichée sur un globe, accostée de ELI CI, Coll, Duhamel, à Etréchy.— Coll. de P. d'Amécourt, orig. Bucquet.",
+      "collections": "",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "CHLODOVEVSREX. Buste diadémé, à droite.\n\nPARISIVSINCIVE +. Croix latine ancrée, fichée sur un globe, accostée de ELI CI, Coll, Duhamel, à Etréchy.— Coll. de P. d'Amécourt, orig. Bucquet."
+    },
+    "texte": "CHLODOVEVSREX. Buste diadémé, à droite.\n\nPARISIVSINCIVE +. Croix latine ancrée, fichée sur un globe, accostée de ELI CI, Coll, Duhamel, à Etréchy.— Coll. de P. d'Amécourt, orig. Bucquet.",
+    "source": "Belfort, n° 3365 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clovis_II\\Paris\\B03365\\belfort\\face_1.png",
+    "catalogue\\Clovis_II\\Paris\\B03365\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clovis_II\\Paris\\B03365\\exemplaires\\btv1b10459762f\\README.md"
+  ],
+  "path": "catalogue\\Clovis_II\\Paris\\B03365"
+}

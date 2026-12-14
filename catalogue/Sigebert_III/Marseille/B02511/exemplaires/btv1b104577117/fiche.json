@@ -1,0 +1,22 @@
+{
+  "index": 31,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    2511
+  ],
+  "avers_lu": "SIGI[…]ERTVS",
+  "revers_lu": "R[…] ; autres signes périphériques effacés",
+  "details": "Monnaie percée au sommet du front ; trou au niveau du globe du revers ; buste à droite, col à deux longues bandes ; petit globule devant le visage ; croix à bras élargis et base fourchue entre M/A.",
+  "controle": "La gravure B2511 reproduit la perforation au sommet de la tête, le même petit globule, le portrait et la légende. C’est un contrôle de l’exemplaire, et pas seulement de son style. Ancien candidat B2510 rejeté.",
+  "prou": "1401",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104577117",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B02511\\exemplaires\\btv1b104577117\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B02511\\exemplaires\\btv1b104577117\\revers.jpg"
+  ]
+}

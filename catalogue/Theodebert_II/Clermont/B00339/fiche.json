@@ -1,0 +1,23 @@
+{
+  "n": 339,
+  "king": "Théodebert II",
+  "mint": "Clermont / Arvernum",
+  "year": 595,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B00339",
+  "king_normalized": "Théodebert II",
+  "notice": {
+    "n": 339,
+    "texte": "THIODODIRII . Buste à droite, orné d'un bandeau perlé .\nB. MANII: OBOII . Dans le champ, AR séparés par un globule ; à\nl'exergue, ΜΩΝΙ rétrograde .\nAR\nColl . Renault de Vaucouleurs .\nRobert, Monn. mérov . de la coll . Renault, p. 11 , pl . 1 , 3 .\nMANILEOBVS et ?\n1,30",
+    "tome": 1,
+    "page_pdf": 121,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_II\\Clermont\\B00339\\belfort\\face_1.png",
+    "catalogue\\Theodebert_II\\Clermont\\B00339\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_II\\Clermont\\B00339"
+}

@@ -1,0 +1,16 @@
+{
+  "n": 2899,
+  "king": "Théodebert II",
+  "mint": "Metz",
+  "year": 595,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B02899",
+  "king_normalized": "Théodebert II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Theodebert_II\\Metz\\B02899\\belfort\\face_1.png",
+    "catalogue\\Theodebert_II\\Metz\\B02899\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_II\\Metz\\B02899"
+}

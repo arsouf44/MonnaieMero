@@ -1,0 +1,24 @@
+{
+  "index": 40,
+  "roi": "Childéric II",
+  "atelier": "Marseille",
+  "belfort": [
+    2547
+  ],
+  "avers_lu": "CHILDERICVS REX ; E et R de forme anguleuse",
+  "revers_lu": "[…]CIVIT[…] ; début et champ partiellement masqués",
+  "details": "Buste à mi-corps à droite ; croix au-dessus de la tête ; globe crucigère devant le visage ; manteau aux longs plis ; bande d’une ancienne réparation ou monture masquant verticalement le revers ; M visible à gauche de la croix.",
+  "controle": "Portrait à mi-corps et globe crucigère concordent avec B2547. Le numéro B2747 imprimé dans la ligne Prou1414 du catalogue moderne est incompatible : B2747 est un autre type. La référence retenue est contrôlée sur le Belfort lui-même.",
+  "prou": "1414",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457723j",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "3,40"
+  ],
+  "photos": [
+    "catalogue\\Childeric_II\\Marseille\\B02547\\exemplaires\\btv1b10457723j\\avers.jpg",
+    "catalogue\\Childeric_II\\Marseille\\B02547\\exemplaires\\btv1b10457723j\\revers.jpg"
+  ]
+}

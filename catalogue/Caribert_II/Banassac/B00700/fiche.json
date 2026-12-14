@@ -1,0 +1,28 @@
+{
+  "n": 700,
+  "king": "Caribert II",
+  "mint": "Banassac",
+  "year": 629,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    53
+  ],
+  "id": "B00700",
+  "king_normalized": "Caribert II",
+  "notice": {
+    "n": 700,
+    "texte": "CH + ARIBERTVS REX. Tête diadémée, à droite ; cou à tranche\nperlée; couronne de feuillage au pourtour.\nB. BANNACIACO FIIT . Calice à deux anses surmonté d'une croix. Filet\ncirculaire entre la tête et la légende. Guirlande de feuillage au pourtour.\nCab. de France, 1 , 20. -Coll. de P. d'Amécourt, orig. Gouaux de Vaux.\nRobert, loc. cit. , pl. x, 3. - D'Amécourt et de Moré, p. 73 , pl. III , 20.\nT. des. 1,25",
+    "tome": 1,
+    "page_pdf": 221,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Caribert_II\\Banassac\\B00700\\belfort\\face_1.png",
+    "catalogue\\Caribert_II\\Banassac\\B00700\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Caribert_II\\Banassac\\B00700\\exemplaires\\btv1b10458400k\\README.md"
+  ],
+  "path": "catalogue\\Caribert_II\\Banassac\\B00700"
+}

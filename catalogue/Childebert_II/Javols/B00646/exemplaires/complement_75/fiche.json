@@ -1,0 +1,26 @@
+{
+  "index": 75,
+  "roi": "Childebert II",
+  "atelier": "Javols / Gabales",
+  "belfort": [
+    646
+  ],
+  "niveau": "Correspondance de type et notice professionnelle",
+  "avers_lu": "GA BALO RM ; graphies et ligatures déformées",
+  "revers_lu": "HILDE[…] ; lecture HILDEBERTI retenue par la notice",
+  "details": "Buste très haut et géométrique à droite ; calice à deux anses au revers, surmonté d’une croix ; lettres périphériques inégalement frappées. Deux faces fournies par le demandeur dans la demande initiale.",
+  "controle": "Buste exceptionnel et calice royal confrontés aux deux gravures B646 et à la notice Phidias du lot120. Le nom royal figure au revers. Il s’agit du complément professionnel expressément fourni par le demandeur, distinct des acquisitions institutionnelles sur Wikipédia.",
+  "source_image": "Phidias, lot120 ; photographies fournies par le demandeur",
+  "url": "https://www.phidias-paris.fr/lot/186469/35956280-javols-lozere-childebert-ii-575-595-ga-balo-rm-buste-a",
+  "face_paths": [
+    "work/refonte/photos_finales/Phidias_B00646_A.jpg",
+    "work/refonte/photos_finales/Phidias_B00646_R.jpg"
+  ],
+  "source_url": "https://www.phidias-paris.fr/lot/186469/35956280-javols-lozere-childebert-ii-575-595-ga-balo-rm-buste-a",
+  "poids_g": 1.4,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Childebert_II\\Javols\\B00646\\exemplaires\\complement_75\\avers.jpg",
+    "catalogue\\Childebert_II\\Javols\\B00646\\exemplaires\\complement_75\\revers.jpg"
+  ]
+}

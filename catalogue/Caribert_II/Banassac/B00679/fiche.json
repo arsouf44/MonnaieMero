@@ -1,0 +1,34 @@
+{
+  "n": 679,
+  "king": "Caribert II",
+  "mint": "Banassac",
+  "year": 629,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    57
+  ],
+  "id": "B00679",
+  "king_normalized": "Caribert II",
+  "notice": {
+    "n": 679,
+    "transcription": {
+      "avers": ":LEVCDGIS MONETA. Buste diadémé, à droite.",
+      "revers": "CHARIBCRTVS RE. Calice surmonté d’une croix.",
+      "collections": "Cabinet de France. Tiers de sou : 1,13 g.",
+      "bibliographie": "",
+      "observations": "",
+      "texte": ":LEVCDGIS MONETA. Buste diadémé, à droite.\n\nCHARIBCRTVS RE. Calice surmonté d’une croix.\n\nCabinet de France. Tiers de sou : 1,13 g."
+    },
+    "texte": ":LEVCDGIS MONETA. Buste diadémé, à droite.\n\nCHARIBCRTVS RE. Calice surmonté d’une croix.\n\nCabinet de France. Tiers de sou : 1,13 g.",
+    "source": "Belfort, n° 679 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Caribert_II\\Banassac\\B00679\\belfort\\face_1.png",
+    "catalogue\\Caribert_II\\Banassac\\B00679\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Caribert_II\\Banassac\\B00679\\exemplaires\\btv1b10458404c\\README.md"
+  ],
+  "path": "catalogue\\Caribert_II\\Banassac\\B00679"
+}

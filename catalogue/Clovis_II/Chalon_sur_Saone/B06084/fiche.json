@@ -1,0 +1,16 @@
+{
+  "n": 6084,
+  "king": "Clovis II",
+  "mint": "Chalon-sur-Saône",
+  "year": 639,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B06084",
+  "king_normalized": "Clovis II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Clovis_II\\Chalon_sur_Saone\\B06084\\belfort\\face_1.png",
+    "catalogue\\Clovis_II\\Chalon_sur_Saone\\B06084\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clovis_II\\Chalon_sur_Saone\\B06084"
+}

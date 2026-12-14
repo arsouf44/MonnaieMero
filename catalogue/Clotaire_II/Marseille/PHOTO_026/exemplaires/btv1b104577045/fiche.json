@@ -1,0 +1,24 @@
+{
+  "index": 26,
+  "roi": "Clotaire II",
+  "atelier": "Marseille",
+  "belfort": [],
+  "avers_lu": "CHLOTARIVS […]",
+  "revers_lu": "[…]GIVS […] ; lecture développée incertaine",
+  "details": "Profil à droite sur long cou ; portrait couronné de perles, vêtement effacé ; croix fourchue sur une base au-dessus d’un globe ; M/A et marques sous les lettres ; cassure à droite du flan.",
+  "controle": "La comparaison ne permet pas de valider B2489 comme référence exacte ; le catalogue Prou1391 lui-même porte B2489 avec un point d’interrogation. Ce doute est conservé et aucune légende illisible n’est complétée comme certaine.",
+  "prou": "1391 : rapprochement",
+  "niveau": "Roi établi ; référence exacte à résoudre",
+  "rapprochement": [
+    2489
+  ],
+  "selection": false,
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104577045",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Clotaire_II\\Marseille\\PHOTO_026\\exemplaires\\btv1b104577045\\avers.jpg",
+    "catalogue\\Clotaire_II\\Marseille\\PHOTO_026\\exemplaires\\btv1b104577045\\revers.jpg"
+  ]
+}

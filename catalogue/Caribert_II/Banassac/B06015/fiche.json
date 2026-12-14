@@ -1,0 +1,16 @@
+{
+  "n": 6015,
+  "king": "Charibert II",
+  "mint": "Banassac",
+  "year": 629,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B06015",
+  "king_normalized": "Caribert II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Caribert_II\\Banassac\\B06015\\belfort\\face_1.png",
+    "catalogue\\Caribert_II\\Banassac\\B06015\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Caribert_II\\Banassac\\B06015"
+}

@@ -1,0 +1,21 @@
+{
+  "n": 4610,
+  "king": "Clotaire II",
+  "mint": "Uzès",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    59
+  ],
+  "id": "B04610",
+  "king_normalized": "Clotaire II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Clotaire_II\\Uzes\\B04610\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Uzes\\B04610\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Uzes\\B04610\\exemplaires\\btv1b10458847w\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Uzes\\B04610"
+}

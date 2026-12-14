@@ -1,0 +1,27 @@
+{
+  "n": 1123,
+  "king": "Clotaire II",
+  "mint": "Chalon-sur-Saône",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    14
+  ],
+  "id": "B01123",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 1123,
+    "texte": "CHLOTHARIVS rex ( 511-561) .\nCAVILLO NNOFIT (rétrograde). Buste à droite. Diadème se\ndivisant en deux branches au sommet de la tête et à l'arrière . Le manteau,",
+    "tome": 1,
+    "page_pdf": 343,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01123\\belfort\\face_1.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01123\\exemplaires\\btv1b10456690c\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01123"
+}

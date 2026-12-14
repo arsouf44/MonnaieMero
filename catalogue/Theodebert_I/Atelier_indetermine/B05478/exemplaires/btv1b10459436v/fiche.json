@@ -1,0 +1,28 @@
+{
+  "index": 60,
+  "roi": "Théodebert Ier",
+  "atelier": "Atelier indéterminé ; anciennes attributions à Laon ou Lyon discutées",
+  "belfort": [
+    5478
+  ],
+  "avers_lu": "DN THEDEBERTVS D",
+  "revers_lu": "VICTORIA […] ; exergue incomplet",
+  "details": "Profil à droite, très grande croix sur la poitrine ; diadème à deux rubans perlés ; Victoire à droite tenant une couronne, sans monogramme urbain net dans le champ.",
+  "controle": "Titulature DN THEDEBERTVS D, croix pectorale et Victoire concordent avec B5478, rapproché de B2292/2295 dans les catalogues. B362 est rejeté : ni nom de Dagobert ni revers à croix entre AR.",
+  "prou": "",
+  "niveau": "Correspondance de type ; atelier non établi",
+  "equivalences_discutees": [
+    2292,
+    2295
+  ],
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10459436v",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,50"
+  ],
+  "photos": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05478\\exemplaires\\btv1b10459436v\\avers.jpg",
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05478\\exemplaires\\btv1b10459436v\\revers.jpg"
+  ]
+}

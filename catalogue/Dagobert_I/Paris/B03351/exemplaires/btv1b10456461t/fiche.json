@@ -1,0 +1,24 @@
+{
+  "index": 12,
+  "roi": "Dagobert Ier",
+  "atelier": "Paris",
+  "belfort": [
+    3351
+  ],
+  "avers_lu": "PARISIVS […] CIVE FIT",
+  "revers_lu": "DACOBERTHVS R[…] ; ELI–GI dans le champ",
+  "details": "Buste à droite, diadème très perlé, gros œil ; croix longue surmontée d’un oméga renversé, ELI à gauche et GI à droite.",
+  "controle": "La notice Kind/Prou685 contient le lien exact vers cet identifiant Gallica. Lecture PARISIVS et DACOBERTHVS, signature ELI/GI et gravure B3351 concordent.",
+  "prou": "685",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10456461t",
+  "poids_g": 1.35,
+  "poids_historiques_belfort_g": [
+    "1,35"
+  ],
+  "photos": [
+    "catalogue\\Dagobert_I\\Paris\\B03351\\exemplaires\\btv1b10456461t\\avers.jpg",
+    "catalogue\\Dagobert_I\\Paris\\B03351\\exemplaires\\btv1b10456461t\\revers.jpg"
+  ]
+}

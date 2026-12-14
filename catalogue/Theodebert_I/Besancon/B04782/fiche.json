@@ -1,0 +1,16 @@
+{
+  "n": 4782,
+  "king": "Théodebert Ier",
+  "mint": "Besançon",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B04782",
+  "king_normalized": "Théodebert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Theodebert_I\\Besancon\\B04782\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Besancon\\B04782\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_I\\Besancon\\B04782"
+}

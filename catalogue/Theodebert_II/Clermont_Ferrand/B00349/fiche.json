@@ -1,0 +1,34 @@
+{
+  "n": 349,
+  "king": "Théodebert II",
+  "mint": "Clermont-Ferrand",
+  "year": 595,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    70
+  ],
+  "id": "B00349",
+  "king_normalized": "Théodebert II",
+  "notice": {
+    "n": 349,
+    "transcription": {
+      "avers": "THEODOBERTO RE. Buste diadémé à droite.",
+      "revers": "MANILEOBO MONET. AR séparés par un globule, sur un degré échelonné, À l’exergue, CIVIS.",
+      "collections": "Cab. de France, Tiers de sou 1,30 Mader, I, 2. — Liste Cartier, 579.",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "THEODOBERTO RE. Buste diadémé à droite.\n\nMANILEOBO MONET. AR séparés par un globule, sur un degré échelonné, À l’exergue, CIVIS.\n\nCab. de France, Tiers de sou 1,30 Mader, I, 2. — Liste Cartier, 579."
+    },
+    "texte": "THEODOBERTO RE. Buste diadémé à droite.\n\nMANILEOBO MONET. AR séparés par un globule, sur un degré échelonné, À l’exergue, CIVIS.\n\nCab. de France, Tiers de sou 1,30 Mader, I, 2. — Liste Cartier, 579.",
+    "source": "Belfort, n° 349 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349\\belfort\\face_1.png",
+    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349\\exemplaires\\btv1b10460289q\\README.md"
+  ],
+  "path": "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349"
+}

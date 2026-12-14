@@ -1,0 +1,24 @@
+{
+  "index": 25,
+  "roi": "Clotaire II",
+  "atelier": "Marseille",
+  "belfort": [
+    6248
+  ],
+  "avers_lu": "CHLOTARI[…]S",
+  "revers_lu": "ELIGIVS MONETA, plusieurs lettres affaiblies",
+  "details": "Profil à droite ; vêtements très peu visibles, diadème de grosses perles ; croix pattée avec base fourchue au-dessus d’un globe ; M/A ; marques en V et traits sous les lettres.",
+  "controle": "Le couple nom royal/signature d’Eligius, le portrait et le revers correspondent au type B6248/Prou1390. L’ordre des deux petits dessins de Belfort est inversé par rapport à l’ordre avers/revers de la photographie.",
+  "prou": "1390",
+  "niveau": "Correspondance de type",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457703q",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,12"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_II\\Marseille\\B06248\\exemplaires\\btv1b10457703q\\avers.jpg",
+    "catalogue\\Clotaire_II\\Marseille\\B06248\\exemplaires\\btv1b10457703q\\revers.jpg"
+  ]
+}

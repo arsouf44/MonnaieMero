@@ -1,0 +1,16 @@
+{
+  "n": 3070,
+  "king": "Théodebert Ier",
+  "mint": "Mouzon",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B03070",
+  "king_normalized": "Théodebert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Theodebert_I\\Mouzon\\B03070\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Mouzon\\B03070\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_I\\Mouzon\\B03070"
+}

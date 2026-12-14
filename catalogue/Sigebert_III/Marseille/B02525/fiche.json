@@ -1,0 +1,34 @@
+{
+  "n": 2525,
+  "king": "Sigebert III",
+  "mint": "Marseille",
+  "year": 634,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    35
+  ],
+  "id": "B02525",
+  "king_normalized": "Sigebert III",
+  "notice": {
+    "n": 2525,
+    "transcription": {
+      "avers": "SELERTVS. Buste diadémé, à droite ; manteau décoré d’ornements horizontaux ; devant le profil, R.",
+      "revers": "VICTOR... Croix latine fourchée, soudée sur un degré fourché, fichée sur un globe, accostée de MA et du chiffre VII. Trait au. pourtour.",
+      "collections": "Coll. Fillon. Tiers de sou 21 grains",
+      "bibliographie": "Fillon, R. N. 1845, p.346, pl. XVUX, 1.",
+      "observations": "",
+      "texte": "SELERTVS. Buste diadémé, à droite ; manteau décoré d’ornements horizontaux ; devant le profil, R.\n\nVICTOR... Croix latine fourchée, soudée sur un degré fourché, fichée sur un globe, accostée de MA et du chiffre VII. Trait au. pourtour.\n\nColl. Fillon. Tiers de sou 21 grains\n\nFillon, R. N. 1845, p.346, pl. XVUX, 1."
+    },
+    "texte": "SELERTVS. Buste diadémé, à droite ; manteau décoré d’ornements horizontaux ; devant le profil, R.\n\nVICTOR... Croix latine fourchée, soudée sur un degré fourché, fichée sur un globe, accostée de MA et du chiffre VII. Trait au. pourtour.\n\nColl. Fillon. Tiers de sou 21 grains\n\nFillon, R. N. 1845, p.346, pl. XVUX, 1.",
+    "source": "Belfort, n° 2525 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Sigebert_III\\Marseille\\B02525\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Marseille\\B02525\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Sigebert_III\\Marseille\\B02525\\exemplaires\\btv1b10457716g\\README.md"
+  ],
+  "path": "catalogue\\Sigebert_III\\Marseille\\B02525"
+}

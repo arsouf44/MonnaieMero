@@ -1,0 +1,22 @@
+{
+  "index": 69,
+  "roi": "Childéric II",
+  "atelier": "Tours",
+  "belfort": [
+    6463
+  ],
+  "avers_lu": "TVRONVS CIVI ; graphies déformées",
+  "revers_lu": "CHILDERICO REGE",
+  "details": "Argent ; tête à droite, diadème et cheveux en traits parallèles ; revers à objet quadrillé sur une base en X, deux globules au sommet et bandeau horizontal.",
+  "controle": "Le nom CHILDERICO REGE, TVRONVS et l’objet quadrillé correspondent au type B6463. Belfort le jugeait « très suspect » d’après un dessin seulement : cette réserve historique est conservée. La photographie et le nom de domaine ne suffisent pas, à eux seuls, à délivrer un certificat d’authenticité.",
+  "prou": "",
+  "niveau": "Type et roi identifiés ; réserve historique de Belfort à conserver",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10459904m",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Childeric_II\\Tours\\B06463\\exemplaires\\btv1b10459904m\\avers.jpg",
+    "catalogue\\Childeric_II\\Tours\\B06463\\exemplaires\\btv1b10459904m\\revers.jpg"
+  ]
+}

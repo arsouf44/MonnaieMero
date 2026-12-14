@@ -1,0 +1,16 @@
+{
+  "n": 6247,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B06247",
+  "king_normalized": "Clotaire II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B06247\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B06247\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B06247"
+}

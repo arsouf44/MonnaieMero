@@ -1,0 +1,36 @@
+{
+  "n": 683,
+  "king": "Caribert II",
+  "mint": "Banassac",
+  "year": 629,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    55,
+    64
+  ],
+  "id": "B00683",
+  "king_normalized": "Caribert II",
+  "notice": {
+    "n": 683,
+    "transcription": {
+      "avers": "+ CHARIBERTVS REX. Tête diadémée, à droite; calotte et bouton occipital. Filet circulaire simple entre la tête et la légende; couronne de feuillage au pourtour.",
+      "revers": "BANNIACIACO FIIT. Calice à deux anses surmonté d’une croix, comme au n° 680.",
+      "collections": "Cab. de France.",
+      "bibliographie": "D'Amécourt et de Moré, p. 68, pl. 111, 7.",
+      "observations": "",
+      "texte": "+ CHARIBERTVS REX. Tête diadémée, à droite; calotte et bouton occipital. Filet circulaire simple entre la tête et la légende; couronne de feuillage au pourtour.\n\nBANNIACIACO FIIT. Calice à deux anses surmonté d’une croix, comme au n° 680.\n\nCab. de France.\n\nD'Amécourt et de Moré, p. 68, pl. 111, 7."
+    },
+    "texte": "+ CHARIBERTVS REX. Tête diadémée, à droite; calotte et bouton occipital. Filet circulaire simple entre la tête et la légende; couronne de feuillage au pourtour.\n\nBANNIACIACO FIIT. Calice à deux anses surmonté d’une croix, comme au n° 680.\n\nCab. de France.\n\nD'Amécourt et de Moré, p. 68, pl. 111, 7.",
+    "source": "Belfort, n° 683 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Caribert_II\\Banassac\\B00683\\belfort\\face_1.png",
+    "catalogue\\Caribert_II\\Banassac\\B00683\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Caribert_II\\Banassac\\B00683\\exemplaires\\btv1b10458402g\\README.md",
+    "catalogue\\Caribert_II\\Banassac\\B00683\\exemplaires\\btv1b10459704v\\README.md"
+  ],
+  "path": "catalogue\\Caribert_II\\Banassac\\B00683"
+}

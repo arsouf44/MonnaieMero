@@ -1,0 +1,22 @@
+{
+  "index": 47,
+  "roi": "Childebert l’Adopté",
+  "atelier": "Marseille",
+  "belfort": [
+    2574
+  ],
+  "avers_lu": "MASILIA",
+  "revers_lu": "[…]HILDEBERTVS […] +",
+  "details": "Profil à droite ; petit V globulé devant la bouche, diadème perlé et vêtement à trois franges ; croix large, M/A, quatre petits points à gauche et deux à droite ; globe ovale aplati.",
+  "controle": "Le globe aplati, les marques pondérales et le portrait concordent avec B2574/Prou1422. Second type distinct de B2571, conservé séparément.",
+  "prou": "1422",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457734d",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02574\\exemplaires\\btv1b10457734d\\avers.jpg",
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02574\\exemplaires\\btv1b10457734d\\revers.jpg"
+  ]
+}

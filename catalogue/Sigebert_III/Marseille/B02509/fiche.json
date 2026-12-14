@@ -1,0 +1,16 @@
+{
+  "n": 2509,
+  "king": "Sigebert III (II chez Belfort)",
+  "mint": "Marseille",
+  "year": 634,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B02509",
+  "king_normalized": "Sigebert III",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Sigebert_III\\Marseille\\B02509\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Marseille\\B02509\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Sigebert_III\\Marseille\\B02509"
+}

@@ -1,0 +1,16 @@
+{
+  "n": 2505,
+  "king": "Charibert II (attribution Belfort)",
+  "mint": "Marseille",
+  "year": 629,
+  "status": "Attribution ancienne à vérifier",
+  "id": "B02505",
+  "king_normalized": "Caribert II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Caribert_II\\Marseille\\B02505\\belfort\\face_1.png",
+    "catalogue\\Caribert_II\\Marseille\\B02505\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Caribert_II\\Marseille\\B02505"
+}

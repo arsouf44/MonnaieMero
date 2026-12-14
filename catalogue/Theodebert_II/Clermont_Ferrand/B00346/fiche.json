@@ -1,0 +1,34 @@
+{
+  "n": 346,
+  "king": "Théodebert II",
+  "mint": "Clermont-Ferrand",
+  "year": 595,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    51
+  ],
+  "id": "B00346",
+  "king_normalized": "Théodebert II",
+  "notice": {
+    "n": 346,
+    "transcription": {
+      "avers": "D THEODEBERTVS REX. Buste diadémé, à droite.",
+      "revers": "MANILEOBO MONITARIVS. AR séparés par un globule, sur un double trait échelonné. Sous le trait, CIVIS.",
+      "collections": "Cabinet de France.",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "D THEODEBERTVS REX. Buste diadémé, à droite.\n\nMANILEOBO MONITARIVS. AR séparés par un globule, sur un double trait échelonné. Sous le trait, CIVIS.\n\nCabinet de France."
+    },
+    "texte": "D THEODEBERTVS REX. Buste diadémé, à droite.\n\nMANILEOBO MONITARIVS. AR séparés par un globule, sur un double trait échelonné. Sous le trait, CIVIS.\n\nCabinet de France.",
+    "source": "Belfort, n° 346 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00346\\belfort\\face_1.png",
+    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00346\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00346\\exemplaires\\btv1b10458039b\\README.md"
+  ],
+  "path": "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00346"
+}

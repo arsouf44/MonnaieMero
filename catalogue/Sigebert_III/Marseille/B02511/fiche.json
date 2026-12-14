@@ -1,0 +1,34 @@
+{
+  "n": 2511,
+  "king": "Sigebert III",
+  "mint": "Marseille",
+  "year": 634,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    31
+  ],
+  "id": "B02511",
+  "king_normalized": "Sigebert III",
+  "notice": {
+    "n": 2511,
+    "transcription": {
+      "avers": "SIGITERTVE. Buste diadémé, à droite; devant le profil, un globule.",
+      "revers": "......NVeMA..... Croix latine soudée sur une base, au-dessus d’un globe, accostée de MA et du chiffre XXI, dans un grènetis.",
+      "collections": "Cab. de France. Sol d'or",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "SIGITERTVE. Buste diadémé, à droite; devant le profil, un globule.\n\n......NVeMA..... Croix latine soudée sur une base, au-dessus d’un globe, accostée de MA et du chiffre XXI, dans un grènetis.\n\nCab. de France. Sol d'or"
+    },
+    "texte": "SIGITERTVE. Buste diadémé, à droite; devant le profil, un globule.\n\n......NVeMA..... Croix latine soudée sur une base, au-dessus d’un globe, accostée de MA et du chiffre XXI, dans un grènetis.\n\nCab. de France. Sol d'or",
+    "source": "Belfort, n° 2511 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Sigebert_III\\Marseille\\B02511\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Marseille\\B02511\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Sigebert_III\\Marseille\\B02511\\exemplaires\\btv1b104577117\\README.md"
+  ],
+  "path": "catalogue\\Sigebert_III\\Marseille\\B02511"
+}

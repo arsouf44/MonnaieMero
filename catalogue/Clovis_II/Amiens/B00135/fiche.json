@@ -1,0 +1,23 @@
+{
+  "n": 135,
+  "king": "Clovis II",
+  "mint": "Amiens",
+  "year": 639,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B00135",
+  "king_normalized": "Clovis II",
+  "notice": {
+    "n": 135,
+    "texte": "T. de s . 1,30\nSIGCHRAMNO M. Buste diadémé, à droite. Le diadème se ter￾mine en arrière par deux longs lemnisques flottants ; l'un va jusqu'à\nl'extrême bord de la légende qu'il coupe entre les lettres Cet H; l'autre\ntombe derrière le cou.\nB. + AMBIANIS CLODOVIV2. Croix latine supportant un oméga ren￾versé , accostée de R EX, haussée sur un globe au dessus de la croisette\ninitiale .\n2\nREX\nColl T. des. . de P. d'Amécourt. Orig. Coll. X, à Amiens.",
+    "tome": 1,
+    "page_pdf": 62,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Clovis_II\\Amiens\\B00135\\belfort\\face_1.png",
+    "catalogue\\Clovis_II\\Amiens\\B00135\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clovis_II\\Amiens\\B00135"
+}

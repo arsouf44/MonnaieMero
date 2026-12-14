@@ -1,0 +1,25 @@
+{
+  "index": 39,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    2528,
+    2529
+  ],
+  "avers_lu": "MASILIA",
+  "revers_lu": "SIGIBERTVS RIX",
+  "details": "Profil à droite ; couronne perlée ouverte avec deux rubans et gros globule devant le visage ; manteau à franges perlées ; croix entre M/A, trois globules à chaque extrémité, base et globe.",
+  "controle": "L’ornement exceptionnel devant le visage et les neuf globules autour des bras de la croix identifient le type B2528=2529/Prou1412. La gravure B2528 est le modèle principal ; B2529 est une variété de module, non une seconde photographie du même objet.",
+  "prou": "1412",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104577223",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "3,80"
+  ],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B02528\\exemplaires\\btv1b104577223\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B02528\\exemplaires\\btv1b104577223\\revers.jpg"
+  ]
+}

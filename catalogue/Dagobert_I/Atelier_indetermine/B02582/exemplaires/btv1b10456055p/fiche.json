@@ -1,0 +1,25 @@
+{
+  "index": 1,
+  "roi": "Dagobert Ier",
+  "atelier": "Indéterminé ; ancien rapprochement avec Marseille",
+  "belfort": [
+    2582,
+    924
+  ],
+  "niveau": "Correspondance avec la gravure",
+  "avers_lu": "DAGOBERTHVS RI+",
+  "revers_lu": "[…]NITARIOS[…] ; suite périphérique de lecture incertaine",
+  "details": "Buste à GAUCHE, cheveux en mèches parallèles, diadème perlé ; croix latine sur une hampe, M arrondi et A dans le champ ; grènetis. Ne pas confondre le nom DAGOBERTHVS avec THEODEBERTVS.",
+  "controle": "La direction du buste, la terminaison RI+, la graphie du M et la gravure B2582 concordent. Le catalogue Kind/Prou63 confirme la légende royale et donne B924=2582.",
+  "prou": "63",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10456055p",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,40"
+  ],
+  "photos": [
+    "catalogue\\Dagobert_I\\Atelier_indetermine\\B02582\\exemplaires\\btv1b10456055p\\avers.jpg",
+    "catalogue\\Dagobert_I\\Atelier_indetermine\\B02582\\exemplaires\\btv1b10456055p\\revers.jpg"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "n": 2468,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    22
+  ],
+  "id": "B02468",
+  "king_normalized": "Clotaire II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B02468\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B02468\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Marseille\\B02468\\exemplaires\\btv1b10457695z\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B02468"
+}

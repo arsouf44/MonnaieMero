@@ -1,0 +1,16 @@
+{
+  "n": 2996,
+  "king": "Théodebert Ier",
+  "mint": "Mayence / Mogunciacum",
+  "year": 534,
+  "status": "Attribution historique du Belfort ; à distinguer d’une réattribution moderne",
+  "id": "B02996",
+  "king_normalized": "Théodebert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Theodebert_I\\Mayence\\B02996\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Mayence\\B02996\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_I\\Mayence\\B02996"
+}

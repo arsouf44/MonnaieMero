@@ -1,0 +1,24 @@
+{
+  "index": 48,
+  "roi": "Childebert l’Adopté",
+  "atelier": "Marseille",
+  "belfort": [
+    2570
+  ],
+  "avers_lu": "MA[…]ILIA",
+  "revers_lu": "+ HILDEBERTVS […]",
+  "details": "Monnaie cassée et réparée ; grosse lacune sous le buste ; symbole en fleur ou T globulé devant le profil ; petite croix latine entre M/A ; globe et grènetis ; une partie de la croix est masquée par la réparation.",
+  "controle": "La lacune, la réparation, le symbole floral et la légende correspondent à B2570/Prou1423. Les morceaux visibles appartiennent au même exemplaire : aucune restauration graphique n’est créée.",
+  "prou": "1423",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457735v",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "0,98"
+  ],
+  "photos": [
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02570\\exemplaires\\btv1b10457735v\\avers.jpg",
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02570\\exemplaires\\btv1b10457735v\\revers.jpg"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "n": 5461,
+  "king": "Clotaire Ier",
+  "mint": "Indéterminé",
+  "year": 511,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    3
+  ],
+  "id": "B05461",
+  "king_normalized": "Clotaire I",
+  "notice": {
+    "n": 5461,
+    "transcription": {
+      "avers": "INAI:ATAIIVI. Buste diadémé, à droite.",
+      "revers": "DN CHLO THAN ARIVI RIX. En cinq lignes dans le champ. Guirlande de feuillage au pourtour.",
+      "collections": "Cab. de France. Denier 0,55",
+      "bibliographie": "Prou, Catalogue des monnaies mérovingiennes, n° 37, pl. I, 13.",
+      "observations": "",
+      "texte": "INAI:ATAIIVI. Buste diadémé, à droite.\n\nDN CHLO THAN ARIVI RIX. En cinq lignes dans le champ. Guirlande de feuillage au pourtour.\n\nCab. de France. Denier 0,55\n\nProu, Catalogue des monnaies mérovingiennes, n° 37, pl. I, 13."
+    },
+    "texte": "INAI:ATAIIVI. Buste diadémé, à droite.\n\nDN CHLO THAN ARIVI RIX. En cinq lignes dans le champ. Guirlande de feuillage au pourtour.\n\nCab. de France. Denier 0,55\n\nProu, Catalogue des monnaies mérovingiennes, n° 37, pl. I, 13.",
+    "source": "Belfort, n° 5461 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "photographic_specimens": [
+    "catalogue\\Clotaire_I\\Atelier_indetermine\\B05461\\exemplaires\\btv1b10456066j\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_I\\Atelier_indetermine\\B05461"
+}

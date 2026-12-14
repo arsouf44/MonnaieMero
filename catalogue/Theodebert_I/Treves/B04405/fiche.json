@@ -1,0 +1,16 @@
+{
+  "n": 4405,
+  "king": "Théodebert Ier",
+  "mint": "Trèves (attribution Belfort)",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B04405",
+  "king_normalized": "Théodebert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Theodebert_I\\Treves\\B04405\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Treves\\B04405\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_I\\Treves\\B04405"
+}

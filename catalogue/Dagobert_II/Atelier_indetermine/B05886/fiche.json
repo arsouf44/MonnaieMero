@@ -1,0 +1,19 @@
+{
+  "n": 5886,
+  "king": "Dagobert II",
+  "mint": "Indéterminé",
+  "year": 676,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    73
+  ],
+  "id": "B05886",
+  "king_normalized": "Dagobert II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Dagobert_II\\Atelier_indetermine\\B05886\\belfort\\face_1.png",
+    "catalogue\\Dagobert_II\\Atelier_indetermine\\B05886\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Dagobert_II\\Atelier_indetermine\\B05886"
+}

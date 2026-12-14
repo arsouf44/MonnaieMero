@@ -1,0 +1,24 @@
+{
+  "index": 46,
+  "roi": "Childebert l’Adopté",
+  "atelier": "Marseille",
+  "belfort": [
+    2571
+  ],
+  "avers_lu": "MASILIA",
+  "revers_lu": "HILDEBERTVS R[…] ",
+  "details": "Profil à droite, œil encadré, bouche ouverte ; V surmonté d’un globe devant le visage ; croix pattée entre M/A ; groupe de trois globules à gauche et deux reliés à droite ; frange perlée au vêtement.",
+  "controle": "V avec globe, bouche, vêtement et revers concordent avec B2571/Prou1421. Attribution au roi adopté d’après le classement moderne ; le vieux nom Childebert III employé pour cette série ne désigne pas automatiquement le roi de 695–711.",
+  "prou": "1421",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457733z",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "4,35"
+  ],
+  "photos": [
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02571\\exemplaires\\btv1b10457733z\\avers.jpg",
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02571\\exemplaires\\btv1b10457733z\\revers.jpg"
+  ]
+}

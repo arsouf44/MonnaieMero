@@ -1,0 +1,16 @@
+{
+  "n": 4530,
+  "king": "Dagobert Ier",
+  "mint": "Tours",
+  "year": 623,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B04530",
+  "king_normalized": "Dagobert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Dagobert_I\\Tours\\B04530\\belfort\\face_1.png",
+    "catalogue\\Dagobert_I\\Tours\\B04530\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Dagobert_I\\Tours\\B04530"
+}

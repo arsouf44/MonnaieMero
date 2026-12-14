@@ -1,0 +1,21 @@
+{
+  "n": 2148,
+  "king": "Dagobert Ier",
+  "mint": "Limoges",
+  "year": 623,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    52
+  ],
+  "id": "B02148",
+  "king_normalized": "Dagobert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Dagobert_I\\Limoges\\B02148\\belfort\\face_1.png",
+    "catalogue\\Dagobert_I\\Limoges\\B02148\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Dagobert_I\\Limoges\\B02148\\exemplaires\\btv1b10458270q\\README.md"
+  ],
+  "path": "catalogue\\Dagobert_I\\Limoges\\B02148"
+}

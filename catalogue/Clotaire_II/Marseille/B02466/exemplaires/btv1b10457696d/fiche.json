@@ -1,0 +1,29 @@
+{
+  "index": 23,
+  "roi": "Clotaire II",
+  "atelier": "Marseille",
+  "belfort": [
+    2466
+  ],
+  "avers_lu": "CHLOTARIVS […]",
+  "revers_lu": "VICTVRIA […]LOTARI",
+  "details": "Profil à droite et diadème de grosses perles, cheveux courts dressés ; croix pattée sur une base élargie, globe, M/A, deux marques sous les lettres ; revers décentré avec la légende visible en bas.",
+  "controle": "Nom royal et MA sont sûrs. Les gravures B2466 et B2467 ont été revues : la famille est la même mais les différences de portrait et de légende empêchent ici de prétendre à une variante exacte. Seconde confrontation sur la notice originale B2466 : le revers à marques X–X et le buste sont plus proches que B2467 ; retenu au niveau du type seulement.",
+  "prou": "",
+  "niveau": "Rapprochement de type ; variante exacte non certifiée",
+  "rapprochement": [
+    2466,
+    2467
+  ],
+  "selection": false,
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457696d",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "3,75"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_II\\Marseille\\B02466\\exemplaires\\btv1b10457696d\\avers.jpg",
+    "catalogue\\Clotaire_II\\Marseille\\B02466\\exemplaires\\btv1b10457696d\\revers.jpg"
+  ]
+}

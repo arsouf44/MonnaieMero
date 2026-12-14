@@ -1,0 +1,26 @@
+{
+  "index": 6,
+  "roi": "Théodebert Ier",
+  "atelier": "Indéterminé ; attribution ancienne à Trèves discutée",
+  "belfort": [
+    4406,
+    5481
+  ],
+  "rapprochement": [
+    5484
+  ],
+  "niveau": "Type identifié ; équivalence B5484 discutée",
+  "avers_lu": "DN THEODEBERTVS D",
+  "revers_lu": "VICTORIA ACCC[…] ; CONOB ; monogramme sous le bras de la Victoire",
+  "details": "Profil droit, œil en forme de V et gros lobe d’oreille ; drapé rayonnant ; Victoire ailée avec couronne, étoile à gauche ; monogramme anguleux à droite. Aucun buste de face.",
+  "controle": "La lecture DN THEODEBERTVS D et la Victoire permettent le rapprochement avec Prou47/B4406=5481 ; B5484 est expressément interrogatif dans le catalogue. Le précédent candidat B5471 est rejeté : son buste de face ne correspond pas.",
+  "prou": "47",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10456076z",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B04406\\exemplaires\\btv1b10456076z\\avers.jpg",
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B04406\\exemplaires\\btv1b10456076z\\revers.jpg"
+  ]
+}

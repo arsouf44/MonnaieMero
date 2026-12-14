@@ -1,0 +1,34 @@
+{
+  "n": 5450,
+  "king": "Thierry Ier",
+  "mint": "Indéterminé",
+  "year": 511,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    72
+  ],
+  "id": "B05450",
+  "king_normalized": "Thierry I",
+  "notice": {
+    "n": 5450,
+    "transcription": {
+      "avers": "TEVDORICI. Croix latine soudée sur un degré, au-dessus d’un globe. Grènetis au pourtour.",
+      "revers": "Monogramme dans une guirlande de cônes imbriqués.",
+      "collections": "Musée de Copenhague ; Cabinet de France. Cuivre : 1,00 g et 0,76 g.",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "TEVDORICI. Croix latine soudée sur un degré, au-dessus d’un globe. Grènetis au pourtour.\n\nMonogramme dans une guirlande de cônes imbriqués.\n\nMusée de Copenhague ; Cabinet de France. Cuivre : 1,00 g et 0,76 g."
+    },
+    "texte": "TEVDORICI. Croix latine soudée sur un degré, au-dessus d’un globe. Grènetis au pourtour.\n\nMonogramme dans une guirlande de cônes imbriqués.\n\nMusée de Copenhague ; Cabinet de France. Cuivre : 1,00 g et 0,76 g.",
+    "source": "Belfort, n° 5450 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Thierry_I\\Atelier_indetermine\\B05450\\belfort\\face_1.png",
+    "catalogue\\Thierry_I\\Atelier_indetermine\\B05450\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Thierry_I\\Atelier_indetermine\\B05450\\exemplaires\\complement_72\\README.md"
+  ],
+  "path": "catalogue\\Thierry_I\\Atelier_indetermine\\B05450"
+}

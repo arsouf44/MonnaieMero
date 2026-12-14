@@ -1,0 +1,28 @@
+{
+  "n": 680,
+  "king": "Caribert II",
+  "mint": "Banassac",
+  "year": 629,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    63
+  ],
+  "id": "B00680",
+  "king_normalized": "Caribert II",
+  "notice": {
+    "n": 680,
+    "texte": "+ CHARIBERTVS REX. Tête diadémée, à droite. Style\nantique . Tranche du cou sans perles; filet circulaire simple entre la tête et\nla légende.\nBR. BANNIACIACO FIIT. Calice à deux anses surmonté d'une croix, sous\nle T final de la légende. Ce T, sur d'autres monnaies, est pris pour la croix\net confondu avec elles; il s'en sépare ici .\nCab. de France, orig . Gariel.\nRobert, loc. cit . , pl . x, 2. -D'Amécourt et de Moré, p. 67, pl . III, 4.\n-\nT. des. 1,28",
+    "tome": 1,
+    "page_pdf": 215,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Caribert_II\\Banassac\\B00680\\belfort\\face_1.png",
+    "catalogue\\Caribert_II\\Banassac\\B00680\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Caribert_II\\Banassac\\B00680\\exemplaires\\btv1b104597002\\README.md"
+  ],
+  "path": "catalogue\\Caribert_II\\Banassac\\B00680"
+}

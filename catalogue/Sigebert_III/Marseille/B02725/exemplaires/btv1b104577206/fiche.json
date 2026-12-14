@@ -1,0 +1,24 @@
+{
+  "index": 37,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    2725
+  ],
+  "avers_lu": "MA[…]ILI ; H très serré devant le profil",
+  "revers_lu": "SEGOBERTVS R[…] ",
+  "details": "Profil à droite ; trois globules sur le sommet du diadème ; gros œil ponctué ; croix pattée, base et globe ; M/A ; points groupés sous les lettres ; patine brune dans les creux.",
+  "controle": "Nom SEGOBERTVS au revers et buste avec H correspondent à B2725/Prou1408. Le portrait et les globules du revers le distinguent de B2724, malgré le même roi et le même atelier.",
+  "prou": "1408",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104577206",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,05"
+  ],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B02725\\exemplaires\\btv1b104577206\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B02725\\exemplaires\\btv1b104577206\\revers.jpg"
+  ]
+}

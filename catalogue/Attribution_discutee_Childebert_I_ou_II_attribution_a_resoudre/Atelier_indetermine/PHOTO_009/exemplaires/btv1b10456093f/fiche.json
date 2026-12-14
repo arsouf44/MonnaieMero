@@ -1,0 +1,22 @@
+{
+  "index": 9,
+  "roi": "Childebert — Ier ou II, attribution à résoudre",
+  "atelier": "Indéterminé",
+  "belfort": [],
+  "niveau": "Nom certain ; règne non établi",
+  "avers_lu": "HILD[EB]IRTVS : les lettres centrales sont écrasées ou hors flan",
+  "revers_lu": "VICTORIA […] ; exergue incomplet",
+  "details": "Buste diadémé à droite ; croix pectorale entre deux globules ; Victoire DE FACE, tête hors flan, tenant une croix et une couronne ; encoche au bord inférieur du revers.",
+  "controle": "Même exemplaire que la photographie BnF publiée sur Wikipédia sous Childebert II. Cependant la notice Kind/Felder-Prou34.1 donne HILD[EB]IRTVS sous Childebert Ier. Cette concordance de légende appelle un contrôle du numéro d’inventaire ; le seul titre du fichier Wikipédia ne tranche pas le règne. Aucun numéro Belfort exact n’est validé.",
+  "prou": "34.1 : rapprochement documentaire, numéro d’inventaire non vérifié",
+  "wiki": "https://commons.wikimedia.org/wiki/File:Tiers_de_sou_de_Childebert_II.jpg",
+  "selection": false,
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tiers_de_sou_de_Childebert_II.jpg",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Attribution_discutee_Childebert_I_ou_II_attribution_a_resoudre\\Atelier_indetermine\\PHOTO_009\\exemplaires\\btv1b10456093f\\avers.jpg",
+    "catalogue\\Attribution_discutee_Childebert_I_ou_II_attribution_a_resoudre\\Atelier_indetermine\\PHOTO_009\\exemplaires\\btv1b10456093f\\revers.jpg"
+  ]
+}

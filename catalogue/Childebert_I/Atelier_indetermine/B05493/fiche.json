@@ -1,0 +1,19 @@
+{
+  "n": 5493,
+  "king": "Childebert Ier",
+  "mint": "Indéterminé",
+  "year": 575,
+  "status": "Réattribution moderne / numérotation du souverain discutée",
+  "audit_indices": [
+    2
+  ],
+  "id": "B05493",
+  "king_normalized": "Childebert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Childebert_I\\Atelier_indetermine\\B05493\\belfort\\face_1.png",
+    "catalogue\\Childebert_I\\Atelier_indetermine\\B05493\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Childebert_I\\Atelier_indetermine\\B05493"
+}

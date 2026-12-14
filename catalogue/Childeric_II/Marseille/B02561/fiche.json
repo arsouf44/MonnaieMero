@@ -1,0 +1,34 @@
+{
+  "n": 2561,
+  "king": "Childéric II",
+  "mint": "Marseille",
+  "year": 657,
+  "status": "Émissions conjointes et individuelles ; voir la notice originale",
+  "audit_indices": [
+    45
+  ],
+  "id": "B02561",
+  "king_normalized": "Childéric II",
+  "notice": {
+    "n": 2561,
+    "transcription": {
+      "avers": "MAS8...A. Buste diadémé, à droite, sous une arcade surmontée de trois croix. Trait au pourtour.",
+      "revers": "+ HIL.ERICNUREX. Croix latine soudée sur une base, au-dessus d’un globe, accostée de MA, dans un grènetis. Trait simple au pourtour.",
+      "collections": "Coll. de P. d'Amécourt. Sold'or 4,20",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "MAS8...A. Buste diadémé, à droite, sous une arcade surmontée de trois croix. Trait au pourtour.\n\n+ HIL.ERICNUREX. Croix latine soudée sur une base, au-dessus d’un globe, accostée de MA, dans un grènetis. Trait simple au pourtour.\n\nColl. de P. d'Amécourt. Sold'or 4,20"
+    },
+    "texte": "MAS8...A. Buste diadémé, à droite, sous une arcade surmontée de trois croix. Trait au pourtour.\n\n+ HIL.ERICNUREX. Croix latine soudée sur une base, au-dessus d’un globe, accostée de MA, dans un grènetis. Trait simple au pourtour.\n\nColl. de P. d'Amécourt. Sold'or 4,20",
+    "source": "Belfort, n° 2561 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Childeric_II\\Marseille\\B02561\\belfort\\face_1.png",
+    "catalogue\\Childeric_II\\Marseille\\B02561\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Childeric_II\\Marseille\\B02561\\exemplaires\\btv1b10457728s\\README.md"
+  ],
+  "path": "catalogue\\Childeric_II\\Marseille\\B02561"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 14,
+  "roi": "Clotaire II",
+  "atelier": "Chalon-sur-Saône",
+  "belfort": [
+    1123
+  ],
+  "avers_lu": "CAVILLONNO FIT, légende rétrograde",
+  "revers_lu": "+ CHLOTHARIVS REX ; C–A",
+  "details": "Buste à droite ; diadème bifurqué, bande de perles oblique sur le vêtement ; croix latine bouletée sur trois degrés, entre C et A.",
+  "controle": "Lien Gallica exact de Kind/Prou166 et gravure de la planche I, figure 15, de Belfort1123. Le nom royal se lit au REVERS, le nom de Chalon à l’avers.",
+  "prou": "166",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10456690c",
+  "poids_g": 1.14,
+  "poids_historiques_belfort_g": [
+    "1,15"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01123\\exemplaires\\btv1b10456690c\\avers.jpg",
+    "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01123\\exemplaires\\btv1b10456690c\\revers.jpg"
+  ]
+}

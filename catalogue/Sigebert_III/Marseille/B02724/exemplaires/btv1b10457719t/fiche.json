@@ -1,0 +1,25 @@
+{
+  "index": 36,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    2724,
+    6256
+  ],
+  "avers_lu": "MA[…]ILIA ; H devant le profil, en partie hors flan",
+  "revers_lu": "[…]EGOBERT",
+  "details": "Profil à droite, croix du diadème coupant la légende ; globule derrière la tête ; deux globules sous la bouche ; croix entre M/A, groupes de points et globe ; grand manque du flan en haut.",
+  "controle": "Les deux globules sous la bouche, le H, la légende EGOBERT et la croix correspondent à B2724=6256/Prou1407. Ne pas lire le nom de la ville comme le nom du roi.",
+  "prou": "1407",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457719t",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,00"
+  ],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B02724\\exemplaires\\btv1b10457719t\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B02724\\exemplaires\\btv1b10457719t\\revers.jpg"
+  ]
+}

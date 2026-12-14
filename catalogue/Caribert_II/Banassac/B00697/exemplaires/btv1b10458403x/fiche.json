@@ -1,0 +1,25 @@
+{
+  "index": 56,
+  "roi": "Caribert II",
+  "atelier": "Banassac",
+  "belfort": [
+    697
+  ],
+  "avers_lu": "MAXIMINVS M",
+  "revers_lu": "CHARIBERTVS REX",
+  "details": "Le nom royal figure au REVERS, autour du calice ; tête à droite avec trois rubans au sommet du diadème, bouton occipital ; cou perlé et globule au-dessous ; fissure à gauche.",
+  "controle": "Les deux noms MAXIMINVS/CHARIBERTVS, le globule sous le cou et le calice sans couronne concordent avec B697. MAXIMINVS n’est pas le roi : c’est la signature monétaire.",
+  "prou": "",
+  "niveau": "Correspondance avec la notice et la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10458403x",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,15",
+    "1,30"
+  ],
+  "photos": [
+    "catalogue\\Caribert_II\\Banassac\\B00697\\exemplaires\\btv1b10458403x\\avers.jpg",
+    "catalogue\\Caribert_II\\Banassac\\B00697\\exemplaires\\btv1b10458403x\\revers.jpg"
+  ]
+}

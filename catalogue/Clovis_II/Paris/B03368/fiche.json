@@ -1,0 +1,16 @@
+{
+  "n": 3368,
+  "king": "Clovis II",
+  "mint": "Paris",
+  "year": 639,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B03368",
+  "king_normalized": "Clovis II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Clovis_II\\Paris\\B03368\\belfort\\face_1.png",
+    "catalogue\\Clovis_II\\Paris\\B03368\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clovis_II\\Paris\\B03368"
+}

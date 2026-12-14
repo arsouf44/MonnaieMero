@@ -1,0 +1,25 @@
+{
+  "index": 5,
+  "roi": "Théodebert Ier",
+  "atelier": "Laon, attribution traditionnelle par le monogramme",
+  "belfort": [
+    2291,
+    5488
+  ],
+  "niveau": "Correspondance avec la gravure",
+  "avers_lu": "DN THEVDEBERTVS D[…]",
+  "revers_lu": "VICTORIA A[…] ; CONOB ; monogramme LV à droite",
+  "details": "Buste étroit diadémé à droite ; croix sur le vêtement ; étoile à gauche de la Victoire ; monogramme formé de deux hastes à droite. Échancrure du flan à droite.",
+  "controle": "Le monogramme LV, la croix sur le buste et la forme de la Victoire concordent avec B2291=5488 et Prou43. L’atelier est une interprétation du monogramme, non un nom de ville écrit en toutes lettres.",
+  "prou": "43",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104560725",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,45"
+  ],
+  "photos": [
+    "catalogue\\Theodebert_I\\Laon_attribution_traditionnelle_par_le_monogramme\\B02291\\exemplaires\\btv1b104560725\\avers.jpg",
+    "catalogue\\Theodebert_I\\Laon_attribution_traditionnelle_par_le_monogramme\\B02291\\exemplaires\\btv1b104560725\\revers.jpg"
+  ]
+}

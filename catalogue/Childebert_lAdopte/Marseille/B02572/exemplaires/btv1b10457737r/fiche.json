@@ -1,0 +1,25 @@
+{
+  "index": 50,
+  "roi": "Childebert l’Adopté",
+  "atelier": "Marseille",
+  "belfort": [
+    2572,
+    6259
+  ],
+  "avers_lu": "[…]ILIA ; partie droite effacée",
+  "revers_lu": "HILDEBER[…] ; terminaison perdue",
+  "details": "Profil à droite au nez très anguleux ; moitié droite de la légende presque effacée ; croix pattée et base, M/A, un globule de chaque côté sous les lettres, gros globe inférieur ; grènetis conservé surtout à gauche.",
+  "controle": "Les deux globules, l’effacement du champ droit et le portrait concordent avec B2572=6259/Prou1425. Le nom fragmentaire n’est pas complété dans la transcription photographique.",
+  "prou": "1425",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457737r",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "3,75"
+  ],
+  "photos": [
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02572\\exemplaires\\btv1b10457737r\\avers.jpg",
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02572\\exemplaires\\btv1b10457737r\\revers.jpg"
+  ]
+}

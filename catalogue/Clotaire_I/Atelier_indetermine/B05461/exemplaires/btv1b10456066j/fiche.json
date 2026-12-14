@@ -1,0 +1,24 @@
+{
+  "index": 3,
+  "roi": "Clotaire Ier",
+  "atelier": "Indéterminé",
+  "belfort": [
+    5461
+  ],
+  "niveau": "Correspondance avec la gravure",
+  "avers_lu": "Légende périphérique très stylisée ; ne pas développer les signes en nom royal à l’avers",
+  "revers_lu": "DN / CHLO / THAN / ARIVI / RIX : disposition en cinq lignes, avec lettres déformées",
+  "details": "Argent ; buste diadémé à droite ; deux longs pendants du diadème à gauche ; légende royale au revers dans une couronne de feuillage. Certains A et I sont de forme ambiguë.",
+  "controle": "Les cinq lignes du revers, le buste et les pendants concordent avec B5461 et Prou37. La lecture normalisée DN CHLOTHARIVS RIX du catalogue doit être distinguée des formes réellement gravées.",
+  "prou": "37",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10456066j",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "0,55"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_I\\Atelier_indetermine\\B05461\\exemplaires\\btv1b10456066j\\avers.jpg",
+    "catalogue\\Clotaire_I\\Atelier_indetermine\\B05461\\exemplaires\\btv1b10456066j\\revers.jpg"
+  ]
+}

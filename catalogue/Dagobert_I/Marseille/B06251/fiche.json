@@ -1,0 +1,16 @@
+{
+  "n": 6251,
+  "king": "Dagobert Ier",
+  "mint": "Marseille",
+  "year": 623,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B06251",
+  "king_normalized": "Dagobert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Dagobert_I\\Marseille\\B06251\\belfort\\face_1.png",
+    "catalogue\\Dagobert_I\\Marseille\\B06251\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Dagobert_I\\Marseille\\B06251"
+}

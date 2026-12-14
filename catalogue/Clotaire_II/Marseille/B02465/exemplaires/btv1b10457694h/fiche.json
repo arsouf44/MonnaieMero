@@ -1,0 +1,24 @@
+{
+  "index": 21,
+  "roi": "Clotaire II",
+  "atelier": "Marseille",
+  "belfort": [
+    2465
+  ],
+  "avers_lu": "CLHOTARIVS RI[…]",
+  "revers_lu": "VICTVRI CLHOTARI, en partie masqué par la monture",
+  "details": "Monnaie enchâssée dans une monture d’or ; profil à droite ; deux attaches au revers ; croix pattée sur une base et un globe, M/A, groupes de globules sous les lettres.",
+  "controle": "Monture, attaches, portrait et légendes concordent avec B2465/Prou1384. Belfort avertit lui-même que son dessinateur a transformé à tort les marques sous MA en croisettes.",
+  "prou": "1384",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457694h",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "8,25"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_II\\Marseille\\B02465\\exemplaires\\btv1b10457694h\\avers.jpg",
+    "catalogue\\Clotaire_II\\Marseille\\B02465\\exemplaires\\btv1b10457694h\\revers.jpg"
+  ]
+}

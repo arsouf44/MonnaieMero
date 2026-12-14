@@ -1,0 +1,22 @@
+{
+  "index": 67,
+  "roi": "Clotaire II",
+  "atelier": "Marseille",
+  "belfort": [
+    2484
+  ],
+  "avers_lu": "CHL[O]TARIVS REX",
+  "revers_lu": "CLHOTAR[…]I",
+  "details": "Profil à droite, diadème perlé et deux liens à la nuque ; vêtement à trois plis et bord perlé ; croix sur une base et un globe, M/A et marques sous les lettres ; grènetis en partie conservé.",
+  "controle": "La notice Kind/Felder-Prou1388a donne B2484 et les deux légendes concordantes. Comparaison avec B2473 : le revers n’a pas la même répétition complète CHLOTARIVS REX ; B2484 est retenu au niveau du type.",
+  "prou": "1388a",
+  "niveau": "Correspondance de type",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10459794k",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Clotaire_II\\Marseille\\B02484\\exemplaires\\btv1b10459794k\\avers.jpg",
+    "catalogue\\Clotaire_II\\Marseille\\B02484\\exemplaires\\btv1b10459794k\\revers.jpg"
+  ]
+}

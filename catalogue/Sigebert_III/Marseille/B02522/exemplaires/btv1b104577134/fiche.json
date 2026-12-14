@@ -1,0 +1,22 @@
+{
+  "index": 32,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    2522
+  ],
+  "avers_lu": "[…]TVS ; lettres initiales effacées",
+  "revers_lu": "Légende effacée",
+  "details": "Profil à droite, C très net devant le front ; quatre bandes sur le vêtement ; croix entre M/A et marques pondérales inférieures ; deux fentes du flan à gauche de l’avers.",
+  "controle": "Notice B2522 relue directement : C devant le profil, fin TVS, même vêtement et même revers. Prou1403 est le rapprochement documentaire correspondant. B2511 est rejeté : pas de perforation et présence du C.",
+  "prou": "1403",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104577134",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B02522\\exemplaires\\btv1b104577134\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B02522\\exemplaires\\btv1b104577134\\revers.jpg"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "n": 2898,
+  "king": "Childebert II",
+  "mint": "Metz",
+  "year": 575,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B02898",
+  "king_normalized": "Childebert II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Childebert_II\\Metz\\B02898\\belfort\\face_1.png",
+    "catalogue\\Childebert_II\\Metz\\B02898\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Childebert_II\\Metz\\B02898"
+}

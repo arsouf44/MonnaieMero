@@ -1,0 +1,25 @@
+{
+  "index": 17,
+  "roi": "Clotaire II",
+  "atelier": "Viviers",
+  "belfort": [
+    4927,
+    4928
+  ],
+  "avers_lu": "CLOTHARIVS REX",
+  "revers_lu": "[…]CLOTAR[…] ; VI–VA dans le champ",
+  "details": "Buste à droite, diadème de grosses perles ; croix à bras élargis sur un degré et un globe ; marques VI/VA et VII partiellement écrasées ; échancrure du flan à gauche de l’avers.",
+  "controle": "Signature royale et marques VI/VA concordent avec B4927=4928/Prou1347. Deux descriptions anciennes du même type : aucune séparation artificielle en deux photographies.",
+  "prou": "1347",
+  "niveau": "Correspondance de type ; équivalences anciennes conservées",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104576576",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,25"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_II\\Viviers\\B04927\\exemplaires\\btv1b104576576\\avers.jpg",
+    "catalogue\\Clotaire_II\\Viviers\\B04927\\exemplaires\\btv1b104576576\\revers.jpg"
+  ]
+}

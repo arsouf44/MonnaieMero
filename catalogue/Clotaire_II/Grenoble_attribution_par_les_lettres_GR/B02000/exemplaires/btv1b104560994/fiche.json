@@ -1,0 +1,22 @@
+{
+  "index": 10,
+  "roi": "Clotaire II",
+  "atelier": "Grenoble, attribution par les lettres GR",
+  "belfort": [
+    2000
+  ],
+  "avers_lu": "CLOTARIVS REX ; signes initiaux déformés",
+  "revers_lu": "LIONCIVS MONE",
+  "details": "Buste à droite ; diadème perlé ; croix grecque fourchue sur un globe, accostée de G et R, dans un petit grènetis. Une seconde croix sépare la légende du revers en haut.",
+  "controle": "Nom royal, nom du monétaire et petite croix entre G et R concordent avec B2000/Prou60. Le R du champ est stylisé : ne pas le transformer en A pour attribuer Marseille.",
+  "prou": "60",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104560994",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Clotaire_II\\Grenoble_attribution_par_les_lettres_GR\\B02000\\exemplaires\\btv1b104560994\\avers.jpg",
+    "catalogue\\Clotaire_II\\Grenoble_attribution_par_les_lettres_GR\\B02000\\exemplaires\\btv1b104560994\\revers.jpg"
+  ]
+}

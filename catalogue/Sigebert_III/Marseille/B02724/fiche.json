@@ -1,0 +1,34 @@
+{
+  "n": 2724,
+  "king": "Sigebert III",
+  "mint": "Marseille",
+  "year": 634,
+  "status": "À distinguer des émissions de monétaires homonymes",
+  "audit_indices": [
+    36
+  ],
+  "id": "B02724",
+  "king_normalized": "Sigebert III",
+  "notice": {
+    "n": 2724,
+    "transcription": {
+      "avers": "MA“HILIA. Buste dont le diadème sommé d’une croix se prolonge et coupe la légende; devant le profil, H; derrière la tête, un globule. Trait au pourtour.",
+      "revers": "W -EGOBERT. Croix latine pattée, soudée sur un degré patté, au-dessus d’un globe, accostée de MA, dans un grènetis.",
+      "collections": "Cab. de France, orig. d’Amécourt. Tiers de sou 1,00",
+      "bibliographie": "Prou, Inv., 36.",
+      "observations": "",
+      "texte": "MA“HILIA. Buste dont le diadème sommé d’une croix se prolonge et coupe la légende; devant le profil, H; derrière la tête, un globule. Trait au pourtour.\n\nW -EGOBERT. Croix latine pattée, soudée sur un degré patté, au-dessus d’un globe, accostée de MA, dans un grènetis.\n\nCab. de France, orig. d’Amécourt. Tiers de sou 1,00\n\nProu, Inv., 36."
+    },
+    "texte": "MA“HILIA. Buste dont le diadème sommé d’une croix se prolonge et coupe la légende; devant le profil, H; derrière la tête, un globule. Trait au pourtour.\n\nW -EGOBERT. Croix latine pattée, soudée sur un degré patté, au-dessus d’un globe, accostée de MA, dans un grènetis.\n\nCab. de France, orig. d’Amécourt. Tiers de sou 1,00\n\nProu, Inv., 36.",
+    "source": "Belfort, n° 2724 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Sigebert_III\\Marseille\\B02724\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Marseille\\B02724\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Sigebert_III\\Marseille\\B02724\\exemplaires\\btv1b10457719t\\README.md"
+  ],
+  "path": "catalogue\\Sigebert_III\\Marseille\\B02724"
+}

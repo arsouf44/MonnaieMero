@@ -1,0 +1,21 @@
+{
+  "n": 2291,
+  "king": "Théodebert Ier",
+  "mint": "Laon, attribution traditionnelle par le monogramme",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    5
+  ],
+  "id": "B02291",
+  "king_normalized": "Théodebert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Theodebert_I\\Laon_attribution_traditionnelle_par_le_monogramme\\B02291\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Laon_attribution_traditionnelle_par_le_monogramme\\B02291\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Theodebert_I\\Laon_attribution_traditionnelle_par_le_monogramme\\B02291\\exemplaires\\btv1b104560725\\README.md"
+  ],
+  "path": "catalogue\\Theodebert_I\\Laon_attribution_traditionnelle_par_le_monogramme\\B02291"
+}

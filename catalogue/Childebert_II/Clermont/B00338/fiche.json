@@ -1,0 +1,19 @@
+{
+  "n": 338,
+  "king": "Childebert II",
+  "mint": "Clermont / Arvernum",
+  "year": 575,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B00338",
+  "king_normalized": "Childebert II",
+  "notice": {
+    "n": 338,
+    "texte": "ONHILBIRTII . Buste diadémé, à droite .\nR. AR; dessus , une croisette ; dessous, CI .\nColl . de P. d'Amécourt . T. des. 1,35\nMANILEOBVS et THEODEBERT .II.",
+    "tome": 1,
+    "page_pdf": 121,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "photographic_specimens": [],
+  "path": "catalogue\\Childebert_II\\Clermont\\B00338"
+}

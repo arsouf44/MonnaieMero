@@ -1,0 +1,36 @@
+{
+  "n": 685,
+  "king": "Caribert II",
+  "mint": "Banassac",
+  "year": 629,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    54,
+    62
+  ],
+  "id": "B00685",
+  "king_normalized": "Caribert II",
+  "notice": {
+    "n": 685,
+    "transcription": {
+      "avers": "N TARIBERTVS REX. Tête diadémée de perles, à droite; tranche perlée.",
+      "revers": "BANNIACIACO FIIT. Calice à deux anses surmonté d’une croix.",
+      "collections": "Cab. de France. Tiers de sou 1,20",
+      "bibliographie": "Robert, loc. cit., pl. x, 4. — D’Amécourt et de Moré, p. 68, pl. im; 8. et CHARIBERT II Première combinaison : le Monétaire et l'Atelier",
+      "observations": "",
+      "texte": "N TARIBERTVS REX. Tête diadémée de perles, à droite; tranche perlée.\n\nBANNIACIACO FIIT. Calice à deux anses surmonté d’une croix.\n\nCab. de France. Tiers de sou 1,20\n\nRobert, loc. cit., pl. x, 4. — D’Amécourt et de Moré, p. 68, pl. im; 8. et CHARIBERT II Première combinaison : le Monétaire et l'Atelier"
+    },
+    "texte": "N TARIBERTVS REX. Tête diadémée de perles, à droite; tranche perlée.\n\nBANNIACIACO FIIT. Calice à deux anses surmonté d’une croix.\n\nCab. de France. Tiers de sou 1,20\n\nRobert, loc. cit., pl. x, 4. — D’Amécourt et de Moré, p. 68, pl. im; 8. et CHARIBERT II Première combinaison : le Monétaire et l'Atelier",
+    "source": "Belfort, n° 685 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Caribert_II\\Banassac\\B00685\\belfort\\face_1.png",
+    "catalogue\\Caribert_II\\Banassac\\B00685\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Caribert_II\\Banassac\\B00685\\exemplaires\\btv1b104584011\\README.md",
+    "catalogue\\Caribert_II\\Banassac\\B00685\\exemplaires\\btv1b104596929\\README.md"
+  ],
+  "path": "catalogue\\Caribert_II\\Banassac\\B00685"
+}

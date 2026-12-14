@@ -1,0 +1,34 @@
+{
+  "n": 6255,
+  "king": "Sigebert III",
+  "mint": "Marseille",
+  "year": 634,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    29
+  ],
+  "id": "B06255",
+  "king_normalized": "Sigebert III",
+  "notice": {
+    "n": 6255,
+    "transcription": {
+      "avers": "2ESOBE..VeR. Buste diadémé, à droite.",
+      "revers": "WMA... Croix latine fourchée, soudée sur un degré, au-dessus d’un globe, accostée de MA et du chiffre VII, dans un grènetis. Trait au pourtour.",
+      "collections": "Cab. de France. Tiers de sou en or pâle 1,04",
+      "bibliographie": "Conbrouse, Atlas, pl. cLvId, 12. — Prou, Cat. des monn. mérov., 1398.",
+      "observations": "",
+      "texte": "2ESOBE..VeR. Buste diadémé, à droite.\n\nWMA... Croix latine fourchée, soudée sur un degré, au-dessus d’un globe, accostée de MA et du chiffre VII, dans un grènetis. Trait au pourtour.\n\nCab. de France. Tiers de sou en or pâle 1,04\n\nConbrouse, Atlas, pl. cLvId, 12. — Prou, Cat. des monn. mérov., 1398."
+    },
+    "texte": "2ESOBE..VeR. Buste diadémé, à droite.\n\nWMA... Croix latine fourchée, soudée sur un degré, au-dessus d’un globe, accostée de MA et du chiffre VII, dans un grènetis. Trait au pourtour.\n\nCab. de France. Tiers de sou en or pâle 1,04\n\nConbrouse, Atlas, pl. cLvId, 12. — Prou, Cat. des monn. mérov., 1398.",
+    "source": "Belfort, n° 6255 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Sigebert_III\\Marseille\\B06255\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Marseille\\B06255\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Sigebert_III\\Marseille\\B06255\\exemplaires\\btv1b10457708z\\README.md"
+  ],
+  "path": "catalogue\\Sigebert_III\\Marseille\\B06255"
+}

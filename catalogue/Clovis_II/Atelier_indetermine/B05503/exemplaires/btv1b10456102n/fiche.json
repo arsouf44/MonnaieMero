@@ -1,0 +1,25 @@
+{
+  "index": 11,
+  "roi": "Clovis II",
+  "atelier": "Indéterminé",
+  "belfort": [
+    5503
+  ],
+  "avers_lu": "EBORINO MON[…]",
+  "revers_lu": "CHLODOVIO REX",
+  "details": "Buste très schématique à droite, diadème horizontal et long cou ; grande croix latine simple sur un globe ; guirlande périphérique ; fissure du flan à droite.",
+  "controle": "Double signature EBORINO / CHLODOVIO, buste et revers concordent avec B5503/Prou71. La dénomination Clovis II est une attribution de catalogue, le chiffre II ne figure pas sur la monnaie. Réserve chronologique : Kluge2013 rattache Eborinus à ClovisIII (675–676) ou ClovisIV (691–694), alors que Kind2018 le classe sous ClovisII. Le règne précis est donc discuté ; pièce exclue de la sélection certaine par roi.",
+  "prou": "71",
+  "niveau": "Type certain ; règne discuté entre Clovis II, III et IV",
+  "selection": false,
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10456102n",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,30"
+  ],
+  "photos": [
+    "catalogue\\Clovis_II\\Atelier_indetermine\\B05503\\exemplaires\\btv1b10456102n\\avers.jpg",
+    "catalogue\\Clovis_II\\Atelier_indetermine\\B05503\\exemplaires\\btv1b10456102n\\revers.jpg"
+  ]
+}

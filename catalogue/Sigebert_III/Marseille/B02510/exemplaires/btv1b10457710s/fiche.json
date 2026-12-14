@@ -1,0 +1,22 @@
+{
+  "index": 30,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    2510
+  ],
+  "avers_lu": "SIG[…]ERTV[…] ; lettres extérieures incomplètes",
+  "revers_lu": "Légende périphérique effacée",
+  "details": "Profil rectangulaire à droite, nez long, petite boule sous la bouche, vêtement à rangées de perles ; aucun C ni R dans le champ devant le visage ; grande croix entre M/A, base élargie et globe.",
+  "controle": "Reprise sur la notice originale B2510 : mêmes profil anguleux, rangées de perles et grande croix. B2514 est rejeté : ses trois globules devant le visage ne sont pas présents sur cette photographie.",
+  "prou": "1400",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457710s",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B02510\\exemplaires\\btv1b10457710s\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B02510\\exemplaires\\btv1b10457710s\\revers.jpg"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "n": 2520,
+  "king": "Sigebert III",
+  "mint": "Marseille",
+  "year": 634,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    33
+  ],
+  "id": "B02520",
+  "king_normalized": "Sigebert III",
+  "notice": {
+    "n": 2520,
+    "transcription": {
+      "avers": "SIGIBE RTVSR. Buste diadémé, à droite; devant le profil, O.",
+      "revers": "Légende effacée. Même type, accosté de MA et de VII. Dans un grènetis. Un globule dans le champ, à droite de la croix.",
+      "collections": "Cab. de France. Tiers de sou 1,10",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "SIGIBE RTVSR. Buste diadémé, à droite; devant le profil, O.\n\nLégende effacée. Même type, accosté de MA et de VII. Dans un grènetis. Un globule dans le champ, à droite de la croix.\n\nCab. de France. Tiers de sou 1,10"
+    },
+    "texte": "SIGIBE RTVSR. Buste diadémé, à droite; devant le profil, O.\n\nLégende effacée. Même type, accosté de MA et de VII. Dans un grènetis. Un globule dans le champ, à droite de la croix.\n\nCab. de France. Tiers de sou 1,10",
+    "source": "Belfort, n° 2520 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Sigebert_III\\Marseille\\B02520\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Marseille\\B02520\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Sigebert_III\\Marseille\\B02520\\exemplaires\\btv1b10457714k\\README.md"
+  ],
+  "path": "catalogue\\Sigebert_III\\Marseille\\B02520"
+}

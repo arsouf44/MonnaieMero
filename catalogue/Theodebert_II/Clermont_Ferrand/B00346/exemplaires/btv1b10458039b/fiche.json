@@ -1,0 +1,22 @@
+{
+  "index": 51,
+  "roi": "Théodebert II",
+  "atelier": "Clermont-Ferrand",
+  "belfort": [
+    346
+  ],
+  "avers_lu": "D THEODEBERTVS R[…] ; extrémités faibles",
+  "revers_lu": "MANILEOBO MONIT[…] ; CIVIS à l’exergue",
+  "details": "Buste à droite, diadème perlé ; grandes lettres A et R séparées par un globule, sur deux lignes échelonnées ; CIVIS dessous ; très grand œil et vêtement à plis obliques.",
+  "controle": "Nom THEODEBERTVS et signature MANILEOBO, disposition AR/globule/CIVIS concordent avec B346. Les anciens rapprochements B335–337 sont rejetés : ils sont au nom de Childebert et comprennent des bustes à gauche.",
+  "prou": "",
+  "niveau": "Correspondance de type ; fin de titulature partielle",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10458039b",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00346\\exemplaires\\btv1b10458039b\\avers.jpg",
+    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00346\\exemplaires\\btv1b10458039b\\revers.jpg"
+  ]
+}

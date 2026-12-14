@@ -1,0 +1,24 @@
+{
+  "index": 57,
+  "roi": "Caribert II",
+  "atelier": "Banassac",
+  "belfort": [
+    679
+  ],
+  "avers_lu": ": LEVCDGIS MONETA ; certaines formes de D/G sont ambiguës",
+  "revers_lu": "CHARIBCRTVS REC : E de forme arrondie",
+  "details": "Signature du monétaire Leudegis à l’avers, nom royal au revers ; tête à droite, diadème élevé et cou perlé ; grand calice surmonté d’une croix ; pas de ligne d’exergue BAN sous le calice.",
+  "controle": "Lecture reprise sur les originaux et déroulé géométrique de la légende : MONETA et LEVCDGIS écartent SIGIBERTVS. Les deux gravures B679 concordent. Ancien candidat B6020 rejeté, ainsi que l’attribution à Sigebert III.",
+  "prou": "",
+  "niveau": "Correspondance avec la notice et la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10458404c",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,13"
+  ],
+  "photos": [
+    "catalogue\\Caribert_II\\Banassac\\B00679\\exemplaires\\btv1b10458404c\\avers.jpg",
+    "catalogue\\Caribert_II\\Banassac\\B00679\\exemplaires\\btv1b10458404c\\revers.jpg"
+  ]
+}

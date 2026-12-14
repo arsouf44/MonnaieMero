@@ -1,0 +1,34 @@
+{
+  "n": 2465,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    21
+  ],
+  "id": "B02465",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 2465,
+    "transcription": {
+      "avers": "CLHOTA RIVSRI. Buste diadémé, à droite; renflement au pourtour,",
+      "revers": "W CHLOTARIIRVTOIV (Vicur Chlotaris). Croix pattée, soudée sur un degré patté, au-dessus d’un globe, accostée de M A, dans un grènetis. Renflement au pourtour. Cette pièce est encadrée d’un ornement d’or.",
+      "collections": "Cab. de France. Sol d'or 8,25 Le dessinateur a placé à tort deux croisettes au revers, sous les lettres MA.",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "CLHOTA RIVSRI. Buste diadémé, à droite; renflement au pourtour,\n\nW CHLOTARIIRVTOIV (Vicur Chlotaris). Croix pattée, soudée sur un degré patté, au-dessus d’un globe, accostée de M A, dans un grènetis. Renflement au pourtour. Cette pièce est encadrée d’un ornement d’or.\n\nCab. de France. Sol d'or 8,25 Le dessinateur a placé à tort deux croisettes au revers, sous les lettres MA."
+    },
+    "texte": "CLHOTA RIVSRI. Buste diadémé, à droite; renflement au pourtour,\n\nW CHLOTARIIRVTOIV (Vicur Chlotaris). Croix pattée, soudée sur un degré patté, au-dessus d’un globe, accostée de M A, dans un grènetis. Renflement au pourtour. Cette pièce est encadrée d’un ornement d’or.\n\nCab. de France. Sol d'or 8,25 Le dessinateur a placé à tort deux croisettes au revers, sous les lettres MA.",
+    "source": "Belfort, n° 2465 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B02465\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B02465\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Marseille\\B02465\\exemplaires\\btv1b10457694h\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B02465"
+}

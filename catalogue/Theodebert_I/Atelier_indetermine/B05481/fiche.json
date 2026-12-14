@@ -1,0 +1,32 @@
+{
+  "n": 5481,
+  "king": "Théodebert Ier",
+  "mint": "Indéterminé ; attribution ancienne à Trèves discutée",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    6
+  ],
+  "id": "B05481",
+  "king_normalized": "Théodebert I",
+  "notice": {
+    "n": 5481,
+    "transcription": {
+      "avers": "DNTHEODEBERTVSC. Buste diadémé, à droite. Guirlande au pourtour.",
+      "revers": "VICTORIA AC CCAI. Victoire à droite, tenant une couronne. Dans le champ, à gauche, une étoile; à droite, un monogramme. À l’exergue, CONOB.",
+      "collections": "Coll. de P. d’Amécourt. — Attribué a Catalaunum. Tiers de sou",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "DNTHEODEBERTVSC. Buste diadémé, à droite. Guirlande au pourtour.\n\nVICTORIA AC CCAI. Victoire à droite, tenant une couronne. Dans le champ, à gauche, une étoile; à droite, un monogramme. À l’exergue, CONOB.\n\nColl. de P. d’Amécourt. — Attribué a Catalaunum. Tiers de sou"
+    },
+    "texte": "DNTHEODEBERTVSC. Buste diadémé, à droite. Guirlande au pourtour.\n\nVICTORIA AC CCAI. Victoire à droite, tenant une couronne. Dans le champ, à gauche, une étoile; à droite, un monogramme. À l’exergue, CONOB.\n\nColl. de P. d’Amécourt. — Attribué a Catalaunum. Tiers de sou",
+    "source": "Belfort, n° 5481 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05481\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05481\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B05481"
+}

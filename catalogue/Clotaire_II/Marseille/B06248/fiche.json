@@ -1,0 +1,34 @@
+{
+  "n": 6248,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    25
+  ],
+  "id": "B06248",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 6248,
+    "transcription": {
+      "avers": "CHLOTARI-S. Buste diadémé, à droite.",
+      "revers": "ELISIVE MONETA. Croix mixte accostée de MA, dans un grènetis. Renflement au pourtour.",
+      "collections": "Cab. de France. Tiers de sou 1,12",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "CHLOTARI-S. Buste diadémé, à droite.\n\nELISIVE MONETA. Croix mixte accostée de MA, dans un grènetis. Renflement au pourtour.\n\nCab. de France. Tiers de sou 1,12"
+    },
+    "texte": "CHLOTARI-S. Buste diadémé, à droite.\n\nELISIVE MONETA. Croix mixte accostée de MA, dans un grènetis. Renflement au pourtour.\n\nCab. de France. Tiers de sou 1,12",
+    "source": "Belfort, n° 6248 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B06248\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B06248\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Marseille\\B06248\\exemplaires\\btv1b10457703q\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B06248"
+}

@@ -1,0 +1,30 @@
+# Théodebert I — Indéterminé ; attribution ancienne à Trèves discutée
+
+- [B04406](B04406/README.md) — Nom royal / attribution de Belfort
+- [B05463](B05463/README.md) — Nom royal / attribution de Belfort
+- [B05464](B05464/README.md) — Nom royal / attribution de Belfort
+- [B05465](B05465/README.md) — Nom royal / attribution de Belfort
+- [B05467](B05467/README.md) — Nom royal / attribution de Belfort
+- [B05468](B05468/README.md) — Nom royal / attribution de Belfort
+- [B05469](B05469/README.md) — Nom royal / attribution de Belfort
+- [B05470](B05470/README.md) — Nom royal / attribution de Belfort
+- [B05471](B05471/README.md) — Nom royal / attribution de Belfort
+- [B05472](B05472/README.md) — Nom royal / attribution de Belfort
+- [B05473](B05473/README.md) — Nom royal / attribution de Belfort
+- [B05474](B05474/README.md) — Nom royal / attribution de Belfort
+- [B05475](B05475/README.md) — Nom royal / attribution de Belfort
+- [B05476](B05476/README.md) — Nom royal / attribution de Belfort
+- [B05477](B05477/README.md) — Nom royal / attribution de Belfort
+- [B05478](B05478/README.md) — Nom royal / attribution de Belfort
+- [B05479](B05479/README.md) — Nom royal / attribution de Belfort
+- [B05481](B05481/README.md) — Nom royal / attribution de Belfort
+- [B05482](B05482/README.md) — Nom royal / attribution de Belfort
+- [B05483](B05483/README.md) — Nom royal / attribution de Belfort
+- [B05484](B05484/README.md) — Nom royal / attribution de Belfort
+- [B05485](B05485/README.md) — Nom royal / attribution de Belfort
+- [B05486](B05486/README.md) — Nom royal / attribution de Belfort
+- [B05487](B05487/README.md) — Nom royal / attribution de Belfort
+- [B05881](B05881/README.md) — Nom royal / attribution de Belfort
+- [B05882](B05882/README.md) — Nom royal / attribution de Belfort
+- [B05883](B05883/README.md) — Nom royal / attribution de Belfort
+- [B05884](B05884/README.md) — Nom royal / attribution de Belfort

@@ -1,0 +1,23 @@
+{
+  "n": 329,
+  "king": "Childebert II",
+  "mint": "Clermont / Arvernum",
+  "year": 575,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B00329",
+  "king_normalized": "Childebert II",
+  "notice": {
+    "n": 329,
+    "texte": "CHILD+E .... VS R. Croix latine sur un globe .\nT. des . 1,30\nR. AR réunis par un trait au sommet, sous une croisette ; dessous, ME.\nTrait au pourtour .\n2\nM\nTARSR\nME\nAnc. coll. Dorledu.\nRobert, Etudes num. sur le N. E. , p. 102 , pl . III, 1. D'après un dessin conservé par Dupré\nde Geneste et par Mory d'Elvange. Dupré lisait CHILDERICVS et Mory CHILDEBERTVS.",
+    "tome": 1,
+    "page_pdf": 118,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Childebert_II\\Clermont\\B00329\\belfort\\face_1.png",
+    "catalogue\\Childebert_II\\Clermont\\B00329\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Childebert_II\\Clermont\\B00329"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 52,
+  "roi": "Dagobert Ier",
+  "atelier": "Limoges",
+  "belfort": [
+    2148
+  ],
+  "avers_lu": "+ LEMMOVIX AGVSTO […] ANSOINDO […] DOMO",
+  "revers_lu": "+ DOMNVS DAGOBERTHVS REX FRANCORVM ; IN CI / VI FIT dans le champ",
+  "details": "Buste à droite portant un sceptre ; vêtement et collier perlés ; croix longue portant un oméga inversé ; inscriptions dans les cantons ; base perlée et monogramme inférieur ; monture à trois fils perlés détachée en partie.",
+  "controle": "Les deux longues légendes, les lettres IN CI/VI FIT, le sceptre et la triple monture correspondent à B2148. Les poids anciens incluant la monture ne sont pas transformés en pesée actuelle.",
+  "prou": "1937",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10458270q",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "5,60"
+  ],
+  "photos": [
+    "catalogue\\Dagobert_I\\Limoges\\B02148\\exemplaires\\btv1b10458270q\\avers.jpg",
+    "catalogue\\Dagobert_I\\Limoges\\B02148\\exemplaires\\btv1b10458270q\\revers.jpg"
+  ]
+}

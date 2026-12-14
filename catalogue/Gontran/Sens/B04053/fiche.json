@@ -1,0 +1,16 @@
+{
+  "n": 4053,
+  "king": "Gontran (attribution Belfort)",
+  "mint": "Sens",
+  "year": 561,
+  "status": "Attribution historique du Belfort ; à distinguer d’une réattribution moderne",
+  "id": "B04053",
+  "king_normalized": "Gontran",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Gontran\\Sens\\B04053\\belfort\\face_1.png",
+    "catalogue\\Gontran\\Sens\\B04053\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Gontran\\Sens\\B04053"
+}

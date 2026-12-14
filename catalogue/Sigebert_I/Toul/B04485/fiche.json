@@ -1,0 +1,16 @@
+{
+  "n": 4485,
+  "king": "Sigebert Ier",
+  "mint": "Toul",
+  "year": 561,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B04485",
+  "king_normalized": "Sigebert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Sigebert_I\\Toul\\B04485\\belfort\\face_1.png",
+    "catalogue\\Sigebert_I\\Toul\\B04485\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Sigebert_I\\Toul\\B04485"
+}

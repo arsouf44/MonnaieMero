@@ -1,0 +1,29 @@
+{
+  "n": 2481,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B02481",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 2481,
+    "transcription": {
+      "avers": "CLHOTARIVSR. Buste diadémé, à droite. Trait simple au pourtour.",
+      "revers": "W VICTVRI....1H9. Croix latine, soudée sur un degré, au-dessus d’un globe, accostée de MA et du chiffre VII, dans un grènetis.",
+      "collections": "Cab. de France. Tiers de sou 1,20",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "CLHOTARIVSR. Buste diadémé, à droite. Trait simple au pourtour.\n\nW VICTVRI....1H9. Croix latine, soudée sur un degré, au-dessus d’un globe, accostée de MA et du chiffre VII, dans un grènetis.\n\nCab. de France. Tiers de sou 1,20"
+    },
+    "texte": "CLHOTARIVSR. Buste diadémé, à droite. Trait simple au pourtour.\n\nW VICTVRI....1H9. Croix latine, soudée sur un degré, au-dessus d’un globe, accostée de MA et du chiffre VII, dans un grènetis.\n\nCab. de France. Tiers de sou 1,20",
+    "source": "Belfort, n° 2481 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B02481\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B02481\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B02481"
+}

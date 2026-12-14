@@ -1,0 +1,16 @@
+{
+  "n": 3807,
+  "king": "Clovis II (attribution Belfort)",
+  "mint": "Rivarinna",
+  "year": 639,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B03807",
+  "king_normalized": "Clovis II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Clovis_II\\Rivarinna\\B03807\\belfort\\face_1.png",
+    "catalogue\\Clovis_II\\Rivarinna\\B03807\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clovis_II\\Rivarinna\\B03807"
+}

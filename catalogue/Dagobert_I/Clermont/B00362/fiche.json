@@ -1,0 +1,23 @@
+{
+  "n": 362,
+  "king": "Dagobert Ier",
+  "mint": "Clermont / Arvernum",
+  "year": 623,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B00362",
+  "king_normalized": "Dagobert I",
+  "notice": {
+    "n": 362,
+    "texte": "- + DAGOBERTVS. Buste diadémé, à droite. (Style des monnaies\nd'Eodicius . Voy. plus bas. )\nR. VRSIO+. Croix latine accostée de AR. (Il est possible que le nom de\nVRSIO n'existe pas et que la légende complète soit ARVERNO) ?\nColl. de P. d'Amécourt . T. de s . 1,20\nELEGIVS et CLOVIS II\nLa monnaie de Clovis II, avec les lettres AR au revers, a été décrite plus\nhaut, à la suite des monnaies d'Arles. Elle pourrait avoir été frappée à Cler￾mont; le style ne s'y oppose pas, mais nous avons deux raisons pour l'attri￾buer de préférence à Arles. 1º L'histoire de saint Eloi ne fait pas mention\nd'un voyage à Clermont de ce saint personnage. 2º Il existe sur la monnaie\nen question une trace de nœud de diadème dont le prototype appartient à\nl'atelier de Marseille. Arles étant plus rapprochée de Marseille que Clermont,\nil y a tout lieu de penser que la monnaie a été frappée à Arles où du reste\nsaint Eloi a fait un voyage. (Note de d'Amécourt. )\nHILDOALDVS",
+    "tome": 1,
+    "page_pdf": 127,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Dagobert_I\\Clermont\\B00362\\belfort\\face_1.png",
+    "catalogue\\Dagobert_I\\Clermont\\B00362\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Dagobert_I\\Clermont\\B00362"
+}

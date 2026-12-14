@@ -1,0 +1,29 @@
+{
+  "n": 2469,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B02469",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 2469,
+    "transcription": {
+      "avers": "CHLOT ARIVERX. Buste diadémé, à droite. Trait au pourtour.",
+      "revers": "W CHFOHKVYVIVIHOLOIA. Croix latine fourchée, sur un globe, accostée de MY et de ::V, dans un grènetis. Au sommet du type, le diadème est remplacé par un grand Y.",
+      "collections": "Cab. de France, orig. Rousseau. Tiers de sou 0,90",
+      "bibliographie": "Longpérier, Cat. Rousseau, n° 94.",
+      "observations": "",
+      "texte": "CHLOT ARIVERX. Buste diadémé, à droite. Trait au pourtour.\n\nW CHFOHKVYVIVIHOLOIA. Croix latine fourchée, sur un globe, accostée de MY et de ::V, dans un grènetis. Au sommet du type, le diadème est remplacé par un grand Y.\n\nCab. de France, orig. Rousseau. Tiers de sou 0,90\n\nLongpérier, Cat. Rousseau, n° 94."
+    },
+    "texte": "CHLOT ARIVERX. Buste diadémé, à droite. Trait au pourtour.\n\nW CHFOHKVYVIVIHOLOIA. Croix latine fourchée, sur un globe, accostée de MY et de ::V, dans un grènetis. Au sommet du type, le diadème est remplacé par un grand Y.\n\nCab. de France, orig. Rousseau. Tiers de sou 0,90\n\nLongpérier, Cat. Rousseau, n° 94.",
+    "source": "Belfort, n° 2469 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B02469\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B02469\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B02469"
+}

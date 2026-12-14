@@ -1,0 +1,34 @@
+{
+  "n": 5479,
+  "king": "Théodebert Ier",
+  "mint": "Indéterminé",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    4
+  ],
+  "id": "B05479",
+  "king_normalized": "Théodebert I",
+  "notice": {
+    "n": 5479,
+    "transcription": {
+      "avers": "DNTHEODBERTYSPO. Buste diadémé, à droite.",
+      "revers": "VICTORIAAC CCAN. Victoire à droite, tenant une couronne. Dans le champ, à gauche, une étoile; à droite, CN. À l’exergue, CON.",
+      "collections": "Musée de Metz. — Cab. de France. Tiers de sou 1,48 et 1,50",
+      "bibliographie": "Voillemier, R. N. 1841, p. 122, pl. v, 10. — Deloche, R. N. 1885. p. 411, vignette, — Prou, Cat. des monn. mérov.. no 40. sans dessin.",
+      "observations": "",
+      "texte": "DNTHEODBERTYSPO. Buste diadémé, à droite.\n\nVICTORIAAC CCAN. Victoire à droite, tenant une couronne. Dans le champ, à gauche, une étoile; à droite, CN. À l’exergue, CON.\n\nMusée de Metz. — Cab. de France. Tiers de sou 1,48 et 1,50\n\nVoillemier, R. N. 1841, p. 122, pl. v, 10. — Deloche, R. N. 1885. p. 411, vignette, — Prou, Cat. des monn. mérov.. no 40. sans dessin."
+    },
+    "texte": "DNTHEODBERTYSPO. Buste diadémé, à droite.\n\nVICTORIAAC CCAN. Victoire à droite, tenant une couronne. Dans le champ, à gauche, une étoile; à droite, CN. À l’exergue, CON.\n\nMusée de Metz. — Cab. de France. Tiers de sou 1,48 et 1,50\n\nVoillemier, R. N. 1841, p. 122, pl. v, 10. — Deloche, R. N. 1885. p. 411, vignette, — Prou, Cat. des monn. mérov.. no 40. sans dessin.",
+    "source": "Belfort, n° 5479 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05479\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05479\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05479\\exemplaires\\btv1b10456069w\\README.md"
+  ],
+  "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B05479"
+}

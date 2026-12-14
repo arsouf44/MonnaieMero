@@ -1,0 +1,39 @@
+# Sigebert III — Marseille
+
+- [B02506](B02506/README.md) — Nom royal / attribution de Belfort
+- [B02507](B02507/README.md) — Nom royal / attribution de Belfort
+- [B02508](B02508/README.md) — Nom royal / attribution de Belfort
+- [B02509](B02509/README.md) — Nom royal / attribution de Belfort
+- [B02510](B02510/README.md) — Nom royal / attribution de Belfort
+- [B02511](B02511/README.md) — Nom royal / attribution de Belfort
+- [B02512](B02512/README.md) — Nom royal / attribution de Belfort
+- [B02513](B02513/README.md) — Nom royal / attribution de Belfort
+- [B02514](B02514/README.md) — Nom royal / attribution de Belfort
+- [B02515](B02515/README.md) — Nom royal / attribution de Belfort
+- [B02516](B02516/README.md) — Nom royal / attribution de Belfort
+- [B02517](B02517/README.md) — Nom royal / attribution de Belfort
+- [B02519](B02519/README.md) — Réintégré sur lecture photographique du nom royal ; voir le dossier de l’exemplaire
+- [B02520](B02520/README.md) — Nom royal / attribution de Belfort
+- [B02521](B02521/README.md) — Nom royal / attribution de Belfort
+- [B02522](B02522/README.md) — Réintégré sur lecture photographique du nom royal ; voir le dossier de l’exemplaire
+- [B02523](B02523/README.md) — Nom royal / attribution de Belfort
+- [B02525](B02525/README.md) — Nom royal / attribution de Belfort
+- [B02526](B02526/README.md) — Nom royal / attribution de Belfort
+- [B02528](B02528/README.md) — Nom royal / attribution de Belfort
+- [B02529](B02529/README.md) — Nom royal / attribution de Belfort
+- [B02530](B02530/README.md) — Nom royal / attribution de Belfort
+- [B02531](B02531/README.md) — Nom royal / attribution de Belfort
+- [B02533](B02533/README.md) — Nom royal / attribution de Belfort
+- [B02534](B02534/README.md) — Nom royal / attribution de Belfort
+- [B02535](B02535/README.md) — Nom royal / attribution de Belfort
+- [B02536](B02536/README.md) — Nom royal / attribution de Belfort
+- [B02537](B02537/README.md) — Nom royal / attribution de Belfort
+- [B02539](B02539/README.md) — Nom royal / attribution de Belfort
+- [B02540](B02540/README.md) — Nom royal / attribution de Belfort
+- [B02541](B02541/README.md) — Nom royal / attribution de Belfort
+- [B02542](B02542/README.md) — Nom royal / attribution de Belfort
+- [B02724](B02724/README.md) — À distinguer des émissions de monétaires homonymes
+- [B02725](B02725/README.md) — À distinguer des émissions de monétaires homonymes
+- [B06255](B06255/README.md) — Nom royal / attribution de Belfort
+- [B06256](B06256/README.md) — Nom royal / attribution de Belfort
+- [B06257](B06257/README.md) — Nom royal / attribution de Belfort

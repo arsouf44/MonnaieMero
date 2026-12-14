@@ -1,0 +1,34 @@
+{
+  "n": 682,
+  "king": "Caribert II",
+  "mint": "Banassac",
+  "year": 629,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    68
+  ],
+  "id": "B00682",
+  "king_normalized": "Caribert II",
+  "notice": {
+    "n": 682,
+    "transcription": {
+      "avers": "+ CHARIBERTYS REX:. Même tête, avec calotte et bouton occipital; tranche du cou perlée; pas de guirlande au pourtour.",
+      "revers": "Mêmes légende et type.",
+      "collections": "Coll. de Moré. Tiers de sou 1,30 D’'Amécourt et de Moré, p. 68, pl. int, 6.",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "+ CHARIBERTYS REX:. Même tête, avec calotte et bouton occipital; tranche du cou perlée; pas de guirlande au pourtour.\n\nMêmes légende et type.\n\nColl. de Moré. Tiers de sou 1,30 D’'Amécourt et de Moré, p. 68, pl. int, 6."
+    },
+    "texte": "+ CHARIBERTYS REX:. Même tête, avec calotte et bouton occipital; tranche du cou perlée; pas de guirlande au pourtour.\n\nMêmes légende et type.\n\nColl. de Moré. Tiers de sou 1,30 D’'Amécourt et de Moré, p. 68, pl. int, 6.",
+    "source": "Belfort, n° 682 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Caribert_II\\Banassac\\B00682\\belfort\\face_1.png",
+    "catalogue\\Caribert_II\\Banassac\\B00682\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Caribert_II\\Banassac\\B00682\\exemplaires\\btv1b104598905\\README.md"
+  ],
+  "path": "catalogue\\Caribert_II\\Banassac\\B00682"
+}

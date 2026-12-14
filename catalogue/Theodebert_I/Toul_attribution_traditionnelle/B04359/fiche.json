@@ -1,0 +1,21 @@
+{
+  "n": 4359,
+  "king": "Théodebert Ier",
+  "mint": "Toul, attribution traditionnelle",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    8
+  ],
+  "id": "B04359",
+  "king_normalized": "Théodebert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359\\exemplaires\\btv1b104560814\\README.md"
+  ],
+  "path": "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359"
+}

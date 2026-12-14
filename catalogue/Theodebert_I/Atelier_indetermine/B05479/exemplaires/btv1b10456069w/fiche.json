@@ -1,0 +1,25 @@
+{
+  "index": 4,
+  "roi": "Théodebert Ier",
+  "atelier": "Indéterminé",
+  "belfort": [
+    5479
+  ],
+  "niveau": "Correspondance avec la gravure ; équivalences secondaires non retenues",
+  "avers_lu": "DN TIEODEB(E)RTVS P[…]",
+  "revers_lu": "VICTORIA […] ; monogramme à droite ; CON[…] à l’exergue",
+  "details": "Buste diadémé à droite ; drapé diagonal ; Victoire ailée, étoile à gauche et monogramme à droite ; flan incomplet en bas du revers.",
+  "controle": "Concordance avec B5479/Prou40 : ne pas substituer le solidus B5471 à ce type à la Victoire. Les équivalences B5482 et B5483 sont interrogatives dans le catalogue et ne sont pas présentées comme acquises.",
+  "prou": "40",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10456069w",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,48",
+    "1,50"
+  ],
+  "photos": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05479\\exemplaires\\btv1b10456069w\\avers.jpg",
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05479\\exemplaires\\btv1b10456069w\\revers.jpg"
+  ]
+}

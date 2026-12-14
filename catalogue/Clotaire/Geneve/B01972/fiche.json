@@ -1,0 +1,16 @@
+{
+  "n": 1972,
+  "king": "Clotaire (II ?)",
+  "mint": "Genève",
+  "year": 584,
+  "status": "Souverain non précisé par la légende",
+  "id": "B01972",
+  "king_normalized": "Clotaire",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Clotaire\\Geneve\\B01972\\belfort\\face_1.png",
+    "catalogue\\Clotaire\\Geneve\\B01972\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clotaire\\Geneve\\B01972"
+}

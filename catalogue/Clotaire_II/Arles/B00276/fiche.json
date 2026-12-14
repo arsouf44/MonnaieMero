@@ -1,0 +1,34 @@
+{
+  "n": 276,
+  "king": "Clotaire II",
+  "mint": "Arles",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    18
+  ],
+  "id": "B00276",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 276,
+    "transcription": {
+      "avers": "CLOTH ARIVS RE. Buste diadémé, à droite.",
+      "revers": "VICTVRI CNIOVSA (lecture de Belfort). Croix latine soudée sur une base, au-dessus d’un globe, accostée de AR et du chiffre VII, dans un grènetis. Trait simple au pourtour.",
+      "collections": "Cabinet de France. Tiers de sou : 1,20 g.",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "CLOTH ARIVS RE. Buste diadémé, à droite.\n\nVICTVRI CNIOVSA (lecture de Belfort). Croix latine soudée sur une base, au-dessus d’un globe, accostée de AR et du chiffre VII, dans un grènetis. Trait simple au pourtour.\n\nCabinet de France. Tiers de sou : 1,20 g."
+    },
+    "texte": "CLOTH ARIVS RE. Buste diadémé, à droite.\n\nVICTVRI CNIOVSA (lecture de Belfort). Croix latine soudée sur une base, au-dessus d’un globe, accostée de AR et du chiffre VII, dans un grènetis. Trait simple au pourtour.\n\nCabinet de France. Tiers de sou : 1,20 g.",
+    "source": "Belfort, n° 276 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Arles\\B00276\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Arles\\B00276\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Arles\\B00276\\exemplaires\\btv1b10457672s\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Arles\\B00276"
+}

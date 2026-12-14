@@ -1,0 +1,25 @@
+{
+  "index": 18,
+  "roi": "Clotaire II",
+  "atelier": "Arles",
+  "belfort": [
+    276,
+    281
+  ],
+  "avers_lu": "CLOTHARIVS REX",
+  "revers_lu": "[…]C[…]LOTARI ; A–R ; VII",
+  "details": "Buste à droite, boucles globuleuses derrière l’oreille, gros globule sur l’épaule ; croix latine sur une base et un globe ; lettres A–R et chiffre VII dans un grènetis ; éclat de flan en bas à droite de l’avers.",
+  "controle": "Le champ comporte A/R, non V/A. La titulature royale complète et le revers correspondent à B276=281/Prou1363. Ancien candidat B4657 rejeté : sa légende abrégée CHLO::TARI et ses lettres VA ne conviennent pas.",
+  "prou": "1363",
+  "niveau": "Correspondance de type ; ancienne attribution rectifiée",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457672s",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,20"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_II\\Arles\\B00276\\exemplaires\\btv1b10457672s\\avers.jpg",
+    "catalogue\\Clotaire_II\\Arles\\B00276\\exemplaires\\btv1b10457672s\\revers.jpg"
+  ]
+}

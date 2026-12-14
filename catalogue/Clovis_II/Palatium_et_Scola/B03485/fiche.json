@@ -1,0 +1,16 @@
+{
+  "n": 3485,
+  "king": "Clovis II",
+  "mint": "Palatium et Scola",
+  "year": 639,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B03485",
+  "king_normalized": "Clovis II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Clovis_II\\Palatium_et_Scola\\B03485\\belfort\\face_1.png",
+    "catalogue\\Clovis_II\\Palatium_et_Scola\\B03485\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clovis_II\\Palatium_et_Scola\\B03485"
+}

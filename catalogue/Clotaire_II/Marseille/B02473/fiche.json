@@ -1,0 +1,34 @@
+{
+  "n": 2473,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    24
+  ],
+  "id": "B02473",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 2473,
+    "transcription": {
+      "avers": "YCHLOTA RIVEREX. Buste diadémé, à droite. Renflement au pourtour.",
+      "revers": "W CHLOTARIVAREX. Croix latine fourchée, sur une base fourchée, au-dessus d’un globe, accostée de MA et de :: +, dans un grènetis. Renflement au pourtour.",
+      "collections": "",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "YCHLOTA RIVEREX. Buste diadémé, à droite. Renflement au pourtour.\n\nW CHLOTARIVAREX. Croix latine fourchée, sur une base fourchée, au-dessus d’un globe, accostée de MA et de :: +, dans un grènetis. Renflement au pourtour."
+    },
+    "texte": "YCHLOTA RIVEREX. Buste diadémé, à droite. Renflement au pourtour.\n\nW CHLOTARIVAREX. Croix latine fourchée, sur une base fourchée, au-dessus d’un globe, accostée de MA et de :: +, dans un grènetis. Renflement au pourtour.",
+    "source": "Belfort, n° 2473 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B02473\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B02473\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Marseille\\B02473\\exemplaires\\btv1b104576989\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B02473"
+}

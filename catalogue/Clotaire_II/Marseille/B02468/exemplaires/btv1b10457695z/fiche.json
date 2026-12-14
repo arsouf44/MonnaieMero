@@ -1,0 +1,28 @@
+{
+  "index": 22,
+  "roi": "Clotaire II",
+  "atelier": "Marseille",
+  "belfort": [
+    2468
+  ],
+  "avers_lu": "CHLOTARIVS R[…]",
+  "revers_lu": "VICTVRIA […]LOTARI, avec lettres déformées",
+  "details": "Profil à droite, trois globules et un pendant à la nuque ; croix à bras fourchus sur une base, globe dessous ; trois points à gauche et un signe en V à droite sous MA ; flan aplati en haut à gauche.",
+  "controle": "Roi et Marseille établis par le nom et MA. B2468 est le meilleur rapprochement visuel après reprise ; B2466 initialement proposé est moins proche. La variante exacte reste à contrôler, notamment les marques pondérales : pas de numéro exact affirmé. Seconde confrontation avec la notice originale B2468 : même croix fourchue et mêmes points pris jadis pour XXI ; retenu seulement comme rapprochement de type, pas comme identité de variante.",
+  "prou": "",
+  "niveau": "Rapprochement de type ; variante exacte non certifiée",
+  "rapprochement": [
+    2468
+  ],
+  "selection": false,
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457695z",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,40"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_II\\Marseille\\B02468\\exemplaires\\btv1b10457695z\\avers.jpg",
+    "catalogue\\Clotaire_II\\Marseille\\B02468\\exemplaires\\btv1b10457695z\\revers.jpg"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "n": 2547,
+  "king": "Childéric II",
+  "mint": "Marseille",
+  "year": 657,
+  "status": "Émissions conjointes et individuelles ; voir la notice originale",
+  "audit_indices": [
+    40
+  ],
+  "id": "B02547",
+  "king_normalized": "Childéric II",
+  "notice": {
+    "n": 2547,
+    "transcription": {
+      "avers": "CHILDER ICVS REX. Buste à mi-corps, diadémé, à droite, diadème sommé d'une croix. Dans le champ, à droite, une croix sur un globe.",
+      "revers": "°MASILIF-CIVITATIS. Croix latine soudée sur une base, au-dessus d'un globe, accostée de MA et de globules rappelant le chiffre pondéral.",
+      "collections": "Cab. de France, orig. Rousseau. Sol d’or 3,40",
+      "bibliographie": "Longpérier, Cat. Rousseau, p. 36, n° 105.",
+      "observations": "",
+      "texte": "CHILDER ICVS REX. Buste à mi-corps, diadémé, à droite, diadème sommé d'une croix. Dans le champ, à droite, une croix sur un globe.\n\n°MASILIF-CIVITATIS. Croix latine soudée sur une base, au-dessus d'un globe, accostée de MA et de globules rappelant le chiffre pondéral.\n\nCab. de France, orig. Rousseau. Sol d’or 3,40\n\nLongpérier, Cat. Rousseau, p. 36, n° 105."
+    },
+    "texte": "CHILDER ICVS REX. Buste à mi-corps, diadémé, à droite, diadème sommé d'une croix. Dans le champ, à droite, une croix sur un globe.\n\n°MASILIF-CIVITATIS. Croix latine soudée sur une base, au-dessus d'un globe, accostée de MA et de globules rappelant le chiffre pondéral.\n\nCab. de France, orig. Rousseau. Sol d’or 3,40\n\nLongpérier, Cat. Rousseau, p. 36, n° 105.",
+    "source": "Belfort, n° 2547 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Childeric_II\\Marseille\\B02547\\belfort\\face_1.png",
+    "catalogue\\Childeric_II\\Marseille\\B02547\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Childeric_II\\Marseille\\B02547\\exemplaires\\btv1b10457723j\\README.md",
+    "catalogue\\Childeric_II\\Marseille\\B02547\\exemplaires\\v11_0586\\README.md"
+  ],
+  "path": "catalogue\\Childeric_II\\Marseille\\B02547"
+}

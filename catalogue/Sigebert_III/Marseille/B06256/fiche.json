@@ -1,0 +1,19 @@
+{
+  "n": 6256,
+  "king": "Sigebert III",
+  "mint": "Marseille",
+  "year": 634,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    36
+  ],
+  "id": "B06256",
+  "king_normalized": "Sigebert III",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Sigebert_III\\Marseille\\B06256\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Marseille\\B06256\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Sigebert_III\\Marseille\\B06256"
+}

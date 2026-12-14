@@ -1,0 +1,22 @@
+{
+  "index": 13,
+  "roi": "Dagobert Ier",
+  "atelier": "Atelier palatin, localisation non inscrite",
+  "belfort": [
+    3483
+  ],
+  "avers_lu": "[…]BERTHVS REX",
+  "revers_lu": "+ MONETA PALAT[…] ; EL–IG",
+  "details": "Buste à droite avec collier de grosses perles ; croix pattée chrismée à droite, sur un petit degré, accostée de EL et IG.",
+  "controle": "Lien Gallica exact dans Kind/Prou694 ; légende MONETA PALAT et croix chrismée concordent avec B3483. Ne pas convertir le terme palatin en nom de ville certain.",
+  "prou": "694",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10456470s",
+  "poids_g": 1.39,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Dagobert_I\\Atelier_palatin_localisation_non_inscrite\\B03483\\exemplaires\\btv1b10456470s\\avers.jpg",
+    "catalogue\\Dagobert_I\\Atelier_palatin_localisation_non_inscrite\\B03483\\exemplaires\\btv1b10456470s\\revers.jpg"
+  ]
+}

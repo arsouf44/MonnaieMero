@@ -1,0 +1,22 @@
+{
+  "index": 55,
+  "roi": "Caribert II",
+  "atelier": "Banassac",
+  "belfort": [
+    683
+  ],
+  "avers_lu": "+ CHARIBERTVS REX",
+  "revers_lu": "BANNIACIACO FIIT",
+  "details": "Portrait dans un cercle intérieur, tête avec calotte et bouton occipital ; diadème en courbe, petit appendice derrière la tête ; calice et croix ; T final distinct au-dessus de la croix.",
+  "controle": "La calotte, le cercle intérieur, le début +CHARIBERTVS et le revers concordent avec B683/Prou2058. B685 est rejeté : début de légende et disposition du diadème différents.",
+  "prou": "2058",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10458402g",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Caribert_II\\Banassac\\B00683\\exemplaires\\btv1b10458402g\\avers.jpg",
+    "catalogue\\Caribert_II\\Banassac\\B00683\\exemplaires\\btv1b10458402g\\revers.jpg"
+  ]
+}

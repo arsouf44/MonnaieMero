@@ -1,0 +1,22 @@
+{
+  "index": 65,
+  "roi": "Clovis II",
+  "atelier": "Paris",
+  "belfort": [
+    3365
+  ],
+  "avers_lu": "CHLODOVEVS REX ; début partiellement hors flan",
+  "revers_lu": "PARISIVS IN CIVE + ; ELI–GI dans le champ",
+  "details": "Buste à droite, collier perlé et cheveux dressés ; grande croix ancrée avec oméga inversé, signature ELI/GI ; petit globule ou pied sous la hampe ; flan échancré à droite.",
+  "controle": "Lien Gallica exact dans Kind/Felder-Prou687a : nom royal CHLODOVEVS, ville PARISIVS et signature d’Eligius. Correspondance de type B3365, et non identité avec les anciens exemplaires cités.",
+  "prou": "687a",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10459762f",
+  "poids_g": 1.26,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Clovis_II\\Paris\\B03365\\exemplaires\\btv1b10459762f\\avers.jpg",
+    "catalogue\\Clovis_II\\Paris\\B03365\\exemplaires\\btv1b10459762f\\revers.jpg"
+  ]
+}

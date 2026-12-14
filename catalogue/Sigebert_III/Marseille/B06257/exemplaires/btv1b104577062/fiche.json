@@ -1,0 +1,25 @@
+{
+  "index": 28,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    6257,
+    2542
+  ],
+  "avers_lu": "SEGIBERTVS R[…]",
+  "revers_lu": "VICTVRIA SEGI[…] ; graphies rétrogrades par endroits",
+  "details": "Profil à droite et diadème perlé ; trois globules devant le nez ; croix fourchue et base fourchue, M/A et XXI ; globe ; vêtement à trois globules sur la poitrine.",
+  "controle": "B6257 montre les mêmes trois globules devant le visage et le même revers à XXI ; Prou1396 confirme SEGIBERTVS et VICTVRIA SEGI(BERTI). B2509 est rejeté : il exige un N dans le champ, absent ici.",
+  "prou": "1396",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104577062",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "3,73"
+  ],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B06257\\exemplaires\\btv1b104577062\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B06257\\exemplaires\\btv1b104577062\\revers.jpg"
+  ]
+}

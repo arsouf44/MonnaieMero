@@ -1,0 +1,16 @@
+{
+  "n": 2301,
+  "king": "Childebert II (attribution Belfort)",
+  "mint": "Lyon",
+  "year": 575,
+  "status": "Monogramme / ancienne attribution royale discutée",
+  "id": "B02301",
+  "king_normalized": "Childebert II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Childebert_II\\Lyon\\B02301\\belfort\\face_1.png",
+    "catalogue\\Childebert_II\\Lyon\\B02301\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Childebert_II\\Lyon\\B02301"
+}

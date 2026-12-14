@@ -1,0 +1,22 @@
+{
+  "index": 38,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    2536
+  ],
+  "avers_lu": "MASILIA, avec signes déformés",
+  "revers_lu": "SIGIBERTVS RIX ; plusieurs lettres périphériques écrasées",
+  "details": "Profil à droite, menton bouleté ; ligne de perles SOUS le vêtement ; bord inférieur de l’avers souligné de traits ; croix entre M/A, base et globe ; fente en bas à droite de l’avers.",
+  "controle": "Les trois variantes B2534,2535,2536 ont été confrontées : ligne de perles sous le buste et bordure correspondent à B2536, plutôt qu’au portrait sans cette ligne de B2535. Concordance documentaire Prou1411.",
+  "prou": "1411",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457721n",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B02536\\exemplaires\\btv1b10457721n\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B02536\\exemplaires\\btv1b10457721n\\revers.jpg"
+  ]
+}

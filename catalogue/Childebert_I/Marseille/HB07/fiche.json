@@ -1,0 +1,20 @@
+{
+  "id": "HB07",
+  "n": null,
+  "king": "Childebert Ier (attribution CGB)",
+  "mint": "Marseille ? / atelier incertain",
+  "year": 511,
+  "status": "Complément en argent : type nominal apparenté aux bronzes B.5454–5456",
+  "modern_note": "Complément pour le métal et la dénomination ; ce n’est pas un nouveau type nominal indépendant des bronzes B.5454–5456. La notice CGB renvoie à Schiesser, figure 47 (Cahiers Ernest-Babelon 13.35.1.2).",
+  "research_source": "https://www.cgbfr.com/royaume-franc-childebert-ier-argenteus-leger-au-chrisme-ttb-,bmv_951147,a.html",
+  "transcription": {
+    "avers": "EL / DEBE / TIR. Légende répartie sur trois lignes, lue par CGB comme le nom de Childebert.",
+    "revers": "Chrisme aux branches trifides, dans une guirlande végétale.",
+    "collections": "Argenteus léger en argent : 0,09 g ; 8 mm ; axe 7 h. Ancienne collection Raymond D. ; CGB, vente du 10 décembre 2024."
+  },
+  "king_normalized": "Childebert I",
+  "photographic_specimens": [
+    "catalogue\\Childebert_I\\Marseille\\HB07\\exemplaires\\bmv_951147\\README.md"
+  ],
+  "path": "catalogue\\Childebert_I\\Marseille\\HB07"
+}

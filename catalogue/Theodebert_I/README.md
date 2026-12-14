@@ -1,0 +1,21 @@
+# Théodebert I
+
+- [Arles](Arles/README.md) — 2 références
+- [Indéterminé ; attribution ancienne à Trèves discutée](Atelier_indetermine/README.md) — 28 références
+- [Besançon](Besancon/README.md) — 1 références
+- [Bonn (attribution Belfort)](Bonn/README.md) — 2 références
+- [Cologne](Cologne/README.md) — 1 références
+- [Laon (attribution Belfort)](Laon/README.md) — 2 références
+- [Laon, attribution traditionnelle par le monogramme](Laon_attribution_traditionnelle_par_le_monogramme/README.md) — 2 références
+- [Lyon (attribution Belfort)](Lyon/README.md) — 6 références
+- [Mayence / Mogunciacum](Mayence/README.md) — 1 références
+- [Metz](Metz/README.md) — 3 références
+- [Mouzon](Mouzon/README.md) — 1 références
+- [Périgueux (attribution Belfort)](Perigueux/README.md) — 1 références
+- [Reims](Reims/README.md) — 2 références
+- [Reims, attribution traditionnelle](Reims_attribution_traditionnelle/README.md) — 3 références
+- [Toul](Toul/README.md) — 1 références
+- [Toul, attribution traditionnelle](Toul_attribution_traditionnelle/README.md) — 2 références
+- [Trèves (attribution Belfort)](Treves/README.md) — 3 références
+- [Verdun (attribution Belfort)](Verdun/README.md) — 1 références
+- [Vienne](Vienne/README.md) — 1 références

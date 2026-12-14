@@ -1,0 +1,24 @@
+{
+  "index": 61,
+  "roi": "Childéric II",
+  "atelier": "Marseille",
+  "belfort": [
+    6258
+  ],
+  "avers_lu": "CHILDR + ICVS R[…] ",
+  "revers_lu": "MASILIE CIVITATI, partiellement effacé",
+  "details": "Buste à droite, croix sommitale, petit signe en sablier pommetté devant le visage ; vêtement à longues bandes ; M/A, groupes de globules, base et globe aplati ; métal visuellement pâle, grandes fissures.",
+  "controle": "Même type à signe pommetté que le n°43 de cet inventaire, mais exemplaire matériel différent : fissures, lacunes et flan ne coïncident pas. Conservé séparément. Le rapprochement B2555 est écarté, car il omet ce signe du champ.",
+  "prou": "",
+  "niveau": "Correspondance de type ; second exemplaire conservé",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104596355",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "3,86"
+  ],
+  "photos": [
+    "catalogue\\Childeric_II\\Marseille\\B06258\\exemplaires\\btv1b104596355\\avers.jpg",
+    "catalogue\\Childeric_II\\Marseille\\B06258\\exemplaires\\btv1b104596355\\revers.jpg"
+  ]
+}

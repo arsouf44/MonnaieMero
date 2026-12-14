@@ -1,0 +1,28 @@
+{
+  "n": 646,
+  "king": "Childebert II",
+  "mint": "Javols / Gabales",
+  "year": 575,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    75
+  ],
+  "id": "B00646",
+  "king_normalized": "Childebert II",
+  "notice": {
+    "n": 646,
+    "texte": "-GV ВУORVM (VM liés) . Tête à droite, détachée d'un buste hémi￾hexagonal très élevé, imitant les monnaies wisigothes d'Hermenegilde (579-\n585) .\nR. HOLDECEBL (pour HILDEBERTI) . Calice à deux anses surmonté\nd'une croix.",
+    "tome": 1,
+    "page_pdf": 205,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Childebert_II\\Javols\\B00646\\belfort\\face_1.png",
+    "catalogue\\Childebert_II\\Javols\\B00646\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Childebert_II\\Javols\\B00646\\exemplaires\\complement_75\\README.md"
+  ],
+  "path": "catalogue\\Childebert_II\\Javols\\B00646"
+}

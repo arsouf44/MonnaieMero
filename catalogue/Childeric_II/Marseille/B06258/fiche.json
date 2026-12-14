@@ -1,0 +1,36 @@
+{
+  "n": 6258,
+  "king": "Childéric II",
+  "mint": "Marseille",
+  "year": 662,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    43,
+    61
+  ],
+  "id": "B06258",
+  "king_normalized": "Childéric II",
+  "notice": {
+    "n": 6258,
+    "transcription": {
+      "avers": "CHILDRICVSR. Buste diadémé, à droite; devant le profil, pommetté à chaque extrémité.",
+      "revers": "MASILIE CIVITATI. Croix latine soudée sur un degré, au-dessus d’un globe aplati, accostée de MA et de : : *., dans un grènetis. Trait au pourtour.",
+      "collections": "Cab. de France. Sol d'or päle 3.86",
+      "bibliographie": "Prou, Cat. des monn. mérov., 1415.",
+      "observations": "",
+      "texte": "CHILDRICVSR. Buste diadémé, à droite; devant le profil, pommetté à chaque extrémité.\n\nMASILIE CIVITATI. Croix latine soudée sur un degré, au-dessus d’un globe aplati, accostée de MA et de : : *., dans un grènetis. Trait au pourtour.\n\nCab. de France. Sol d'or päle 3.86\n\nProu, Cat. des monn. mérov., 1415."
+    },
+    "texte": "CHILDRICVSR. Buste diadémé, à droite; devant le profil, pommetté à chaque extrémité.\n\nMASILIE CIVITATI. Croix latine soudée sur un degré, au-dessus d’un globe aplati, accostée de MA et de : : *., dans un grènetis. Trait au pourtour.\n\nCab. de France. Sol d'or päle 3.86\n\nProu, Cat. des monn. mérov., 1415.",
+    "source": "Belfort, n° 6258 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Childeric_II\\Marseille\\B06258\\belfort\\face_1.png",
+    "catalogue\\Childeric_II\\Marseille\\B06258\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Childeric_II\\Marseille\\B06258\\exemplaires\\btv1b10457726w\\README.md",
+    "catalogue\\Childeric_II\\Marseille\\B06258\\exemplaires\\btv1b104596355\\README.md"
+  ],
+  "path": "catalogue\\Childeric_II\\Marseille\\B06258"
+}

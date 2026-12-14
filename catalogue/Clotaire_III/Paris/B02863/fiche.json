@@ -1,0 +1,19 @@
+{
+  "n": 2863,
+  "king": "Clotaire III — attribution publiée, discutée dans le catalogue BnF",
+  "mint": "Paris",
+  "year": 584,
+  "status": "Attribution royale et atelier discutés",
+  "audit_indices": [
+    66
+  ],
+  "id": "B02863",
+  "king_normalized": "Clotaire III",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Clotaire_III\\Paris\\B02863\\belfort\\face_1.png",
+    "catalogue\\Clotaire_III\\Paris\\B02863\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clotaire_III\\Paris\\B02863"
+}

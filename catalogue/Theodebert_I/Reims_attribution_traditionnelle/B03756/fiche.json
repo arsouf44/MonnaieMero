@@ -1,0 +1,34 @@
+{
+  "n": 3756,
+  "king": "Théodebert Ier",
+  "mint": "Reims, attribution traditionnelle",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    7
+  ],
+  "id": "B03756",
+  "king_normalized": "Théodebert I",
+  "notice": {
+    "n": 3756,
+    "transcription": {
+      "avers": "DNTHEODEBERTVSG. Buste diadémé, à droite. Trait au pourtour.",
+      "revers": "VICTORIAACC CAN; AN liés. Victoire à droite, tenant un diadème ; derrière elle, une étoile; devant, RE en monogramme. À l’exergue, CONOB. Trait au pourtour.",
+      "collections": "Cab. de France. Tiers de sou 1,38",
+      "bibliographie": "Maxe-Werly, R. B. 1888, p. 548, pl. xiv, 2.",
+      "observations": "",
+      "texte": "DNTHEODEBERTVSG. Buste diadémé, à droite. Trait au pourtour.\n\nVICTORIAACC CAN; AN liés. Victoire à droite, tenant un diadème ; derrière elle, une étoile; devant, RE en monogramme. À l’exergue, CONOB. Trait au pourtour.\n\nCab. de France. Tiers de sou 1,38\n\nMaxe-Werly, R. B. 1888, p. 548, pl. xiv, 2."
+    },
+    "texte": "DNTHEODEBERTVSG. Buste diadémé, à droite. Trait au pourtour.\n\nVICTORIAACC CAN; AN liés. Victoire à droite, tenant un diadème ; derrière elle, une étoile; devant, RE en monogramme. À l’exergue, CONOB. Trait au pourtour.\n\nCab. de France. Tiers de sou 1,38\n\nMaxe-Werly, R. B. 1888, p. 548, pl. xiv, 2.",
+    "source": "Belfort, n° 3756 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756\\exemplaires\\btv1b104560799\\README.md"
+  ],
+  "path": "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756"
+}

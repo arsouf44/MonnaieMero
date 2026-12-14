@@ -1,0 +1,26 @@
+{
+  "index": 66,
+  "roi": "Clotaire III — attribution publiée, discutée dans le catalogue BnF",
+  "atelier": "Paris",
+  "belfort": [
+    6304,
+    2863
+  ],
+  "avers_lu": "CLOTHAVIVS REX, avec lettres marginales hors flan",
+  "revers_lu": "+ VVANDELENO M[…] ",
+  "details": "Profil à droite, diadème simple et collier à deux gros globules ; croix pattée portant un oméga inversé, petit globe sous le pied ; grandes lettres périphériques ; monnaie au flan épais.",
+  "controle": "Identifiant signalé par l’utilisateur ; identité avec la photo BnF publiée sous Clotaire III sur Wikipédia. Le catalogue Kind/Felder-Prou692a lie explicitement cet identifiant à ClotaireIII avec un point d’interrogation. B6304/2863 documentent le type de Wandelenus, mais leur ancienne attribution ne résout pas à elle seule le règne.",
+  "prou": "692a",
+  "niveau": "Identité photographique et lien BnF exact ; attribution du règne discutée",
+  "wiki": "https://commons.wikimedia.org/wiki/File:Tiers_de_sou_de_Clotaire_III_frapp%C3%A9_%C3%A0_Paris.jpeg",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tiers_de_sou_de_Clotaire_III_frapp%C3%A9_%C3%A0_Paris.jpeg",
+  "poids_g": 1.18,
+  "poids_historiques_belfort_g": [
+    "1,20"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_III\\Paris\\B06304\\exemplaires\\btv1b10459776n\\avers.jpg",
+    "catalogue\\Clotaire_III\\Paris\\B06304\\exemplaires\\btv1b10459776n\\revers.jpg"
+  ]
+}

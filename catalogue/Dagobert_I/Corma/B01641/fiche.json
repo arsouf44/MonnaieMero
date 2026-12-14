@@ -1,0 +1,23 @@
+{
+  "n": 1641,
+  "king": "Dagobert Ier (attribution Belfort)",
+  "mint": "Corma",
+  "year": 623,
+  "status": "Attribution historique du Belfort ; à distinguer d’une réattribution moderne",
+  "id": "B01641",
+  "king_normalized": "Dagobert I",
+  "notice": {
+    "n": 1641,
+    "texte": "- + CORMA VICO. Tête de face, dans le style des sceaux méro￾vingiens . Deux mèches de cheveux partent du sommet de la tête, de chaque\ncôté et descendent jusqu'aux épaules en passant derrière les oreilles dont la\ndimension est exagérée ; des globules entourent le menton pour représenter\nla barbe . La croisette initiale est placée sur la tête, au sommet du type .\nR. DACOBERTVS R. Croix grecque pattée, accostée des débris de A et\nWsuspendus aux bras ; dans une couronne de perles .\n08\nColl. de P. d'Amécourt, orig. Charvet .\nD'Amécourt, Cenoman. , nos 18 et 127, p. 195 .\nBADOLENVS\nT. de s . 1,15",
+    "tome": 1,
+    "page_pdf": 487,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Dagobert_I\\Corma\\B01641\\belfort\\face_1.png",
+    "catalogue\\Dagobert_I\\Corma\\B01641\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Dagobert_I\\Corma\\B01641"
+}

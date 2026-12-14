@@ -1,0 +1,24 @@
+{
+  "index": 43,
+  "roi": "Childéric II",
+  "atelier": "Marseille",
+  "belfort": [
+    6258
+  ],
+  "avers_lu": "CHILDR + ICVS R[…] ",
+  "revers_lu": "MASILIE […] CIVITATI",
+  "details": "Buste à droite, longs plis du manteau et croix sommitale ; petit signe en sablier à extrémités globulaires devant la bouche ; croix entre M/A, quatre points sous M et deux sous A ; globe aplati.",
+  "controle": "Le signe pommetté devant le visage, le vêtement et la disposition des points correspondent aux gravures B6258/Prou1415. Ce détail écarte B2548, retenu à tort auparavant.",
+  "prou": "1415",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457726w",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "3,86"
+  ],
+  "photos": [
+    "catalogue\\Childeric_II\\Marseille\\B06258\\exemplaires\\btv1b10457726w\\avers.jpg",
+    "catalogue\\Childeric_II\\Marseille\\B06258\\exemplaires\\btv1b10457726w\\revers.jpg"
+  ]
+}

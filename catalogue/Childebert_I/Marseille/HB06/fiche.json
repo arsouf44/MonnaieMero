@@ -1,0 +1,20 @@
+{
+  "id": "HB06",
+  "n": null,
+  "king": "Childebert Ier (attribution CGB)",
+  "mint": "Marseille ? / atelier incertain",
+  "year": 511,
+  "status": "Variante annoncée inédite par CGB ; B.-, P.-",
+  "modern_note": "Le titre commercial mentionne un chrisme, mais le commentaire et la photographie montrent un monogramme au revers. Le nom CHILDEBERTV figure dans la légende de l’autre face. L’attribution au premier Childebert et l’atelier restent celles du catalogue.",
+  "research_source": "https://www.cgb.fr/royaume-franc-childebert-ier-argenteus-leger-au-chrisme-ttb-ttb-,bmv_1043927,a.html",
+  "transcription": {
+    "avers": "CHILDEBERTV. Croix.",
+    "revers": "Monogramme comportant notamment BNED, entre C et S, selon la description du vendeur.",
+    "collections": "Argenteus léger en argent : 0,10 g ; 8 mm ; axe 12 h. CGB, vente du 23 septembre 2025."
+  },
+  "king_normalized": "Childebert I",
+  "photographic_specimens": [
+    "catalogue\\Childebert_I\\Marseille\\HB06\\exemplaires\\bmv_1043927\\README.md"
+  ],
+  "path": "catalogue\\Childebert_I\\Marseille\\HB06"
+}

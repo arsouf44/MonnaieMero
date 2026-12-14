@@ -1,0 +1,19 @@
+{
+  "id": "HB04",
+  "n": null,
+  "king": "Sigebert I",
+  "mint": "Provence / atelier indéterminé",
+  "year": 561,
+  "status": "Complément bibliographique hors Belfort ; aucune revendication d’inédit actuel",
+  "transcription": {
+    "avers": "SI / BER / TI, en trois lignes rétrogrades, selon la publication.",
+    "revers": "Chrisme à branches trifides rétrograde.",
+    "collections": "Argenteus léger : 0,09 g.",
+    "bibliographie": "P. Schiesser, Le système trimétallique provençal de Théodebert (534–548), 2018, p. 73, fig. 49 ; renvoi à Poindessault, 1998, n° 355.",
+    "observations": ""
+  },
+  "modern_note": "Argenteus léger, 0,09 g. Nom SI / BER / TI en trois lignes rétrogrades. Schiesser, 2018, p. 73, fig. 49 ; Poindessault, 1998, n° 355.",
+  "king_normalized": "Sigebert I",
+  "photographic_specimens": [],
+  "path": "catalogue\\Sigebert_I\\Provence\\HB04"
+}

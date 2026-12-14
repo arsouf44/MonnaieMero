@@ -1,0 +1,23 @@
+{
+  "index": 27,
+  "roi": "Dagobert Ier",
+  "atelier": "Marseille",
+  "belfort": [
+    2500,
+    2581
+  ],
+  "avers_lu": "DAGOBERTVS R[…]",
+  "revers_lu": "ELEGIVS […]",
+  "details": "Profil à droite, front portant une bande de perles et manteau à bande diagonale ; croix à bras fourchus, base fourchue et globe ; M/A ; deux gros globules au-dessus des lettres et petits groupes au-dessous.",
+  "controle": "Lecture DAGOBERTVS, signature d’Eligius et disposition des globules concordent avec B2500=2581/Prou1395. Les précédents candidats B2496/2498 à un autre dessin de revers ne sont pas conservés.",
+  "prou": "1395",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457705m",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Dagobert_I\\Marseille\\B02500\\exemplaires\\btv1b10457705m\\avers.jpg",
+    "catalogue\\Dagobert_I\\Marseille\\B02500\\exemplaires\\btv1b10457705m\\revers.jpg"
+  ]
+}

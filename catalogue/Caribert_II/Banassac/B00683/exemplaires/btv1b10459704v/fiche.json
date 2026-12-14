@@ -1,0 +1,22 @@
+{
+  "index": 64,
+  "roi": "Caribert II",
+  "atelier": "Banassac",
+  "belfort": [
+    683
+  ],
+  "avers_lu": "+ CHARIBERTVS REX",
+  "revers_lu": "BANNIACIACO FIIT",
+  "details": "Tête à droite dans un cercle, calotte rayonnante et bouton occipital ; cou sans rang de perles ; deux globules sous la bouche ; calice à anses ouvertes et croix ; flan de forme quadrangulaire arrondie.",
+  "controle": "Cercle intérieur, calotte, début de titulature et revers correspondent au type B683. Second exemplaire distinct du n°55 par le flan, le portrait et les anses ; pas de fusion des deux images.",
+  "prou": "",
+  "niveau": "Correspondance de type ; second exemplaire conservé",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10459704v",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Caribert_II\\Banassac\\B00683\\exemplaires\\btv1b10459704v\\avers.jpg",
+    "catalogue\\Caribert_II\\Banassac\\B00683\\exemplaires\\btv1b10459704v\\revers.jpg"
+  ]
+}

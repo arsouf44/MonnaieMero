@@ -1,0 +1,16 @@
+{
+  "n": 4937,
+  "king": "Sigebert III",
+  "mint": "Viviers",
+  "year": 634,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B04937",
+  "king_normalized": "Sigebert III",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Sigebert_III\\Viviers\\B04937\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Viviers\\B04937\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Sigebert_III\\Viviers\\B04937"
+}

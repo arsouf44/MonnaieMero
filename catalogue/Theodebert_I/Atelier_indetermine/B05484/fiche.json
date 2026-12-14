@@ -1,0 +1,29 @@
+{
+  "n": 5484,
+  "king": "Théodebert Ier (attribution Belfort)",
+  "mint": "Indéterminé",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B05484",
+  "king_normalized": "Théodebert I",
+  "notice": {
+    "n": 5484,
+    "transcription": {
+      "avers": "DNTHEODEBERTVS. Buste diadémé, à droite. Guirlande au pourtour.",
+      "revers": "VICTORIA ACCCA. Victoire à droite, tenant une couronne. Dans le champ, à gauche, une étoile; à droite, monogramme. À l’exergue, CONOB. Guirlande au pourtour.",
+      "collections": "Cab. de France. Tiers de sou 1,45 Attribué par d'Amécourt à Chälons-sur-Marne.",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "DNTHEODEBERTVS. Buste diadémé, à droite. Guirlande au pourtour.\n\nVICTORIA ACCCA. Victoire à droite, tenant une couronne. Dans le champ, à gauche, une étoile; à droite, monogramme. À l’exergue, CONOB. Guirlande au pourtour.\n\nCab. de France. Tiers de sou 1,45 Attribué par d'Amécourt à Chälons-sur-Marne."
+    },
+    "texte": "DNTHEODEBERTVS. Buste diadémé, à droite. Guirlande au pourtour.\n\nVICTORIA ACCCA. Victoire à droite, tenant une couronne. Dans le champ, à gauche, une étoile; à droite, monogramme. À l’exergue, CONOB. Guirlande au pourtour.\n\nCab. de France. Tiers de sou 1,45 Attribué par d'Amécourt à Chälons-sur-Marne.",
+    "source": "Belfort, n° 5484 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05484\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05484\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B05484"
+}

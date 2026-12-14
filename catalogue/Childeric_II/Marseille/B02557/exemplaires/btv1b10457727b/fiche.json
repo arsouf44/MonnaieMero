@@ -1,0 +1,26 @@
+{
+  "index": 44,
+  "roi": "Childéric II",
+  "atelier": "Marseille",
+  "belfort": [
+    2557
+  ],
+  "avers_lu": "CHILDERICVS REX",
+  "revers_lu": "MASILIE CIVITAT[…] ",
+  "details": "Buste à droite ; cheveux dressés ; pas de croix sommitale distincte ni de marque C/O/EL devant le visage ; vêtement à plis profonds ; croix entre M/A, base et globe, sans groupe de points clairement lisible sous les lettres.",
+  "controle": "Nom royal et atelier assurés. B2557 est un rapprochement plus pertinent que B2548, mais le détail du revers ne suffit pas à certifier la variante : aucun numéro exact n’est affirmé. Deuxième confrontation à la notice originale B2557 : concordance du profil, absence de marque devant le visage et même légende de ville ; les points pondéraux décrits par Belfort ne sont pas lisibles ici.",
+  "prou": "",
+  "niveau": "Rapprochement de type ; variante exacte non certifiée",
+  "rapprochement": [
+    2557
+  ],
+  "selection": false,
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457727b",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Childeric_II\\Marseille\\B02557\\exemplaires\\btv1b10457727b\\avers.jpg",
+    "catalogue\\Childeric_II\\Marseille\\B02557\\exemplaires\\btv1b10457727b\\revers.jpg"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "index": 62,
+  "roi": "Caribert II",
+  "atelier": "Banassac",
+  "belfort": [
+    685
+  ],
+  "avers_lu": "NTARIBERTVS R[…] ",
+  "revers_lu": "BANNIACIACO FIIT, lettres marginales coupées",
+  "details": "Portrait sans cercle intérieur ; diadème de grosses perles, départ en NT ; tête décentrée et deux globules sous le menton ; calice à croix, flan fissuré.",
+  "controle": "Graphie NTARIBERTVS et type du portrait concordent avec B685. Deuxième exemplaire du type n°54, dont il se distingue par les fissures, le cadrage et le modelé du visage ; les deux sont conservés.",
+  "prou": "",
+  "niveau": "Correspondance de type ; second exemplaire conservé",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104596929",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,20"
+  ],
+  "photos": [
+    "catalogue\\Caribert_II\\Banassac\\B00685\\exemplaires\\btv1b104596929\\avers.jpg",
+    "catalogue\\Caribert_II\\Banassac\\B00685\\exemplaires\\btv1b104596929\\revers.jpg"
+  ]
+}

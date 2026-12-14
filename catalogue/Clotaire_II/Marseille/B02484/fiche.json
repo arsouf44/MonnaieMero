@@ -1,0 +1,34 @@
+{
+  "n": 2484,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    67
+  ],
+  "id": "B02484",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 2484,
+    "transcription": {
+      "avers": "CHLOTA RIVE REX. Buste diadémé, à droite.",
+      "revers": "W CLHOTAR...... Croix latine soudée sur un degré, au-dessus d’un globe, accostée de MA et de VII, dans un grènetis. Tiers de sou",
+      "collections": "",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "CHLOTA RIVE REX. Buste diadémé, à droite.\n\nW CLHOTAR...... Croix latine soudée sur un degré, au-dessus d’un globe, accostée de MA et de VII, dans un grènetis. Tiers de sou"
+    },
+    "texte": "CHLOTA RIVE REX. Buste diadémé, à droite.\n\nW CLHOTAR...... Croix latine soudée sur un degré, au-dessus d’un globe, accostée de MA et de VII, dans un grènetis. Tiers de sou",
+    "source": "Belfort, n° 2484 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B02484\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B02484\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Marseille\\B02484\\exemplaires\\btv1b10459794k\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B02484"
+}

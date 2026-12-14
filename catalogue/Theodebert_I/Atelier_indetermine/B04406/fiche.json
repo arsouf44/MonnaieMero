@@ -1,0 +1,34 @@
+{
+  "n": 4406,
+  "king": "Théodebert Ier",
+  "mint": "Indéterminé ; attribution ancienne à Trèves discutée",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    6
+  ],
+  "id": "B04406",
+  "king_normalized": "Théodebert I",
+  "notice": {
+    "n": 4406,
+    "transcription": {
+      "avers": "DNTHEODEBERTVSG. Buste diadémé, à droite. Guirlande au pourtour.",
+      "revers": "VICTORIA AC CCAI. Victoire à droite; dans le champ, à gauche, une étoile; à droite, TRE en monogramme. À l’exergue, CONOD. Guirlande au pourtour.",
+      "collections": "Cab. de France. Tiers de sou Lenormant, R. N. 1848, pl. x. 2.",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "DNTHEODEBERTVSG. Buste diadémé, à droite. Guirlande au pourtour.\n\nVICTORIA AC CCAI. Victoire à droite; dans le champ, à gauche, une étoile; à droite, TRE en monogramme. À l’exergue, CONOD. Guirlande au pourtour.\n\nCab. de France. Tiers de sou Lenormant, R. N. 1848, pl. x. 2."
+    },
+    "texte": "DNTHEODEBERTVSG. Buste diadémé, à droite. Guirlande au pourtour.\n\nVICTORIA AC CCAI. Victoire à droite; dans le champ, à gauche, une étoile; à droite, TRE en monogramme. À l’exergue, CONOD. Guirlande au pourtour.\n\nCab. de France. Tiers de sou Lenormant, R. N. 1848, pl. x. 2.",
+    "source": "Belfort, n° 4406 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B04406\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B04406\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B04406\\exemplaires\\btv1b10456076z\\README.md"
+  ],
+  "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B04406"
+}

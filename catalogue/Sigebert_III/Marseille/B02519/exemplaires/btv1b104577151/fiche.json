@@ -1,0 +1,22 @@
+{
+  "index": 34,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    2519
+  ],
+  "avers_lu": "[…]ERTVS REX ; partie initiale écrasée",
+  "revers_lu": "VICTVRIA […]",
+  "details": "Profil à droite, grand R devant le nez suivi d’un globule ; long cou ; croix et base fourchues entre M/A ; deux marques sous les lettres ; métal visuellement jaune.",
+  "controle": "La notice originale B2519 décrit R devant le profil et la terminaison ERTVS REX ; sa gravure reproduit les groupes de points de l’avers et le même revers. Il s’agit d’un type distinct du triens B2525.",
+  "prou": "1405",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104577151",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B02519\\exemplaires\\btv1b104577151\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B02519\\exemplaires\\btv1b104577151\\revers.jpg"
+  ]
+}

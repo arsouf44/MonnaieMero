@@ -1,0 +1,28 @@
+{
+  "index": 73,
+  "roi": "Dagobert II",
+  "atelier": "Indéterminé",
+  "belfort": [
+    2580,
+    5502,
+    5886
+  ],
+  "niveau": "Correspondance de type ; attribution de catalogue",
+  "avers_lu": "DACOBERTVS",
+  "revers_lu": "GRIM[…]LD NONI[…] ; lettres incomplètes",
+  "details": "Buste à droite, diadème fin à deux attaches ; petit vêtement triangulaire ; croix grecque pattée posée sur un gros globe, sans MA ni AR dans le champ ; fissures marginales.",
+  "controle": "Portrait, croix sur globe et légendes correspondent à B2580=5502=5886. Kind2018/Prou70 classe explicitement ce type sous DagobertII ; identité avec la photographie institutionnelle diffusée sur Wikipédia.",
+  "prou": "70",
+  "wiki": "https://commons.wikimedia.org/wiki/File:Tiers_de_sou_de_Dagobert_II.jpeg",
+  "source_image": "Bibliothèque nationale de France ; Wikimedia Commons, source images.bnf.fr",
+  "paired": "comparaisons/Dagobert_II_croix_globe.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tiers_de_sou_de_Dagobert_II.jpeg",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,35"
+  ],
+  "photos": [
+    "catalogue\\Dagobert_II\\Atelier_indetermine\\B02580\\exemplaires\\complement_73\\avers.jpg",
+    "catalogue\\Dagobert_II\\Atelier_indetermine\\B02580\\exemplaires\\complement_73\\revers.jpg"
+  ]
+}

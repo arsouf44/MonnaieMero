@@ -1,0 +1,21 @@
+{
+  "n": 4486,
+  "king": "Dagobert — Ier ou II, attribution discutée",
+  "mint": "Indéterminé ; ancienne attribution à Cologne",
+  "year": 623,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    74
+  ],
+  "id": "B04486",
+  "king_normalized": "Attribution_discutee — Dagobert — I ou II, attribution discutée",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Attribution_discutee_Dagobert_I_ou_II_attribution_discutee\\Atelier_indetermine\\B04486\\belfort\\face_1.png",
+    "catalogue\\Attribution_discutee_Dagobert_I_ou_II_attribution_discutee\\Atelier_indetermine\\B04486\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Attribution_discutee_Dagobert_I_ou_II_attribution_discutee\\Atelier_indetermine\\B04486\\exemplaires\\complement_74\\README.md"
+  ],
+  "path": "catalogue\\Attribution_discutee_Dagobert_I_ou_II_attribution_discutee\\Atelier_indetermine\\B04486"
+}

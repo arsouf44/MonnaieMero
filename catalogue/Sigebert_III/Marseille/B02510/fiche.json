@@ -1,0 +1,34 @@
+{
+  "n": 2510,
+  "king": "Sigebert III",
+  "mint": "Marseille",
+  "year": 634,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    30
+  ],
+  "id": "B02510",
+  "king_normalized": "Sigebert III",
+  "notice": {
+    "n": 2510,
+    "transcription": {
+      "avers": "WIFIERTV. Buste diadémé, à droite. Trait au pourtour.",
+      "revers": "Croix latine fourchée, soudée sur une base fourchée, accostée de MA et du chiffe XXI, dans un grènetis.",
+      "collections": "Cab. de France. Sol d'or",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "WIFIERTV. Buste diadémé, à droite. Trait au pourtour.\n\nCroix latine fourchée, soudée sur une base fourchée, accostée de MA et du chiffe XXI, dans un grènetis.\n\nCab. de France. Sol d'or"
+    },
+    "texte": "WIFIERTV. Buste diadémé, à droite. Trait au pourtour.\n\nCroix latine fourchée, soudée sur une base fourchée, accostée de MA et du chiffe XXI, dans un grènetis.\n\nCab. de France. Sol d'or",
+    "source": "Belfort, n° 2510 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Sigebert_III\\Marseille\\B02510\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Marseille\\B02510\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Sigebert_III\\Marseille\\B02510\\exemplaires\\btv1b10457710s\\README.md"
+  ],
+  "path": "catalogue\\Sigebert_III\\Marseille\\B02510"
+}

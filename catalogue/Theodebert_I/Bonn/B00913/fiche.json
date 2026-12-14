@@ -1,0 +1,23 @@
+{
+  "n": 913,
+  "king": "Théodebert Ier",
+  "mint": "Bonn (attribution Belfort)",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B00913",
+  "king_normalized": "Théodebert I",
+  "notice": {
+    "n": 913,
+    "texte": "DNTHEODEBE RTVS VICTOR. Buste impérial , de face ,\ncasqué, portant la haste sur l'épaule.\nB. VICTORIA AVVCCCI . Victoire de face, tenant une longue croix et\nun globe crucigère ; sous le globe, une étoile ; dans le champ, BO ; à\nl'exergue, ICO . B. La Victoire a le pied gauche sur une tête.\nHEODED\nCONTR\nColl. de P. d'Amécourt, sol d'or, 4,40. Cab. de France. Sol d'or. 4,25\nVoillemier, R. N. 1841 , p . 108 , pl. rv, 3. - Lenormant, R. N. 1848, p. 189, pl. 1x, 5 .\nLe Cabinet de France possède une pièce à peu près semblable décrite plus haut, nº 909,\net attribuée à BONNA. Celle-ci nous semble appartenir au même atelier .",
+    "tome": 1,
+    "page_pdf": 285,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_I\\Bonn\\B00913\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Bonn\\B00913\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_I\\Bonn\\B00913"
+}

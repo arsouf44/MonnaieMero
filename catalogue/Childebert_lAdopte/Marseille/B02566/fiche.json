@@ -1,0 +1,20 @@
+{
+  "n": 2566,
+  "king": "Childebert l’Adopté",
+  "mint": "Marseille",
+  "year": 700,
+  "status": "Réintégré sur lecture photographique du nom royal ; voir le dossier de l’exemplaire",
+  "audit_indices": [
+    49
+  ],
+  "id": "B02566",
+  "king_normalized": "Childebert l’Adopté",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02566\\belfort\\face_1.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02566\\exemplaires\\btv1b104577369\\README.md"
+  ],
+  "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02566"
+}

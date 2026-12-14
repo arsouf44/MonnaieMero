@@ -1,0 +1,34 @@
+{
+  "n": 2466,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    23
+  ],
+  "id": "B02466",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 2466,
+    "transcription": {
+      "avers": "+CLOTARIVÈRE. Buste diadémé, à droite. Renflement au pourtour.",
+      "revers": "...CLOTARIVICTVRI. Croix latine pattée, soudée sur un degré patté, au-dessus d’un globe, accostée de MA et du chiffre X-X (sic), dans un grènetis.",
+      "collections": "Musée de Marseille. — Cab. de France. Sol d'or 3.75",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "+CLOTARIVÈRE. Buste diadémé, à droite. Renflement au pourtour.\n\n...CLOTARIVICTVRI. Croix latine pattée, soudée sur un degré patté, au-dessus d’un globe, accostée de MA et du chiffre X-X (sic), dans un grènetis.\n\nMusée de Marseille. — Cab. de France. Sol d'or 3.75"
+    },
+    "texte": "+CLOTARIVÈRE. Buste diadémé, à droite. Renflement au pourtour.\n\n...CLOTARIVICTVRI. Croix latine pattée, soudée sur un degré patté, au-dessus d’un globe, accostée de MA et du chiffre X-X (sic), dans un grènetis.\n\nMusée de Marseille. — Cab. de France. Sol d'or 3.75",
+    "source": "Belfort, n° 2466 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B02466\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B02466\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Marseille\\B02466\\exemplaires\\btv1b10457696d\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B02466"
+}

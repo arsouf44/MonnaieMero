@@ -1,0 +1,24 @@
+{
+  "index": 68,
+  "roi": "Caribert II",
+  "atelier": "Banassac",
+  "belfort": [
+    682
+  ],
+  "avers_lu": "+ CHARIBERTVS REX :",
+  "revers_lu": "BANNIACIACO FIIT",
+  "details": "Tête dans un cercle, calotte et bouton occipital ; point ou deux-points après REX ; tranche du cou comportant des perles ; calice à deux anses surmonté d’une croix ; usure légère sur le bord.",
+  "controle": "La ponctuation finale après REX, la calotte et la tranche du cou perlée correspondent à B682. Le seul motif du calice n’aurait pas permis de distinguer ce type des B680 et683.",
+  "prou": "",
+  "niveau": "Correspondance de type",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104598905",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,30"
+  ],
+  "photos": [
+    "catalogue\\Caribert_II\\Banassac\\B00682\\exemplaires\\btv1b104598905\\avers.jpg",
+    "catalogue\\Caribert_II\\Banassac\\B00682\\exemplaires\\btv1b104598905\\revers.jpg"
+  ]
+}

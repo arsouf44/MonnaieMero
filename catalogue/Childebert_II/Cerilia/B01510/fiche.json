@@ -1,0 +1,23 @@
+{
+  "n": 1510,
+  "king": "Childebert II",
+  "mint": "Cerilia",
+  "year": 575,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B01510",
+  "king_normalized": "Childebert II",
+  "notice": {
+    "n": 1510,
+    "texte": "-\nCHILDEBERT II\n-\nCERILIA. Tête diadémée, à droite. Diadème presque vertical ;\ncollier de perles ; un frontal fait angle droit sur le diadème.\nR. Suivant la lecture de Cartier : ENTHIVOLOLATHV. (Il n'est pas dif￾ficile d'y reconnaître DNCHILDEBERTHV. ) Croix soudée sur un globe,\naccostée des initiales RV (Rutenis).",
+    "tome": 1,
+    "page_pdf": 447,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Childebert_II\\Cerilia\\B01510\\belfort\\face_1.png",
+    "catalogue\\Childebert_II\\Cerilia\\B01510\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Childebert_II\\Cerilia\\B01510"
+}

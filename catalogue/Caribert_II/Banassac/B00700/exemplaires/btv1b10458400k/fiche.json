@@ -1,0 +1,25 @@
+{
+  "index": 53,
+  "roi": "Caribert II",
+  "atelier": "Banassac",
+  "belfort": [
+    700
+  ],
+  "avers_lu": "CH+ARIBERTVS REX",
+  "revers_lu": "BANNACIACO FIIT, avec variantes de forme des lettres",
+  "details": "Croisette insérée APRÈS CH, et non avant le nom ; tête à droite, cou perlé ; couronne végétale périphérique très visible ; calice à deux anses avec croix.",
+  "controle": "Lecture CH+ARIBERTVS, cou perlé et couronne végétale concordent avec B700, non B683. Le catalogue de vente Chwartz 2009 fournit en outre la concordance B700=Prou2056 pour ce type.",
+  "prou": "2056",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10458400k",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,20",
+    "1,25"
+  ],
+  "photos": [
+    "catalogue\\Caribert_II\\Banassac\\B00700\\exemplaires\\btv1b10458400k\\avers.jpg",
+    "catalogue\\Caribert_II\\Banassac\\B00700\\exemplaires\\btv1b10458400k\\revers.jpg"
+  ]
+}

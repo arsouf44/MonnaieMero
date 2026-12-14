@@ -1,0 +1,22 @@
+{
+  "index": 41,
+  "roi": "Childéric II",
+  "atelier": "Marseille",
+  "belfort": [
+    2554
+  ],
+  "avers_lu": "CHILDER + ICVS R[…] ; EL superposés devant le visage",
+  "revers_lu": "[…]ILIA CIVI[…] ",
+  "details": "Buste à droite ; croix sommitale, EL superposés ; revers réparé dans sa partie inférieure ; croix potencée, base et globe ; M/A ; QUATRE globules sous M et deux sous A.",
+  "controle": "La notice B2554 précise quatre globules sous M et avertit que son dessin n’en montre que trois. Les quatre points et la réparation de la photographie sont concordants. B2552, proposé avec doute dans certains rapprochements, n’est pas retenu comme équivalence certaine.",
+  "prou": "",
+  "niveau": "Correspondance de type avec la notice ; dessin ancien corrigé par son texte",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104577240",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Childeric_II\\Marseille\\B02554\\exemplaires\\btv1b104577240\\avers.jpg",
+    "catalogue\\Childeric_II\\Marseille\\B02554\\exemplaires\\btv1b104577240\\revers.jpg"
+  ]
+}

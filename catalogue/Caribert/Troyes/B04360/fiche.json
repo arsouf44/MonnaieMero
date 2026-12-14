@@ -1,0 +1,16 @@
+{
+  "n": 4360,
+  "king": "Charibert (attribution Belfort)",
+  "mint": "Troyes",
+  "year": 561,
+  "status": "Attribution ancienne incertaine",
+  "id": "B04360",
+  "king_normalized": "Caribert",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Caribert\\Troyes\\B04360\\belfort\\face_1.png",
+    "catalogue\\Caribert\\Troyes\\B04360\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Caribert\\Troyes\\B04360"
+}

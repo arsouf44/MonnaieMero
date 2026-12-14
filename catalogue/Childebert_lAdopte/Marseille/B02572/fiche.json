@@ -1,0 +1,34 @@
+{
+  "n": 2572,
+  "king": "Childebert l’Adopté",
+  "mint": "Marseille",
+  "year": 656,
+  "status": "Attribution et datation discutées : Childebert adopté ou Childebert III",
+  "audit_indices": [
+    50
+  ],
+  "id": "B02572",
+  "king_normalized": "Childebert l’Adopté",
+  "notice": {
+    "n": 2572,
+    "transcription": {
+      "avers": ".… 11 A. Buste diadémé, à droite. Trait au pourtour.",
+      "revers": "HILVEBER..... X. Croix latine pattée, soudée sur une base pattée, au-dessus d’un globe, accostée de MA et de deux globules, dans un grènetis. Trait au pourtour.",
+      "collections": "Cab. de France. Sol d’or 3,75",
+      "bibliographie": "",
+      "observations": "",
+      "texte": ".… 11 A. Buste diadémé, à droite. Trait au pourtour.\n\nHILVEBER..... X. Croix latine pattée, soudée sur une base pattée, au-dessus d’un globe, accostée de MA et de deux globules, dans un grènetis. Trait au pourtour.\n\nCab. de France. Sol d’or 3,75"
+    },
+    "texte": ".… 11 A. Buste diadémé, à droite. Trait au pourtour.\n\nHILVEBER..... X. Croix latine pattée, soudée sur une base pattée, au-dessus d’un globe, accostée de MA et de deux globules, dans un grènetis. Trait au pourtour.\n\nCab. de France. Sol d’or 3,75",
+    "source": "Belfort, n° 2572 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02572\\belfort\\face_1.png",
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02572\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Childebert_lAdopte\\Marseille\\B02572\\exemplaires\\btv1b10457737r\\README.md"
+  ],
+  "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02572"
+}

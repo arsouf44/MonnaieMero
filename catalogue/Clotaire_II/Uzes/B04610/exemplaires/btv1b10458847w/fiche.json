@@ -1,0 +1,24 @@
+{
+  "index": 59,
+  "roi": "Clotaire II",
+  "atelier": "Uzès",
+  "belfort": [
+    4610
+  ],
+  "avers_lu": "CLOTHARIVS REX, avec ponctuation et lettres déformées",
+  "revers_lu": "[…]CLITVSET PIV[…] ; V–C dans le champ",
+  "details": "Buste à droite, diadème perlé ; vêtement à bandes horizontales et ligne de perles ; petite croix sur deux bases et un globule ; lettres V/C, grènetis ; fissures multiples de l’avers.",
+  "controle": "Reprise lettre par lettre : CLOTHARIVS et les lettres V/C identifient Uzès. Légende, petite croix et portrait concordent avec B4610/Prou2474. Les candidats ChildebertII/B327 et DagobertI/B362 sont rejetés.",
+  "prou": "2474",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10458847w",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,32"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_II\\Uzes\\B04610\\exemplaires\\btv1b10458847w\\avers.jpg",
+    "catalogue\\Clotaire_II\\Uzes\\B04610\\exemplaires\\btv1b10458847w\\revers.jpg"
+  ]
+}

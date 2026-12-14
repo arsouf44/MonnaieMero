@@ -1,0 +1,21 @@
+{
+  "id": "HB02",
+  "n": null,
+  "king": "Childebert (attribution IV ?)",
+  "mint": "Indéterminé",
+  "year": 695,
+  "status": "Type sans concordance Belfort identifiée ; souverain et datation hypothétiques",
+  "category": "Complément hors Belfort",
+  "modern_note": "Denier d’argent de 1,23 g, 12 mm, tête couronnée de face ; légende CHILDOBERTO dans la lecture du vendeur. L’attribution au roi de 695-711 reste interrogative. La petite photographie iNumis a été écartée : définition insuffisante pour cet atlas.",
+  "research_source": "https://www.inumis.com/shop/royaume-merovingien-denier-au-nom-de-childebert-iv-695-711-1007570/",
+  "transcription": {
+    "avers": "CHILDOBERTO, selon la lecture du vendeur. Tête couronnée de face.",
+    "revers": "Description du revers non vérifiée dans la notice consultée.",
+    "collections": "Denier d’argent : 1,23 g ; 12 mm. iNumis, référence 1007570.",
+    "bibliographie": "",
+    "observations": ""
+  },
+  "king_normalized": "Attribution_discutee — Childebert (attribution IV ?)",
+  "photographic_specimens": [],
+  "path": "catalogue\\Attribution_discutee_Childebert_attribution_IV\\Atelier_indetermine\\HB02"
+}

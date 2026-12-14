@@ -1,0 +1,31 @@
+{
+  "n": 2480,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B02480",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 2480,
+    "transcription": {
+      "avers": "CLOTARIVRIX. Buste diadémé, à droite. Trait au pourtour.",
+      "revers": "W CHLOTARIVSCTVRIA. Croix latine fourchée, soudée sur un degré fourché, au-dessus d’un globe, accostée de M - dans un grènetis. Trait simple au pourtour.",
+      "collections": "Cab. de France. Tiers de sou 1,25",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "CLOTARIVRIX. Buste diadémé, à droite. Trait au pourtour.\n\nW CHLOTARIVSCTVRIA. Croix latine fourchée, soudée sur un degré fourché, au-dessus d’un globe, accostée de M - dans un grènetis. Trait simple au pourtour.\n\nCab. de France. Tiers de sou 1,25"
+    },
+    "texte": "CLOTARIVRIX. Buste diadémé, à droite. Trait au pourtour.\n\nW CHLOTARIVSCTVRIA. Croix latine fourchée, soudée sur un degré fourché, au-dessus d’un globe, accostée de M - dans un grènetis. Trait simple au pourtour.\n\nCab. de France. Tiers de sou 1,25",
+    "source": "Belfort, n° 2480 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B02480\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B02480\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Marseille\\B02480\\exemplaires\\bmv_472291\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B02480"
+}

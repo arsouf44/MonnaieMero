@@ -1,0 +1,34 @@
+{
+  "n": 4927,
+  "king": "Clotaire II",
+  "mint": "Viviers",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    17
+  ],
+  "id": "B04927",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 4927,
+    "transcription": {
+      "avers": "CLOTHARIVSREX. Buste diadémé, à droite. Trait au pourtour.",
+      "revers": "W CLOTAR°A°AOTH:V. Croix mixte soudée sur un degré, au-dessus d’un globe, accostée de VI VA et du chiffre V Il, dans un grènetis. Trait au pourtour.",
+      "collections": "Cab. de France. Tiers de sou 1,25",
+      "bibliographie": "Robert, Num. du Lang., p. 45, pl. vit, 4. — Prou, Cat. des monn. mérov., 1347, pl. XxXI1,",
+      "observations": "",
+      "texte": "CLOTHARIVSREX. Buste diadémé, à droite. Trait au pourtour.\n\nW CLOTAR°A°AOTH:V. Croix mixte soudée sur un degré, au-dessus d’un globe, accostée de VI VA et du chiffre V Il, dans un grènetis. Trait au pourtour.\n\nCab. de France. Tiers de sou 1,25\n\nRobert, Num. du Lang., p. 45, pl. vit, 4. — Prou, Cat. des monn. mérov., 1347, pl. XxXI1,"
+    },
+    "texte": "CLOTHARIVSREX. Buste diadémé, à droite. Trait au pourtour.\n\nW CLOTAR°A°AOTH:V. Croix mixte soudée sur un degré, au-dessus d’un globe, accostée de VI VA et du chiffre V Il, dans un grènetis. Trait au pourtour.\n\nCab. de France. Tiers de sou 1,25\n\nRobert, Num. du Lang., p. 45, pl. vit, 4. — Prou, Cat. des monn. mérov., 1347, pl. XxXI1,",
+    "source": "Belfort, n° 4927 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Viviers\\B04927\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Viviers\\B04927\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Clotaire_II\\Viviers\\B04927\\exemplaires\\btv1b104576576\\README.md"
+  ],
+  "path": "catalogue\\Clotaire_II\\Viviers\\B04927"
+}

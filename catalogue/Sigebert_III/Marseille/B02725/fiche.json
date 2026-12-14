@@ -1,0 +1,34 @@
+{
+  "n": 2725,
+  "king": "Sigebert III",
+  "mint": "Marseille",
+  "year": 634,
+  "status": "À distinguer des émissions de monétaires homonymes",
+  "audit_indices": [
+    37
+  ],
+  "id": "B02725",
+  "king_normalized": "Sigebert III",
+  "notice": {
+    "n": 2725,
+    "transcription": {
+      "avers": "MA+WILI. Buste diadémé, à droite; devant le profil, H.",
+      "revers": "W SEGOBERTVU M. Croix latine pattée, soudée sur une base pattée et fichée sur un globe, accostée de MA, dans un grènetis en chapelet. Trait au pourtour.",
+      "collections": "Cab. de France, orig. Rousseau. Tiers de sou 1,05",
+      "bibliographie": "Longpérier, Cat. Rousseau, n° 178.",
+      "observations": "",
+      "texte": "MA+WILI. Buste diadémé, à droite; devant le profil, H.\n\nW SEGOBERTVU M. Croix latine pattée, soudée sur une base pattée et fichée sur un globe, accostée de MA, dans un grènetis en chapelet. Trait au pourtour.\n\nCab. de France, orig. Rousseau. Tiers de sou 1,05\n\nLongpérier, Cat. Rousseau, n° 178."
+    },
+    "texte": "MA+WILI. Buste diadémé, à droite; devant le profil, H.\n\nW SEGOBERTVU M. Croix latine pattée, soudée sur une base pattée et fichée sur un globe, accostée de MA, dans un grènetis en chapelet. Trait au pourtour.\n\nCab. de France, orig. Rousseau. Tiers de sou 1,05\n\nLongpérier, Cat. Rousseau, n° 178.",
+    "source": "Belfort, n° 2725 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Sigebert_III\\Marseille\\B02725\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Marseille\\B02725\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Sigebert_III\\Marseille\\B02725\\exemplaires\\btv1b104577206\\README.md"
+  ],
+  "path": "catalogue\\Sigebert_III\\Marseille\\B02725"
+}

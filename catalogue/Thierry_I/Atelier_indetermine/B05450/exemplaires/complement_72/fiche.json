@@ -1,0 +1,26 @@
+{
+  "index": 72,
+  "roi": "Thierry Ier",
+  "atelier": "Indéterminé",
+  "belfort": [
+    5450
+  ],
+  "niveau": "Attribution traditionnelle au roi Thierry Ier",
+  "avers_lu": "TEVDORICI, plusieurs lettres affaiblies",
+  "revers_lu": "Monogramme ; aucune légende circulaire développée",
+  "details": "Bronze ; croix latine sur un degré au-dessus d’un globe ; nom autour de la croix ; revers au monogramme, dans une guirlande ; perte de métal en haut à droite du revers.",
+  "controle": "Nom TEVDORICI, croix latine et monogramme décentré correspondent à B5450. La pièce ne porte pas le seul monogramme : le nom est aussi développé sur la face à la croix. Attribution à ThierryI donnée par Belfort et la publication BnF reprise sur Commons ; le chiffre de règne reste une interprétation historique.",
+  "wiki": "https://commons.wikimedia.org/wiki/File:Monnaie_de_bronze_de_Thierry_Ier.jpeg",
+  "source_image": "Bibliothèque nationale de France ; Wikimedia Commons, source images.bnf.fr",
+  "paired": "comparaisons/Thierry_I_bronze.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Monnaie_de_bronze_de_Thierry_Ier.jpeg",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,00",
+    "0,76"
+  ],
+  "photos": [
+    "catalogue\\Thierry_I\\Atelier_indetermine\\B05450\\exemplaires\\complement_72\\avers.jpg",
+    "catalogue\\Thierry_I\\Atelier_indetermine\\B05450\\exemplaires\\complement_72\\revers.jpg"
+  ]
+}

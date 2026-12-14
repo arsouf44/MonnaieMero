@@ -1,0 +1,20 @@
+{
+  "n": 2522,
+  "king": "Sigebert III",
+  "mint": "Marseille",
+  "year": 700,
+  "status": "Réintégré sur lecture photographique du nom royal ; voir le dossier de l’exemplaire",
+  "audit_indices": [
+    32
+  ],
+  "id": "B02522",
+  "king_normalized": "Sigebert III",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Sigebert_III\\Marseille\\B02522\\belfort\\face_1.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Sigebert_III\\Marseille\\B02522\\exemplaires\\btv1b104577134\\README.md"
+  ],
+  "path": "catalogue\\Sigebert_III\\Marseille\\B02522"
+}

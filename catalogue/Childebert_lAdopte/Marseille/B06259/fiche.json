@@ -1,0 +1,19 @@
+{
+  "n": 6259,
+  "king": "Childebert l’Adopté",
+  "mint": "Marseille",
+  "year": 656,
+  "status": "Attribution du souverain discutée",
+  "audit_indices": [
+    50
+  ],
+  "id": "B06259",
+  "king_normalized": "Childebert l’Adopté",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Childebert_lAdopte\\Marseille\\B06259\\belfort\\face_1.png",
+    "catalogue\\Childebert_lAdopte\\Marseille\\B06259\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Childebert_lAdopte\\Marseille\\B06259"
+}

@@ -1,0 +1,16 @@
+{
+  "n": 2579,
+  "king": "Dagobert II",
+  "mint": "Marseille / attribution Belfort",
+  "year": 676,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B02579",
+  "king_normalized": "Dagobert II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Dagobert_II\\Marseille\\B02579\\belfort\\face_1.png",
+    "catalogue\\Dagobert_II\\Marseille\\B02579\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Dagobert_II\\Marseille\\B02579"
+}

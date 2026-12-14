@@ -1,0 +1,23 @@
+{
+  "n": 279,
+  "king": "Clotaire II",
+  "mint": "Arles",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B00279",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 279,
+    "texte": "CHLOT A RIVS REX. Buste diadémé, à droite .\nB. [ C] HLOTAR[I ] VS REX. Croix aux extrémités bifurquées, soudée sur\nune base horizontale bifurquée ; au dessus d'un anneau centré, accostée de\nAR ; dans un grènetis .\nLO00000000000\n00000000\n100000000000000000000000\nCab. de France, orig. Rousseau. Sol d'or monté en bague.\nDe Longpérier , Cat. Rousseau, no 93 , p. 30.",
+    "tome": 1,
+    "page_pdf": 103,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Arles\\B00279\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Arles\\B00279\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clotaire_II\\Arles\\B00279"
+}

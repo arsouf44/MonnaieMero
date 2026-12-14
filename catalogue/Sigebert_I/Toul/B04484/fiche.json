@@ -1,0 +1,34 @@
+{
+  "n": 4484,
+  "king": "Sigebert Ier",
+  "mint": "Toul",
+  "year": 561,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    16
+  ],
+  "id": "B04484",
+  "king_normalized": "Sigebert I",
+  "notice": {
+    "n": 4484,
+    "transcription": {
+      "avers": "SIGIBE RTVSREX. Buste diadémé, à droite. Trait au pourtour.",
+      "revers": "TVL LO. Victoire de face, tenant de la main gauche un globe crucigère. À l’exergue, deux globules. Trait au pourtour.",
+      "collections": "Cab. de France, orig. d’Amécourt, antea Robert et Eckhel, à Strasbourg. Tiers de sou 1,40",
+      "bibliographie": "Robert, R. N. 1868, p. 454,",
+      "observations": "",
+      "texte": "SIGIBE RTVSREX. Buste diadémé, à droite. Trait au pourtour.\n\nTVL LO. Victoire de face, tenant de la main gauche un globe crucigère. À l’exergue, deux globules. Trait au pourtour.\n\nCab. de France, orig. d’Amécourt, antea Robert et Eckhel, à Strasbourg. Tiers de sou 1,40\n\nRobert, R. N. 1868, p. 454,"
+    },
+    "texte": "SIGIBE RTVSREX. Buste diadémé, à droite. Trait au pourtour.\n\nTVL LO. Victoire de face, tenant de la main gauche un globe crucigère. À l’exergue, deux globules. Trait au pourtour.\n\nCab. de France, orig. d’Amécourt, antea Robert et Eckhel, à Strasbourg. Tiers de sou 1,40\n\nRobert, R. N. 1868, p. 454,",
+    "source": "Belfort, n° 4484 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Sigebert_I\\Toul\\B04484\\belfort\\face_1.png",
+    "catalogue\\Sigebert_I\\Toul\\B04484\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Sigebert_I\\Toul\\B04484\\exemplaires\\btv1b10457261d\\README.md"
+  ],
+  "path": "catalogue\\Sigebert_I\\Toul\\B04484"
+}

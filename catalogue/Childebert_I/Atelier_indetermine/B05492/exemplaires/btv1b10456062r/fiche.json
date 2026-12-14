@@ -1,0 +1,26 @@
+{
+  "index": 2,
+  "roi": "Childebert Ier",
+  "atelier": "Indéterminé",
+  "belfort": [
+    5492,
+    5493
+  ],
+  "niveau": "Correspondance avec la gravure et une photographie institutionnelle republiée",
+  "avers_lu": "HILDEBERTVS",
+  "revers_lu": "CHRAMNVS ; CONOB à l’exergue",
+  "details": "Buste diadémé à droite, croix au-dessus du diadème ; Victoire debout avec longue croix à gauche de la photographie et étoile à droite ; coup de poinçon oblique dans la partie supérieure du revers.",
+  "controle": "Nom du monétaire CHRAMNVS et type de la Victoire concordent avec B5492=5493/Prou34. La photographie BnF diffusée sur Commons est celle du même exemplaire.",
+  "prou": "34",
+  "wiki": "https://commons.wikimedia.org/wiki/File:Tiers_de_sou_de_Childebert_Ier.jpeg",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tiers_de_sou_de_Childebert_Ier.jpeg",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,45"
+  ],
+  "photos": [
+    "catalogue\\Childebert_I\\Atelier_indetermine\\B05492\\exemplaires\\btv1b10456062r\\avers.jpg",
+    "catalogue\\Childebert_I\\Atelier_indetermine\\B05492\\exemplaires\\btv1b10456062r\\revers.jpg"
+  ]
+}

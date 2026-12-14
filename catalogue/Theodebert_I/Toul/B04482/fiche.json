@@ -1,0 +1,16 @@
+{
+  "n": 4482,
+  "king": "Théodebert Ier",
+  "mint": "Toul",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B04482",
+  "king_normalized": "Théodebert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Theodebert_I\\Toul\\B04482\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Toul\\B04482\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_I\\Toul\\B04482"
+}

@@ -1,0 +1,24 @@
+{
+  "index": 29,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    6255
+  ],
+  "avers_lu": "SE[…]OBER[…]VS R[…]",
+  "revers_lu": "Légende très effacée ; quelques signes, pas de restitution complète",
+  "details": "Profil à droite fortement usé, chevelure en mèches courbes ; vêtement à bandes horizontales ; croix fourchue au-dessus d’un globe et d’une base, M/A, traits sous les lettres ; grand espace effacé à droite du revers.",
+  "controle": "Silhouette du buste, usure du champ droit et revers concordent avec B6255/Prou1398. Le catalogue lit SEGOBER[T]VS ; cette restitution est distinguée des seuls fragments lisibles sur la photo.",
+  "prou": "1398",
+  "niveau": "Correspondance avec la gravure ; légende partielle",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457708z",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,04"
+  ],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B06255\\exemplaires\\btv1b10457708z\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B06255\\exemplaires\\btv1b10457708z\\revers.jpg"
+  ]
+}

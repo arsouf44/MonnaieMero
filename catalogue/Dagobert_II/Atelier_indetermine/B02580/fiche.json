@@ -1,0 +1,34 @@
+{
+  "n": 2580,
+  "king": "Dagobert II",
+  "mint": "Indéterminé",
+  "year": 676,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    73
+  ],
+  "id": "B02580",
+  "king_normalized": "Dagobert II",
+  "notice": {
+    "n": 2580,
+    "transcription": {
+      "avers": "DACOBERTVE. Buste diadémé, à droite. Guirlande au pourtour.",
+      "revers": "DWN....HONI. Croix grecque au-dessus d’un globe. Trait au pourtour.",
+      "collections": "Cab. de-France. Tiers de sou 1,35",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "DACOBERTVE. Buste diadémé, à droite. Guirlande au pourtour.\n\nDWN....HONI. Croix grecque au-dessus d’un globe. Trait au pourtour.\n\nCab. de-France. Tiers de sou 1,35"
+    },
+    "texte": "DACOBERTVE. Buste diadémé, à droite. Guirlande au pourtour.\n\nDWN....HONI. Croix grecque au-dessus d’un globe. Trait au pourtour.\n\nCab. de-France. Tiers de sou 1,35",
+    "source": "Belfort, n° 2580 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Dagobert_II\\Atelier_indetermine\\B02580\\belfort\\face_1.png",
+    "catalogue\\Dagobert_II\\Atelier_indetermine\\B02580\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Dagobert_II\\Atelier_indetermine\\B02580\\exemplaires\\complement_73\\README.md"
+  ],
+  "path": "catalogue\\Dagobert_II\\Atelier_indetermine\\B02580"
+}

@@ -1,0 +1,19 @@
+{
+  "n": 1607,
+  "king": "Dagobert Ier",
+  "mint": "Cologne",
+  "year": 623,
+  "status": "Attribution historique du Belfort ; à distinguer d’une réattribution moderne",
+  "id": "B01607",
+  "king_normalized": "Dagobert I",
+  "notice": {
+    "n": 1607,
+    "texte": "- DACOBERTS RE. Buste diadémé, à droite. Devant le buste,\nC (initiale de Colonia) .\nΚ. ΔΟΜVLINO MONITA. Croix potencée, au dessus d'une base hémi￾hexagonale contenant un globe. Guirlande de feuillage intérieure et trait\nsimple au pourtour.\nColl. de P. d'Amécourt, orig . Charvet .\nCOLOSA\nLOPPVS\nT. de s . 1,30",
+    "tome": 1,
+    "page_pdf": 476,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "photographic_specimens": [],
+  "path": "catalogue\\Dagobert_I\\Cologne\\B01607"
+}

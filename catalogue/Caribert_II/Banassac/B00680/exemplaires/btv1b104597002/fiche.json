@@ -1,0 +1,24 @@
+{
+  "index": 63,
+  "roi": "Caribert II",
+  "atelier": "Banassac",
+  "belfort": [
+    680
+  ],
+  "avers_lu": "+ CHARIBERTVS REX",
+  "revers_lu": "BANNIACIACO FIIT",
+  "details": "Tête à droite dans un cercle ; tranche du cou simple avec globules terminaux ; cheveux visibles en traits sur le crâne, sans calotte nette ; calice à croix et T final distinct ; petite fissure au bas du revers.",
+  "controle": "La tranche du cou sans rang de perles, le cercle, la titulature et le calice correspondent au type B680. L’équivalence avec un exemplaire précisément décrit par Belfort ne signifie pas identité du spécimen.",
+  "prou": "",
+  "niveau": "Correspondance de type",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104597002",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,28"
+  ],
+  "photos": [
+    "catalogue\\Caribert_II\\Banassac\\B00680\\exemplaires\\btv1b104597002\\avers.jpg",
+    "catalogue\\Caribert_II\\Banassac\\B00680\\exemplaires\\btv1b104597002\\revers.jpg"
+  ]
+}

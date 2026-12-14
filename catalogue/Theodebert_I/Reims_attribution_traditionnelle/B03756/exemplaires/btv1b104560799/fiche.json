@@ -1,0 +1,26 @@
+{
+  "index": 7,
+  "roi": "Théodebert Ier",
+  "atelier": "Reims, attribution traditionnelle",
+  "belfort": [
+    3756,
+    3757,
+    5480
+  ],
+  "niveau": "Correspondance de type",
+  "avers_lu": "DN THEODEBERTVS D",
+  "revers_lu": "VICTORIA ACC[…] ; CONOB ; monogramme à droite",
+  "details": "Buste diadémé à droite, effigie assez fruste ; Victoire ailée, étoile à gauche, monogramme serré à droite ; petit manque de flan au-dessus du front et au bord droit.",
+  "controle": "La titulature, le type de la Victoire et le monogramme concordent avec la famille B3756=3757=5480/Prou50. La gravure ancienne n’autorise pas à inventer une différence d’exemplaire entre ces équivalences.",
+  "prou": "50",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104560799",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,38"
+  ],
+  "photos": [
+    "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756\\exemplaires\\btv1b104560799\\avers.jpg",
+    "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756\\exemplaires\\btv1b104560799\\revers.jpg"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "n": 1603,
+  "king": "Théodebert Ier",
+  "mint": "Cologne",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B01603",
+  "king_normalized": "Théodebert I",
+  "notice": {
+    "n": 1603,
+    "texte": "-\nDN THEOD EBERTVS VI . Buste de face, casqué et armé.\nB. VICTORI A A VCCCI . Théodebert debout à droite, tenant une\nbranche de laurier et une Victoire et foulant du pied gauche un ennemi ter￾rassé. Dans le champ, COL V et une étoile (COLVnia ou Colonia v bio￾rum) . THEOD\nNECERT\n♡♡\nCab . de France. - Coll. de P. d'Amécourt, orig . Gouaux .\nVoillemier, R. N. 1841 , p. 119, pl. iv, 6. R. N. 1857, p . 76 .\nSol d'or 4,40\nAu revers , nous ne voyons aucune trace de la lettre V indiquée par d'Amécourt .\nSVNO",
+    "tome": 1,
+    "page_pdf": 475,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_I\\Cologne\\B01603\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Cologne\\B01603\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_I\\Cologne\\B01603"
+}

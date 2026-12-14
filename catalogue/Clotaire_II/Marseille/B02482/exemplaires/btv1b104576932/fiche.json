@@ -1,0 +1,24 @@
+{
+  "index": 20,
+  "roi": "Clotaire II",
+  "atelier": "Marseille",
+  "belfort": [
+    2482
+  ],
+  "niveau": "Correspondance avec la gravure",
+  "avers_lu": "CLHOTARIVS R[…] ; partie droite faible ou hors flan",
+  "revers_lu": "VICTVRIA […]OTH[…] : portion droite faible",
+  "details": "Tête petite à droite sur un cou très allongé ; trois grands plis en U sur la poitrine ; croix latine droite sur un degré, globe en bas ; M et A, trois globules de chaque côté ; grènetis.",
+  "controle": "La tête et le long cou, les plis du vêtement, la croix droite et les deux groupes de globules correspondent précisément aux gravures B2482. Catalogue Prou1386 : CLHOTARIVS R(EX), VICTVR(IA) CHLOTARI. Ne pas transformer les globules en chiffre VII ou XXI.",
+  "prou": "1386",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104576932",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,20"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_II\\Marseille\\B02482\\exemplaires\\btv1b104576932\\avers.jpg",
+    "catalogue\\Clotaire_II\\Marseille\\B02482\\exemplaires\\btv1b104576932\\revers.jpg"
+  ]
+}

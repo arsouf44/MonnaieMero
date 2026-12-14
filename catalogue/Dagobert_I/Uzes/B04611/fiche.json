@@ -1,0 +1,16 @@
+{
+  "n": 4611,
+  "king": "Dagobert Ier",
+  "mint": "Uzès",
+  "year": 623,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B04611",
+  "king_normalized": "Dagobert I",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Dagobert_I\\Uzes\\B04611\\belfort\\face_1.png",
+    "catalogue\\Dagobert_I\\Uzes\\B04611\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Dagobert_I\\Uzes\\B04611"
+}

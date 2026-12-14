@@ -1,0 +1,24 @@
+{
+  "index": 33,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    2520
+  ],
+  "avers_lu": "SIGIBE[…]TVS R[…]",
+  "revers_lu": "Légende presque entièrement effacée",
+  "details": "Profil à droite ; O ouvert ou usé devant le front ; globule très net à droite de la hampe de la croix, au-dessus du A ; M/A et marques inférieures ; vêtement à deux grandes bandes.",
+  "controle": "Le globule du champ droit est expressément décrit dans B2520 et le dessin concorde. Prou1397 donne ce type sous SIGIBERTVS. B2515, sans ce globule latéral, est écarté.",
+  "prou": "1397",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457714k",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,10"
+  ],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B02520\\exemplaires\\btv1b10457714k\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B02520\\exemplaires\\btv1b10457714k\\revers.jpg"
+  ]
+}

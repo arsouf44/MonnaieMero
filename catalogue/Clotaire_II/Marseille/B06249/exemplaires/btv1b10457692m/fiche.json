@@ -1,0 +1,24 @@
+{
+  "index": 19,
+  "roi": "Clotaire II",
+  "atelier": "Marseille",
+  "belfort": [
+    6249
+  ],
+  "niveau": "Correspondance avec la gravure",
+  "avers_lu": "CHLOTARIVS REX",
+  "revers_lu": "VICTVRIA CHLOTARI",
+  "details": "Buste diadémé à droite ; croix à extrémités fourchues, sur un degré également fourchu et un globe ; M et A ; petits groupes de points au-dessous ; grand signe en Y au sommet du grènetis. Ni nom d’Héraclius ni chiffre XXI certain.",
+  "controle": "Lecture royale directe et comparaison des DEUX gravures B6249 : même portrait, mêmes bifurcations de la croix, mêmes groupes de points. Prou1382 confirme les deux légendes. Le rapprochement pseudo-impérial antérieur est rejeté.",
+  "prou": "1382",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457692m",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,21"
+  ],
+  "photos": [
+    "catalogue\\Clotaire_II\\Marseille\\B06249\\exemplaires\\btv1b10457692m\\avers.jpg",
+    "catalogue\\Clotaire_II\\Marseille\\B06249\\exemplaires\\btv1b10457692m\\revers.jpg"
+  ]
+}

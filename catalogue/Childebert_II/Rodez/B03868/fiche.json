@@ -1,0 +1,16 @@
+{
+  "n": 3868,
+  "king": "Childebert II",
+  "mint": "Rodez (attribution Belfort)",
+  "year": 575,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B03868",
+  "king_normalized": "Childebert II",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Childebert_II\\Rodez\\B03868\\belfort\\face_1.png",
+    "catalogue\\Childebert_II\\Rodez\\B03868\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Childebert_II\\Rodez\\B03868"
+}

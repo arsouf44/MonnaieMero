@@ -1,0 +1,34 @@
+{
+  "n": 5478,
+  "king": "Théodebert Ier",
+  "mint": "Atelier indéterminé ; anciennes attributions à Laon ou Lyon discutées",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "audit_indices": [
+    60
+  ],
+  "id": "B05478",
+  "king_normalized": "Théodebert I",
+  "notice": {
+    "n": 5478,
+    "transcription": {
+      "avers": "DNTHEODEBERTVSG. Buste diadémé, à droite: croix sur la poitrine.",
+      "revers": "VICTORIAV.... Victoire à droite, tenant une couronne. Dans le champ, à droite et à gauche, une étoile. Exergue rogné.",
+      "collections": "Coll. de P. d’Amécourt. Tiers de sou 1,50",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "DNTHEODEBERTVSG. Buste diadémé, à droite: croix sur la poitrine.\n\nVICTORIAV.... Victoire à droite, tenant une couronne. Dans le champ, à droite et à gauche, une étoile. Exergue rogné.\n\nColl. de P. d’Amécourt. Tiers de sou 1,50"
+    },
+    "texte": "DNTHEODEBERTVSG. Buste diadémé, à droite: croix sur la poitrine.\n\nVICTORIAV.... Victoire à droite, tenant une couronne. Dans le champ, à droite et à gauche, une étoile. Exergue rogné.\n\nColl. de P. d’Amécourt. Tiers de sou 1,50",
+    "source": "Belfort, n° 5478 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05478\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05478\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Theodebert_I\\Atelier_indetermine\\B05478\\exemplaires\\btv1b10459436v\\README.md"
+  ],
+  "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B05478"
+}

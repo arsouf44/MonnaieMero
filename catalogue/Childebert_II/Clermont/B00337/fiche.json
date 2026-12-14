@@ -1,0 +1,23 @@
+{
+  "n": 337,
+  "king": "Childebert II",
+  "mint": "Clermont / Arvernum",
+  "year": 575,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B00337",
+  "king_normalized": "Childebert II",
+  "notice": {
+    "n": 337,
+    "texte": "AR\nT. de s . 1,25\n-CHELDEBERTI . Buste diadémé, à gauche.\nR. AR. Entre les deux lettres, X; au dessous, au milieu, une croisette ;\nentre les jambages des lettres, CI . Dans le champ, à droite, un astre.\nCab. de France, orig. Rousseau.\nELDEDEA\nLongpérier, Cat. Rousseau, no 96, vignette. -Bouteroue, 227 .\n-\n1,25\nListe Cartier, 230.",
+    "tome": 1,
+    "page_pdf": 120,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Childebert_II\\Clermont\\B00337\\belfort\\face_1.png",
+    "catalogue\\Childebert_II\\Clermont\\B00337\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Childebert_II\\Clermont\\B00337"
+}

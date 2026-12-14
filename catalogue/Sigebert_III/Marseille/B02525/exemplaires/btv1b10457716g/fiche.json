@@ -1,0 +1,22 @@
+{
+  "index": 35,
+  "roi": "Sigebert III",
+  "atelier": "Marseille",
+  "belfort": [
+    2525
+  ],
+  "avers_lu": "SIGI[…]ERTVS",
+  "revers_lu": "VICTOR[…] ; le reste est incomplet",
+  "details": "Profil à droite, R à globule devant le visage ; vêtements à bandes perlées et frange verticale ; croix fourchue sur base fourchue et globe, M/A et VII.",
+  "controle": "R devant le visage, décor horizontal du manteau et marque VII concordent avec B2525/Prou1406. Conservée comme un second type à R, distinct du solidus B2519 par le vêtement et les marques du revers.",
+  "prou": "1406",
+  "niveau": "Correspondance avec la gravure",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10457716g",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [],
+  "photos": [
+    "catalogue\\Sigebert_III\\Marseille\\B02525\\exemplaires\\btv1b10457716g\\avers.jpg",
+    "catalogue\\Sigebert_III\\Marseille\\B02525\\exemplaires\\btv1b10457716g\\revers.jpg"
+  ]
+}

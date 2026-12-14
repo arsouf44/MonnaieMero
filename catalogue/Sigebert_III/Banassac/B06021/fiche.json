@@ -1,0 +1,18 @@
+{
+  "n": 6021,
+  "king": "Sigebert III",
+  "mint": "Banassac",
+  "year": 634,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B06021",
+  "king_normalized": "Sigebert III",
+  "notice_status": "transcription_integrale_manquante",
+  "gravures": [
+    "catalogue\\Sigebert_III\\Banassac\\B06021\\belfort\\face_1.png",
+    "catalogue\\Sigebert_III\\Banassac\\B06021\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [
+    "catalogue\\Sigebert_III\\Banassac\\B06021\\exemplaires\\bmv_472343\\README.md"
+  ],
+  "path": "catalogue\\Sigebert_III\\Banassac\\B06021"
+}

@@ -1,0 +1,25 @@
+{
+  "index": 8,
+  "roi": "Théodebert Ier",
+  "atelier": "Toul, attribution traditionnelle",
+  "belfort": [
+    4359,
+    4483
+  ],
+  "niveau": "Correspondance avec la gravure",
+  "avers_lu": "DN THEDEBERTVS D",
+  "revers_lu": "VICTORIA A[…] ; CONOB ; monogramme à droite",
+  "details": "Buste diadémé à droite ; grande croix sur la poitrine ; drapé triangulaire à gauche ; Victoire avec couronne ronde au-dessus du bras droit, étoile à gauche et monogramme complexe à droite.",
+  "controle": "La croix pectorale, la forme de la couronne de la Victoire et le monogramme concordent avec B4359=4483/Prou52. La lecture est THEDEBERTVS, sans rétablir artificiellement le O manquant.",
+  "prou": "52",
+  "source_image": "Bibliothèque nationale de France / Gallica ; images fournies par le demandeur",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b104560814",
+  "poids_g": null,
+  "poids_historiques_belfort_g": [
+    "1,45"
+  ],
+  "photos": [
+    "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359\\exemplaires\\btv1b104560814\\avers.jpg",
+    "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359\\exemplaires\\btv1b104560814\\revers.jpg"
+  ]
+}

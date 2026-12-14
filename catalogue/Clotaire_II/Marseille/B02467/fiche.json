@@ -1,0 +1,29 @@
+{
+  "n": 2467,
+  "king": "Clotaire II",
+  "mint": "Marseille",
+  "year": 584,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B02467",
+  "king_normalized": "Clotaire II",
+  "notice": {
+    "n": 2467,
+    "transcription": {
+      "avers": "CHLOTARI...... Buste diadémé, à droite. Renflement au pourtour.",
+      "revers": "W VICT...HIRATOJHD. Croix latine pattée, au-dessus d’un globe, accostée de M, dans un grènetis. Renflement au pourtour. Belfort précise que le dessin porte à tort deux croisettes.",
+      "collections": "",
+      "bibliographie": "",
+      "observations": "",
+      "texte": "CHLOTARI...... Buste diadémé, à droite. Renflement au pourtour.\n\nW VICT...HIRATOJHD. Croix latine pattée, au-dessus d’un globe, accostée de M, dans un grènetis. Renflement au pourtour. Belfort précise que le dessin porte à tort deux croisettes."
+    },
+    "texte": "CHLOTARI...... Buste diadémé, à droite. Renflement au pourtour.\n\nW VICT...HIRATOJHD. Croix latine pattée, au-dessus d’un globe, accostée de M, dans un grènetis. Renflement au pourtour. Belfort précise que le dessin porte à tort deux croisettes.",
+    "source": "Belfort, n° 2467 ; transcription du travail de novembre",
+    "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
+  },
+  "gravures": [
+    "catalogue\\Clotaire_II\\Marseille\\B02467\\belfort\\face_1.png",
+    "catalogue\\Clotaire_II\\Marseille\\B02467\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Clotaire_II\\Marseille\\B02467"
+}

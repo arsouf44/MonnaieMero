@@ -1,0 +1,23 @@
+{
+  "n": 275,
+  "king": "Théodebert Ier",
+  "mint": "Arles",
+  "year": 534,
+  "status": "Nom royal / attribution de Belfort",
+  "id": "B00275",
+  "king_normalized": "Théodebert I",
+  "notice": {
+    "n": 275,
+    "texte": "- DN THEODEBERTVSVI . Buste diadémé, à droite.\nK. Croix latine accostée des lettres AR, dans une épaisse guirlande de\nfeuillage, composée de deux rameaux attachés par le bas et reliés au sommet\npar une gemme.\nANA\nMusée de Rouen . Trouvé à Nesle-Hodeng (Seine-Inférieure) .\nProcès verbaux de la Société des Antiq. de France. Séance da 10 novembre 1869 .",
+    "tome": 1,
+    "page_pdf": 102,
+    "source": "sources/Belfort_tome_1.pdf",
+    "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
+  },
+  "gravures": [
+    "catalogue\\Theodebert_I\\Arles\\B00275\\belfort\\face_1.png",
+    "catalogue\\Theodebert_I\\Arles\\B00275\\belfort\\face_2.png"
+  ],
+  "photographic_specimens": [],
+  "path": "catalogue\\Theodebert_I\\Arles\\B00275"
+}
