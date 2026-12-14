@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349\\belfort\\face_1.png",
-    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349\\belfort\\face_2.png"
+    "catalogue/Theodebert_II/Clermont_Ferrand/B00349/belfort/face_1.png",
+    "catalogue/Theodebert_II/Clermont_Ferrand/B00349/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349\\exemplaires\\btv1b10460289q\\README.md"
+    "catalogue/Theodebert_II/Clermont_Ferrand/B00349/exemplaires/btv1b10460289q/README.md"
   ],
-  "path": "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349"
+  "path": "catalogue/Theodebert_II/Clermont_Ferrand/B00349"
 }

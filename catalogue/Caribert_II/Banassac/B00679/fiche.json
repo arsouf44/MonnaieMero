@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Caribert_II\\Banassac\\B00679\\belfort\\face_1.png",
-    "catalogue\\Caribert_II\\Banassac\\B00679\\belfort\\face_2.png"
+    "catalogue/Caribert_II/Banassac/B00679/belfort/face_1.png",
+    "catalogue/Caribert_II/Banassac/B00679/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Caribert_II\\Banassac\\B00679\\exemplaires\\btv1b10458404c\\README.md"
+    "catalogue/Caribert_II/Banassac/B00679/exemplaires/btv1b10458404c/README.md"
   ],
-  "path": "catalogue\\Caribert_II\\Banassac\\B00679"
+  "path": "catalogue/Caribert_II/Banassac/B00679"
 }

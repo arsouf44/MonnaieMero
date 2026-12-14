@@ -15,9 +15,9 @@
     "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
   },
   "gravures": [
-    "catalogue\\Sigebert_III\\Banassac\\B00707\\belfort\\face_1.png",
-    "catalogue\\Sigebert_III\\Banassac\\B00707\\belfort\\face_2.png"
+    "catalogue/Sigebert_III/Banassac/B00707/belfort/face_1.png",
+    "catalogue/Sigebert_III/Banassac/B00707/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Sigebert_III\\Banassac\\B00707"
+  "path": "catalogue/Sigebert_III/Banassac/B00707"
 }

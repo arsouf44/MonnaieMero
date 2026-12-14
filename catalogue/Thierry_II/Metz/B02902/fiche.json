@@ -8,9 +8,9 @@
   "king_normalized": "Thierry II",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Thierry_II\\Metz\\B02902\\belfort\\face_1.png",
-    "catalogue\\Thierry_II\\Metz\\B02902\\belfort\\face_2.png"
+    "catalogue/Thierry_II/Metz/B02902/belfort/face_1.png",
+    "catalogue/Thierry_II/Metz/B02902/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Thierry_II\\Metz\\B02902"
+  "path": "catalogue/Thierry_II/Metz/B02902"
 }

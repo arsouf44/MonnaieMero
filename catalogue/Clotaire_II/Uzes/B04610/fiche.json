@@ -11,11 +11,11 @@
   "king_normalized": "Clotaire II",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Clotaire_II\\Uzes\\B04610\\belfort\\face_1.png",
-    "catalogue\\Clotaire_II\\Uzes\\B04610\\belfort\\face_2.png"
+    "catalogue/Clotaire_II/Uzes/B04610/belfort/face_1.png",
+    "catalogue/Clotaire_II/Uzes/B04610/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Clotaire_II\\Uzes\\B04610\\exemplaires\\btv1b10458847w\\README.md"
+    "catalogue/Clotaire_II/Uzes/B04610/exemplaires/btv1b10458847w/README.md"
   ],
-  "path": "catalogue\\Clotaire_II\\Uzes\\B04610"
+  "path": "catalogue/Clotaire_II/Uzes/B04610"
 }

@@ -11,9 +11,9 @@
   "king_normalized": "Clotaire III",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Clotaire_III\\Paris\\B02863\\belfort\\face_1.png",
-    "catalogue\\Clotaire_III\\Paris\\B02863\\belfort\\face_2.png"
+    "catalogue/Clotaire_III/Paris/B02863/belfort/face_1.png",
+    "catalogue/Clotaire_III/Paris/B02863/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Clotaire_III\\Paris\\B02863"
+  "path": "catalogue/Clotaire_III/Paris/B02863"
 }

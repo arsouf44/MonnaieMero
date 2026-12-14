@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Sigebert_III\\Marseille\\B02510\\belfort\\face_1.png",
-    "catalogue\\Sigebert_III\\Marseille\\B02510\\belfort\\face_2.png"
+    "catalogue/Sigebert_III/Marseille/B02510/belfort/face_1.png",
+    "catalogue/Sigebert_III/Marseille/B02510/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Sigebert_III\\Marseille\\B02510\\exemplaires\\btv1b10457710s\\README.md"
+    "catalogue/Sigebert_III/Marseille/B02510/exemplaires/btv1b10457710s/README.md"
   ],
-  "path": "catalogue\\Sigebert_III\\Marseille\\B02510"
+  "path": "catalogue/Sigebert_III/Marseille/B02510"
 }

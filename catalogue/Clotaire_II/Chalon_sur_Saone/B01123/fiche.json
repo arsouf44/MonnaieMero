@@ -18,10 +18,10 @@
     "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
   },
   "gravures": [
-    "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01123\\belfort\\face_1.png"
+    "catalogue/Clotaire_II/Chalon_sur_Saone/B01123/belfort/face_1.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01123\\exemplaires\\btv1b10456690c\\README.md"
+    "catalogue/Clotaire_II/Chalon_sur_Saone/B01123/exemplaires/btv1b10456690c/README.md"
   ],
-  "path": "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01123"
+  "path": "catalogue/Clotaire_II/Chalon_sur_Saone/B01123"
 }

@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Dagobert_I\\Atelier_indetermine\\B02582\\belfort\\face_1.png",
-    "catalogue\\Dagobert_I\\Atelier_indetermine\\B02582\\belfort\\face_2.png"
+    "catalogue/Dagobert_I/Atelier_indetermine/B02582/belfort/face_1.png",
+    "catalogue/Dagobert_I/Atelier_indetermine/B02582/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Dagobert_I\\Atelier_indetermine\\B02582\\exemplaires\\btv1b10456055p\\README.md"
+    "catalogue/Dagobert_I/Atelier_indetermine/B02582/exemplaires/btv1b10456055p/README.md"
   ],
-  "path": "catalogue\\Dagobert_I\\Atelier_indetermine\\B02582"
+  "path": "catalogue/Dagobert_I/Atelier_indetermine/B02582"
 }

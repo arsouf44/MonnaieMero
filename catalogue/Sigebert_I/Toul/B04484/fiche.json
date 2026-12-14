@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Sigebert_I\\Toul\\B04484\\belfort\\face_1.png",
-    "catalogue\\Sigebert_I\\Toul\\B04484\\belfort\\face_2.png"
+    "catalogue/Sigebert_I/Toul/B04484/belfort/face_1.png",
+    "catalogue/Sigebert_I/Toul/B04484/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Sigebert_I\\Toul\\B04484\\exemplaires\\btv1b10457261d\\README.md"
+    "catalogue/Sigebert_I/Toul/B04484/exemplaires/btv1b10457261d/README.md"
   ],
-  "path": "catalogue\\Sigebert_I\\Toul\\B04484"
+  "path": "catalogue/Sigebert_I/Toul/B04484"
 }

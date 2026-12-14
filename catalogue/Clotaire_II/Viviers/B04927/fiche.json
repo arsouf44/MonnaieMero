@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Clotaire_II\\Viviers\\B04927\\belfort\\face_1.png",
-    "catalogue\\Clotaire_II\\Viviers\\B04927\\belfort\\face_2.png"
+    "catalogue/Clotaire_II/Viviers/B04927/belfort/face_1.png",
+    "catalogue/Clotaire_II/Viviers/B04927/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Clotaire_II\\Viviers\\B04927\\exemplaires\\btv1b104576576\\README.md"
+    "catalogue/Clotaire_II/Viviers/B04927/exemplaires/btv1b104576576/README.md"
   ],
-  "path": "catalogue\\Clotaire_II\\Viviers\\B04927"
+  "path": "catalogue/Clotaire_II/Viviers/B04927"
 }

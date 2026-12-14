@@ -11,11 +11,11 @@
   "king_normalized": "Childebert I",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Childebert_I\\Atelier_indetermine\\B05492\\belfort\\face_1.png",
-    "catalogue\\Childebert_I\\Atelier_indetermine\\B05492\\belfort\\face_2.png"
+    "catalogue/Childebert_I/Atelier_indetermine/B05492/belfort/face_1.png",
+    "catalogue/Childebert_I/Atelier_indetermine/B05492/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Childebert_I\\Atelier_indetermine\\B05492\\exemplaires\\btv1b10456062r\\README.md"
+    "catalogue/Childebert_I/Atelier_indetermine/B05492/exemplaires/btv1b10456062r/README.md"
   ],
-  "path": "catalogue\\Childebert_I\\Atelier_indetermine\\B05492"
+  "path": "catalogue/Childebert_I/Atelier_indetermine/B05492"
 }

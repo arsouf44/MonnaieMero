@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Dagobert_I\\Paris\\B03351\\belfort\\face_1.png",
-    "catalogue\\Dagobert_I\\Paris\\B03351\\belfort\\face_2.png"
+    "catalogue/Dagobert_I/Paris/B03351/belfort/face_1.png",
+    "catalogue/Dagobert_I/Paris/B03351/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Dagobert_I\\Paris\\B03351\\exemplaires\\btv1b10456461t\\README.md"
+    "catalogue/Dagobert_I/Paris/B03351/exemplaires/btv1b10456461t/README.md"
   ],
-  "path": "catalogue\\Dagobert_I\\Paris\\B03351"
+  "path": "catalogue/Dagobert_I/Paris/B03351"
 }

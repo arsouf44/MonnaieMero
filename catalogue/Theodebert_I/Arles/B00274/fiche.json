@@ -15,9 +15,9 @@
     "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
   },
   "gravures": [
-    "catalogue\\Theodebert_I\\Arles\\B00274\\belfort\\face_1.png",
-    "catalogue\\Theodebert_I\\Arles\\B00274\\belfort\\face_2.png"
+    "catalogue/Theodebert_I/Arles/B00274/belfort/face_1.png",
+    "catalogue/Theodebert_I/Arles/B00274/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Theodebert_I\\Arles\\B00274"
+  "path": "catalogue/Theodebert_I/Arles/B00274"
 }

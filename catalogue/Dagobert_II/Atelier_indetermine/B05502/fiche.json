@@ -11,9 +11,9 @@
   "king_normalized": "Dagobert II",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Dagobert_II\\Atelier_indetermine\\B05502\\belfort\\face_1.png",
-    "catalogue\\Dagobert_II\\Atelier_indetermine\\B05502\\belfort\\face_2.png"
+    "catalogue/Dagobert_II/Atelier_indetermine/B05502/belfort/face_1.png",
+    "catalogue/Dagobert_II/Atelier_indetermine/B05502/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Dagobert_II\\Atelier_indetermine\\B05502"
+  "path": "catalogue/Dagobert_II/Atelier_indetermine/B05502"
 }

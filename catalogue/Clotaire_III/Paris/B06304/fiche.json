@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Clotaire_III\\Paris\\B06304\\belfort\\face_1.png",
-    "catalogue\\Clotaire_III\\Paris\\B06304\\belfort\\face_2.png"
+    "catalogue/Clotaire_III/Paris/B06304/belfort/face_1.png",
+    "catalogue/Clotaire_III/Paris/B06304/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Clotaire_III\\Paris\\B06304\\exemplaires\\btv1b10459776n\\README.md"
+    "catalogue/Clotaire_III/Paris/B06304/exemplaires/btv1b10459776n/README.md"
   ],
-  "path": "catalogue\\Clotaire_III\\Paris\\B06304"
+  "path": "catalogue/Clotaire_III/Paris/B06304"
 }

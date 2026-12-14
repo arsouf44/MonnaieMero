@@ -1,846 +1,846 @@
 [
   {
-    "path": "catalogue\\Clotaire_II\\Arles\\B00276\\exemplaires\\btv1b10457672s\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Arles/B00276/exemplaires/btv1b10457672s/avers.jpg",
     "sha256": "9038c5048f3dcc4a56c0e82d5b39904a1b6aaaa6c5d9eaaefa7a0bc4a90c0184",
     "bytes": 259249
   },
   {
-    "path": "catalogue\\Clotaire_II\\Arles\\B00276\\exemplaires\\btv1b10457672s\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Arles/B00276/exemplaires/btv1b10457672s/revers.jpg",
     "sha256": "4626bd896ccbff0846aeb461337954cca986af7b772c4148a0a633f86048a26a",
     "bytes": 251397
   },
   {
-    "path": "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00346\\exemplaires\\btv1b10458039b\\avers.jpg",
+    "path": "catalogue/Theodebert_II/Clermont_Ferrand/B00346/exemplaires/btv1b10458039b/avers.jpg",
     "sha256": "cbc4eee8a584c785767b5fa036b4f9ff32d5ef69f8e10c9998ebb6408a90367f",
     "bytes": 226409
   },
   {
-    "path": "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00346\\exemplaires\\btv1b10458039b\\revers.jpg",
+    "path": "catalogue/Theodebert_II/Clermont_Ferrand/B00346/exemplaires/btv1b10458039b/revers.jpg",
     "sha256": "90d79b251d2b176bce0dca94f3bd4b05c49f31fec8100254dbd20fb091f292c2",
     "bytes": 216261
   },
   {
-    "path": "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349\\exemplaires\\btv1b10460289q\\avers.jpg",
+    "path": "catalogue/Theodebert_II/Clermont_Ferrand/B00349/exemplaires/btv1b10460289q/avers.jpg",
     "sha256": "9c6e50cd4fc24ee1576177c1de03b6b485d34abbe7498516e47f7c776a2d81eb",
     "bytes": 219700
   },
   {
-    "path": "catalogue\\Theodebert_II\\Clermont_Ferrand\\B00349\\exemplaires\\btv1b10460289q\\revers.jpg",
+    "path": "catalogue/Theodebert_II/Clermont_Ferrand/B00349/exemplaires/btv1b10460289q/revers.jpg",
     "sha256": "503be645cc639353bba819992b590fb38c27e3438cfea582661b01e07502e344",
     "bytes": 208643
   },
   {
-    "path": "catalogue\\Childebert_II\\Javols\\B00646\\exemplaires\\complement_75\\avers.jpg",
+    "path": "catalogue/Childebert_II/Javols/B00646/exemplaires/complement_75/avers.jpg",
     "sha256": "c2c092b47eba0bb87edad67fb9f1d09662fc6f93df31b7dfa12df79ae5e24c61",
     "bytes": 307256
   },
   {
-    "path": "catalogue\\Childebert_II\\Javols\\B00646\\exemplaires\\complement_75\\revers.jpg",
+    "path": "catalogue/Childebert_II/Javols/B00646/exemplaires/complement_75/revers.jpg",
     "sha256": "cb0814ab7c0e3749907a43f346a686bc2ea61b4b1b63f6fed9ec77be297edd70",
     "bytes": 832167
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00679\\exemplaires\\btv1b10458404c\\avers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00679/exemplaires/btv1b10458404c/avers.jpg",
     "sha256": "0d0ef4e99180b4b9d918ec79f8963ef093157db07d97c0d8b603f9ff7bdcc95c",
     "bytes": 238696
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00679\\exemplaires\\btv1b10458404c\\revers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00679/exemplaires/btv1b10458404c/revers.jpg",
     "sha256": "143993fa53103da88b09640003520448cf5536f52852641e2b871980acb22207",
     "bytes": 239185
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00680\\exemplaires\\btv1b104597002\\avers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00680/exemplaires/btv1b104597002/avers.jpg",
     "sha256": "3062d72e3d34c0e1503b74e3a48b5029c460a5faf39a22e0b88a90d5ea495200",
     "bytes": 227949
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00680\\exemplaires\\btv1b104597002\\revers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00680/exemplaires/btv1b104597002/revers.jpg",
     "sha256": "a3d26550268e6949ffaafa125d2a72bae098881306290c9ead3e1b1f43371c67",
     "bytes": 231516
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00682\\exemplaires\\btv1b104598905\\avers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00682/exemplaires/btv1b104598905/avers.jpg",
     "sha256": "e7d2c7de3297f481558e4ef7f757632ce4fce91185b80a9bc1166c2f0746fa16",
     "bytes": 251820
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00682\\exemplaires\\btv1b104598905\\revers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00682/exemplaires/btv1b104598905/revers.jpg",
     "sha256": "4d7b3bba5a4dd633e023e671aa118eef6935ed692f0209894b33f6747d3e9a34",
     "bytes": 246186
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00683\\exemplaires\\btv1b10458402g\\avers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00683/exemplaires/btv1b10458402g/avers.jpg",
     "sha256": "14125841de93f8fd95f51e740b7d1b5a92fc1bcd052fcc929a744f4f640742f9",
     "bytes": 238472
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00683\\exemplaires\\btv1b10458402g\\revers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00683/exemplaires/btv1b10458402g/revers.jpg",
     "sha256": "8ee088c86a3c64a90a392bebdeba99a732bd423ea1ef31d2ab8d57e7aa49531b",
     "bytes": 256534
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00683\\exemplaires\\btv1b10459704v\\avers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00683/exemplaires/btv1b10459704v/avers.jpg",
     "sha256": "cc1e4ca0acc462aad93278e75c29f78b8e9e9c1ecb0ed964a9a844bc636b91a5",
     "bytes": 219733
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00683\\exemplaires\\btv1b10459704v\\revers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00683/exemplaires/btv1b10459704v/revers.jpg",
     "sha256": "119c1022ab920eebf0fd9ebccd6735cfb2c28a06412b7c380db7cf99537ab0fb",
     "bytes": 228252
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00685\\exemplaires\\btv1b104584011\\avers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00685/exemplaires/btv1b104584011/avers.jpg",
     "sha256": "c665c1513dc8e69c0388e0dac03a093f5f3b4603c2e32b24a78145355c7c2d21",
     "bytes": 229575
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00685\\exemplaires\\btv1b104584011\\revers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00685/exemplaires/btv1b104584011/revers.jpg",
     "sha256": "12ac7b8917b466abe13e902efadce5407fe3eb95626ed25c5bd18ded2be9d437",
     "bytes": 216421
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00685\\exemplaires\\btv1b104596929\\avers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00685/exemplaires/btv1b104596929/avers.jpg",
     "sha256": "ff9f46e04fedd7bce374262a8fefc068ff7cbfdc7fc456d90cefe70abe443b6e",
     "bytes": 226375
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00685\\exemplaires\\btv1b104596929\\revers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00685/exemplaires/btv1b104596929/revers.jpg",
     "sha256": "7d2db60c0cd501e751f48a449bb85e790b3cbf7462011282bc43b1464e4d7460",
     "bytes": 230547
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00697\\exemplaires\\btv1b10458403x\\avers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00697/exemplaires/btv1b10458403x/avers.jpg",
     "sha256": "cf8e120103d38273a4c3e3cbaaedfaf7c2104a7b0186fd521bdfe44a5d92d6be",
     "bytes": 251665
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00697\\exemplaires\\btv1b10458403x\\revers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00697/exemplaires/btv1b10458403x/revers.jpg",
     "sha256": "db56ad6f1b7d77c3294184d1dd0f8afb862126bf710e05da2b65066a79d7e46e",
     "bytes": 251896
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00700\\exemplaires\\btv1b10458400k\\avers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00700/exemplaires/btv1b10458400k/avers.jpg",
     "sha256": "d7d164c17ec6edc8c23c547c49ece01e177dd63896749b4bb23691fb578aa390",
     "bytes": 265258
   },
   {
-    "path": "catalogue\\Caribert_II\\Banassac\\B00700\\exemplaires\\btv1b10458400k\\revers.jpg",
+    "path": "catalogue/Caribert_II/Banassac/B00700/exemplaires/btv1b10458400k/revers.jpg",
     "sha256": "4845366271237d8345b9030354fb79fee3fa81ece87459f4300db69a703e1264",
     "bytes": 257828
   },
   {
-    "path": "catalogue\\Sigebert_III\\Banassac\\B00760\\exemplaires\\v32_0981\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Banassac/B00760/exemplaires/v32_0981/avers.jpg",
     "sha256": "8ba4edaf0e1722ce70dbf619e500a7e1579a29bb6ddb4cd55a1e0549d38c3289",
     "bytes": 127575
   },
   {
-    "path": "catalogue\\Sigebert_III\\Banassac\\B00760\\exemplaires\\v32_0981\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Banassac/B00760/exemplaires/v32_0981/revers.jpg",
     "sha256": "63812078d71589b84175be3403727eb3cff12726d3ee123d6bbce4ea28a26031",
     "bytes": 134165
   },
   {
-    "path": "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01123\\exemplaires\\btv1b10456690c\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Chalon_sur_Saone/B01123/exemplaires/btv1b10456690c/avers.jpg",
     "sha256": "7f6846f2f5d6830bbf33f4482fe12a8f3c7dbcc67c709c4fbe8dcd39b4d538a7",
     "bytes": 240451
   },
   {
-    "path": "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01123\\exemplaires\\btv1b10456690c\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Chalon_sur_Saone/B01123/exemplaires/btv1b10456690c/revers.jpg",
     "sha256": "4ce740e50f3f6f9b746a752ecda50f29fea3d7b00bacc6cf401d1b2e4bd853b0",
     "bytes": 258588
   },
   {
-    "path": "catalogue\\Clotaire_II\\Grenoble_attribution_par_les_lettres_GR\\B02000\\exemplaires\\btv1b104560994\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Grenoble_attribution_par_les_lettres_GR/B02000/exemplaires/btv1b104560994/avers.jpg",
     "sha256": "a90cc45eeedf910c9215464664efff443aebdf20795f6dcbace011fa129ffc6b",
     "bytes": 298671
   },
   {
-    "path": "catalogue\\Clotaire_II\\Grenoble_attribution_par_les_lettres_GR\\B02000\\exemplaires\\btv1b104560994\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Grenoble_attribution_par_les_lettres_GR/B02000/exemplaires/btv1b104560994/revers.jpg",
     "sha256": "01fc5c3f0d839a351f2c5eb0db62f0253607f192f029176f0135ece929c6b1a6",
     "bytes": 278181
   },
   {
-    "path": "catalogue\\Dagobert_I\\Limoges\\B02148\\exemplaires\\btv1b10458270q\\avers.jpg",
+    "path": "catalogue/Dagobert_I/Limoges/B02148/exemplaires/btv1b10458270q/avers.jpg",
     "sha256": "0d1429480e46967b1af127ac27af34caf1f7a70faa9d044915d0f9491ed5f928",
     "bytes": 251054
   },
   {
-    "path": "catalogue\\Dagobert_I\\Limoges\\B02148\\exemplaires\\btv1b10458270q\\revers.jpg",
+    "path": "catalogue/Dagobert_I/Limoges/B02148/exemplaires/btv1b10458270q/revers.jpg",
     "sha256": "82a758322f2c93424319744bb4338021e5ec51ef6f9b2b25b020061778c9f9c1",
     "bytes": 246829
   },
   {
-    "path": "catalogue\\Theodebert_I\\Laon_attribution_traditionnelle_par_le_monogramme\\B02291\\exemplaires\\btv1b104560725\\avers.jpg",
+    "path": "catalogue/Theodebert_I/Laon_attribution_traditionnelle_par_le_monogramme/B02291/exemplaires/btv1b104560725/avers.jpg",
     "sha256": "8bdb30bd251ea07a41a30a4d9741d8f394729dfec8f4aca36faa3bf402a42aa4",
     "bytes": 242518
   },
   {
-    "path": "catalogue\\Theodebert_I\\Laon_attribution_traditionnelle_par_le_monogramme\\B02291\\exemplaires\\btv1b104560725\\revers.jpg",
+    "path": "catalogue/Theodebert_I/Laon_attribution_traditionnelle_par_le_monogramme/B02291/exemplaires/btv1b104560725/revers.jpg",
     "sha256": "c908df707f9fe50e4b42c665034967421e6b3d9732b4836379cf554c8ba80882",
     "bytes": 238578
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02465\\exemplaires\\btv1b10457694h\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02465/exemplaires/btv1b10457694h/avers.jpg",
     "sha256": "d5385ec5e49f81908ad894208a2ff77b1240f6baa53ab6ce4139ddf41f0a235c",
     "bytes": 242256
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02465\\exemplaires\\btv1b10457694h\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02465/exemplaires/btv1b10457694h/revers.jpg",
     "sha256": "8244f4ef5898713d235b369b4d5e991b93c7001f88c6113db6177e2c1270984e",
     "bytes": 279252
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02466\\exemplaires\\btv1b10457696d\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02466/exemplaires/btv1b10457696d/avers.jpg",
     "sha256": "1377ddfac52d8ff720d4c5354deaacd07439579be6c783b6f77a53ca739da736",
     "bytes": 280256
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02466\\exemplaires\\btv1b10457696d\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02466/exemplaires/btv1b10457696d/revers.jpg",
     "sha256": "9c69fb65069c4f757c3206c607c26c72c022182d9fe7fc49c971d890d734d509",
     "bytes": 284338
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02468\\exemplaires\\btv1b10457695z\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02468/exemplaires/btv1b10457695z/avers.jpg",
     "sha256": "6107cb8673663eb6ce40f41ff6b50bcf6ea3f1662ef7917f3d96b50a97f98cb9",
     "bytes": 250764
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02468\\exemplaires\\btv1b10457695z\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02468/exemplaires/btv1b10457695z/revers.jpg",
     "sha256": "459670e260ff46684dc081aa7a149967b56ef7f005d77f5d2aacf05bcc599a84",
     "bytes": 254112
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02473\\exemplaires\\btv1b104576989\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02473/exemplaires/btv1b104576989/avers.jpg",
     "sha256": "1966db44978a50b54f7e82b608eb98baee94dadcde74ae5995fc74787098f560",
     "bytes": 238664
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02473\\exemplaires\\btv1b104576989\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02473/exemplaires/btv1b104576989/revers.jpg",
     "sha256": "2c3ff83641f3af78fe1e5f39acf9bb7ac594c441fc460d58804c45400bd84463",
     "bytes": 236105
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02480\\exemplaires\\bmv_472291\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02480/exemplaires/bmv_472291/avers.jpg",
     "sha256": "93eaaf9e453dbb955aaa52943472ba06a1a4284dbf64e4a4e74624d617780c13",
     "bytes": 139482
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02480\\exemplaires\\bmv_472291\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02480/exemplaires/bmv_472291/revers.jpg",
     "sha256": "06fda3f559ad00e627df6b5085f62f99ac420ba2959f2dfa7cc99c8f1a276916",
     "bytes": 145265
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02482\\exemplaires\\btv1b104576932\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02482/exemplaires/btv1b104576932/avers.jpg",
     "sha256": "21e3b192f8b0d1964dced70403140adbe3e0ae38e77f084bc5048901d1f38f16",
     "bytes": 269768
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02482\\exemplaires\\btv1b104576932\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02482/exemplaires/btv1b104576932/revers.jpg",
     "sha256": "b1fa9fd235f3198ff8cc5fb8e7418d691f7b06486aef3b06fe26aeab868dcf21",
     "bytes": 258239
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02484\\exemplaires\\btv1b10459794k\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02484/exemplaires/btv1b10459794k/avers.jpg",
     "sha256": "08fb44c868fefc31c95537f7f62fa2a7da3fb6446b4874eacb31889402f0ea56",
     "bytes": 233802
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B02484\\exemplaires\\btv1b10459794k\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B02484/exemplaires/btv1b10459794k/revers.jpg",
     "sha256": "0bf5ed3d32d9f67d9974edcdf9a03794d402010214f0836feaa14e3c01bed551",
     "bytes": 232483
   },
   {
-    "path": "catalogue\\Dagobert_I\\Marseille\\B02500\\exemplaires\\btv1b10457705m\\avers.jpg",
+    "path": "catalogue/Dagobert_I/Marseille/B02500/exemplaires/btv1b10457705m/avers.jpg",
     "sha256": "f2af409e633b8c6def064cc1c9163219496e47eb9891123bbc41403ba1ac4ad6",
     "bytes": 247102
   },
   {
-    "path": "catalogue\\Dagobert_I\\Marseille\\B02500\\exemplaires\\btv1b10457705m\\revers.jpg",
+    "path": "catalogue/Dagobert_I/Marseille/B02500/exemplaires/btv1b10457705m/revers.jpg",
     "sha256": "701ccf7a5f47eba195854cfccfa1b890da5b4f2c857f42c675048333b45e9756",
     "bytes": 233452
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02510\\exemplaires\\btv1b10457710s\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02510/exemplaires/btv1b10457710s/avers.jpg",
     "sha256": "9fdc4ed6692e42ec769ca0df802b574ce648c5c4051208dd0fc5386dcf609894",
     "bytes": 283540
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02510\\exemplaires\\btv1b10457710s\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02510/exemplaires/btv1b10457710s/revers.jpg",
     "sha256": "ae0b99129c23d67e47a2f2687483e22e534f642d2321b9d00972e9371d7c9073",
     "bytes": 262035
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02511\\exemplaires\\btv1b104577117\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02511/exemplaires/btv1b104577117/avers.jpg",
     "sha256": "2ad40f54c49abfba3581dc4dbe66c7c6583657c4a426be55e5b7d1a58a9c4162",
     "bytes": 296381
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02511\\exemplaires\\btv1b104577117\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02511/exemplaires/btv1b104577117/revers.jpg",
     "sha256": "41440acf0116b981764feb7cb128086a6ba49b06374eb2812697c4897d266620",
     "bytes": 283630
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02520\\exemplaires\\btv1b10457714k\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02520/exemplaires/btv1b10457714k/avers.jpg",
     "sha256": "c106905fbe6fd9ee33dc7f31417301ddd2bbb31baa773e1b76ef43827e6ae91d",
     "bytes": 278953
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02520\\exemplaires\\btv1b10457714k\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02520/exemplaires/btv1b10457714k/revers.jpg",
     "sha256": "44c794c00de36250537a1c2b6e3e0959e9ac93cfdbc44c7bc4a7acaa7d78c4da",
     "bytes": 263568
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02525\\exemplaires\\btv1b10457716g\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02525/exemplaires/btv1b10457716g/avers.jpg",
     "sha256": "de22f1b24a40d544b508211c714cf007dfdc0821654e166af73500ac157d492c",
     "bytes": 273555
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02525\\exemplaires\\btv1b10457716g\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02525/exemplaires/btv1b10457716g/revers.jpg",
     "sha256": "ea9961f0eff514aa4752495eb5581e0df94044344138101040db1b893e28426f",
     "bytes": 272550
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02528\\exemplaires\\btv1b104577223\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02528/exemplaires/btv1b104577223/avers.jpg",
     "sha256": "ec0b608494553ef25299e3ffe461c076fd1928dfa4a578c50c54b3449d1b58f7",
     "bytes": 288752
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02528\\exemplaires\\btv1b104577223\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02528/exemplaires/btv1b104577223/revers.jpg",
     "sha256": "cde78b64fba94131d43ec6e74d1c4d33eccf89dd7a87f21352d6fc2217411ed5",
     "bytes": 294123
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02536\\exemplaires\\btv1b10457721n\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02536/exemplaires/btv1b10457721n/avers.jpg",
     "sha256": "f1297fc843f659381642b4842081f3d63213ba9a3fcc5ad3403e9afcde1888b4",
     "bytes": 268781
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02536\\exemplaires\\btv1b10457721n\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02536/exemplaires/btv1b10457721n/revers.jpg",
     "sha256": "439de102eeefa441df3d3d6ccdfc453c722ffa0eba2123db6891fd64b0c827fd",
     "bytes": 284593
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02547\\exemplaires\\btv1b10457723j\\avers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02547/exemplaires/btv1b10457723j/avers.jpg",
     "sha256": "a9c2945715c45d9796b6020e5863cc7da4ee91d426a59e49d655094111818caf",
     "bytes": 321031
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02547\\exemplaires\\btv1b10457723j\\revers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02547/exemplaires/btv1b10457723j/revers.jpg",
     "sha256": "1a2c8c5e4e520208bfecf2054dbd5b0237b9437ae30205b3807e7c4934e3a541",
     "bytes": 320483
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02547\\exemplaires\\v11_0586\\avers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02547/exemplaires/v11_0586/avers.jpg",
     "sha256": "7f83be14284382200c94a32cde3064e523841244b13f433e61d05f6ba764e1aa",
     "bytes": 34122
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02547\\exemplaires\\v11_0586\\revers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02547/exemplaires/v11_0586/revers.jpg",
     "sha256": "cc2fd6c269a103d1d4223f6df81b55c370f5b79db9e74a70ddbd85dc184e56d1",
     "bytes": 55604
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02548\\exemplaires\\btv1b10457725f\\avers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02548/exemplaires/btv1b10457725f/avers.jpg",
     "sha256": "84ba14206683aff4e60443385f8298bf343d5b4f4170a991039f3db54edd57a1",
     "bytes": 319099
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02548\\exemplaires\\btv1b10457725f\\revers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02548/exemplaires/btv1b10457725f/revers.jpg",
     "sha256": "5290de619e9a2aa08a0f6ff84b77fc3fc0adee3d0c1a0ea3db6c861a01281714",
     "bytes": 308734
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02554\\exemplaires\\btv1b104577240\\avers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02554/exemplaires/btv1b104577240/avers.jpg",
     "sha256": "c3b0260942bcb25286102b10c2ce90b866b07300e40944aedbcf4e4f3b1a548d",
     "bytes": 324819
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02554\\exemplaires\\btv1b104577240\\revers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02554/exemplaires/btv1b104577240/revers.jpg",
     "sha256": "42ed2f13da16b5d59404c58e6162bd86626ad38f988dfba5b827a1a1cd444064",
     "bytes": 332080
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02557\\exemplaires\\btv1b10457727b\\avers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02557/exemplaires/btv1b10457727b/avers.jpg",
     "sha256": "49966dea19d0e080e85f62b4ba828b7e90cafd77721f22353b687ec27ca48d38",
     "bytes": 276787
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02557\\exemplaires\\btv1b10457727b\\revers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02557/exemplaires/btv1b10457727b/revers.jpg",
     "sha256": "69fc423fdf9a4d3a19a393b4e634597a91ff804254700aff73c8475e16806f74",
     "bytes": 253990
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02561\\exemplaires\\btv1b10457728s\\avers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02561/exemplaires/btv1b10457728s/avers.jpg",
     "sha256": "55ef0a9743c3227d4de93a2898f9ca6c63dcb05b873acfc0533cb8a4dd451a4b",
     "bytes": 321989
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B02561\\exemplaires\\btv1b10457728s\\revers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B02561/exemplaires/btv1b10457728s/revers.jpg",
     "sha256": "4f442e5bf3062f31927f47a036b842f56d8f57f6c70ecc80914a89340dd05cc0",
     "bytes": 296294
   },
   {
-    "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02570\\exemplaires\\btv1b10457735v\\avers.jpg",
+    "path": "catalogue/Childebert_lAdopte/Marseille/B02570/exemplaires/btv1b10457735v/avers.jpg",
     "sha256": "e2c874a071ca0beb623177d925242c8826ea641e523854aa3675c3c8d5d6cbc5",
     "bytes": 247548
   },
   {
-    "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02570\\exemplaires\\btv1b10457735v\\revers.jpg",
+    "path": "catalogue/Childebert_lAdopte/Marseille/B02570/exemplaires/btv1b10457735v/revers.jpg",
     "sha256": "d5d46d0021d2f0bdc937a26f3491d8d2049a11439c4902eadfb53938601a3649",
     "bytes": 239621
   },
   {
-    "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02571\\exemplaires\\btv1b10457733z\\avers.jpg",
+    "path": "catalogue/Childebert_lAdopte/Marseille/B02571/exemplaires/btv1b10457733z/avers.jpg",
     "sha256": "0ccab34c6965bbc2144b4ff4075dce94d64af0bca1195d9743b05e7b135cd041",
     "bytes": 302906
   },
   {
-    "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02571\\exemplaires\\btv1b10457733z\\revers.jpg",
+    "path": "catalogue/Childebert_lAdopte/Marseille/B02571/exemplaires/btv1b10457733z/revers.jpg",
     "sha256": "f2af789579dfaf90fc84ff6a058227c2dee169aaefc541a2eaea2ddedc00112d",
     "bytes": 303045
   },
   {
-    "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02572\\exemplaires\\btv1b10457737r\\avers.jpg",
+    "path": "catalogue/Childebert_lAdopte/Marseille/B02572/exemplaires/btv1b10457737r/avers.jpg",
     "sha256": "b667f0849591c2a6c3e586537d80c5151ac8376898ddad9b7061e90a2584fbd1",
     "bytes": 268386
   },
   {
-    "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02572\\exemplaires\\btv1b10457737r\\revers.jpg",
+    "path": "catalogue/Childebert_lAdopte/Marseille/B02572/exemplaires/btv1b10457737r/revers.jpg",
     "sha256": "fbf43430e06ab0593f22d300a473d77ddd6edc9a9dace96f470b6f991b4560a1",
     "bytes": 262440
   },
   {
-    "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02574\\exemplaires\\btv1b10457734d\\avers.jpg",
+    "path": "catalogue/Childebert_lAdopte/Marseille/B02574/exemplaires/btv1b10457734d/avers.jpg",
     "sha256": "e60ce4c63a8dda47e2dedc39540cf9b0c7841d34c559aff5e06b4a4e40d05594",
     "bytes": 283824
   },
   {
-    "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02574\\exemplaires\\btv1b10457734d\\revers.jpg",
+    "path": "catalogue/Childebert_lAdopte/Marseille/B02574/exemplaires/btv1b10457734d/revers.jpg",
     "sha256": "8d5878bba1c7d9edd8b7510713bd6fee29d5c974468d384a062794c11643116c",
     "bytes": 276308
   },
   {
-    "path": "catalogue\\Dagobert_II\\Atelier_indetermine\\B02580\\exemplaires\\complement_73\\avers.jpg",
+    "path": "catalogue/Dagobert_II/Atelier_indetermine/B02580/exemplaires/complement_73/avers.jpg",
     "sha256": "b5f5d37d984d5811c253bc2e9165e5cbb21483b50660a2ff4a1dc245be20e81a",
     "bytes": 29970
   },
   {
-    "path": "catalogue\\Dagobert_II\\Atelier_indetermine\\B02580\\exemplaires\\complement_73\\revers.jpg",
+    "path": "catalogue/Dagobert_II/Atelier_indetermine/B02580/exemplaires/complement_73/revers.jpg",
     "sha256": "ad5229bcfe80f11a17b820222ae7419d71d71be27997112dcc503733ad8afe15",
     "bytes": 37561
   },
   {
-    "path": "catalogue\\Dagobert_I\\Atelier_indetermine\\B02582\\exemplaires\\btv1b10456055p\\avers.jpg",
+    "path": "catalogue/Dagobert_I/Atelier_indetermine/B02582/exemplaires/btv1b10456055p/avers.jpg",
     "sha256": "36e0706bf655e6c2bf2dc70cdcb726dc83963b3d9287a097a9bd9c78b60f33b6",
     "bytes": 285728
   },
   {
-    "path": "catalogue\\Dagobert_I\\Atelier_indetermine\\B02582\\exemplaires\\btv1b10456055p\\revers.jpg",
+    "path": "catalogue/Dagobert_I/Atelier_indetermine/B02582/exemplaires/btv1b10456055p/revers.jpg",
     "sha256": "08f81cf40c25c6672dc02f05cb059c86ff113f40e16ba6a4e2c29d42cea5d2b7",
     "bytes": 284105
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02724\\exemplaires\\btv1b10457719t\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02724/exemplaires/btv1b10457719t/avers.jpg",
     "sha256": "d1a59134bf5189f3f9ba893bd931ffa50cedea2cd9e27aaa41188d0dd5c0a10c",
     "bytes": 280592
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02724\\exemplaires\\btv1b10457719t\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02724/exemplaires/btv1b10457719t/revers.jpg",
     "sha256": "4ed597d0f18c56179ba1648d44e7577acb3666bf42b09905d9f68ea82f248870",
     "bytes": 279270
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02725\\exemplaires\\btv1b104577206\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02725/exemplaires/btv1b104577206/avers.jpg",
     "sha256": "5ff79b5fb2907611128923189abe295752c67842a563a456d9981d0e88226a2f",
     "bytes": 278855
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02725\\exemplaires\\btv1b104577206\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02725/exemplaires/btv1b104577206/revers.jpg",
     "sha256": "ce4fb4abd22b2386fc7624382abfb4d373c77cb8290b4daa0aff656bda75aaae",
     "bytes": 289824
   },
   {
-    "path": "catalogue\\Dagobert_I\\Paris\\B03351\\exemplaires\\btv1b10456461t\\avers.jpg",
+    "path": "catalogue/Dagobert_I/Paris/B03351/exemplaires/btv1b10456461t/avers.jpg",
     "sha256": "dbf03ba56b01a6045d4b51e85d84d80d56e4c5a1e82b0c40ce7ebff189704394",
     "bytes": 229574
   },
   {
-    "path": "catalogue\\Dagobert_I\\Paris\\B03351\\exemplaires\\btv1b10456461t\\revers.jpg",
+    "path": "catalogue/Dagobert_I/Paris/B03351/exemplaires/btv1b10456461t/revers.jpg",
     "sha256": "87052530587bcec623a1e2c6eb76686ec7868fe9293ff823bf0ad210a541dad6",
     "bytes": 216261
   },
   {
-    "path": "catalogue\\Clovis_II\\Paris\\B03354\\exemplaires\\v41_1647\\avers.jpg",
+    "path": "catalogue/Clovis_II/Paris/B03354/exemplaires/v41_1647/avers.jpg",
     "sha256": "09d53e7c3f71d54a74676438142c3c0375238b98edc39e87bffe6bbe2deb1b8c",
     "bytes": 107641
   },
   {
-    "path": "catalogue\\Clovis_II\\Paris\\B03354\\exemplaires\\v41_1647\\revers.jpg",
+    "path": "catalogue/Clovis_II/Paris/B03354/exemplaires/v41_1647/revers.jpg",
     "sha256": "711f8d6b9338475ee251548147de39369e218949976c0702a740f75a99a9d6ae",
     "bytes": 117493
   },
   {
-    "path": "catalogue\\Clovis_II\\Paris\\B03365\\exemplaires\\btv1b10459762f\\avers.jpg",
+    "path": "catalogue/Clovis_II/Paris/B03365/exemplaires/btv1b10459762f/avers.jpg",
     "sha256": "9e2c17ab7ca8e3cb66bd6b042ef751044a78da620f4a16d44f67c861a4b82346",
     "bytes": 207191
   },
   {
-    "path": "catalogue\\Clovis_II\\Paris\\B03365\\exemplaires\\btv1b10459762f\\revers.jpg",
+    "path": "catalogue/Clovis_II/Paris/B03365/exemplaires/btv1b10459762f/revers.jpg",
     "sha256": "ed0737e19f159278545801982606280ffcb0cbd5d4adc62985873607b20703b1",
     "bytes": 187902
   },
   {
-    "path": "catalogue\\Dagobert_I\\Atelier_palatin_localisation_non_inscrite\\B03483\\exemplaires\\btv1b10456470s\\avers.jpg",
+    "path": "catalogue/Dagobert_I/Atelier_palatin_localisation_non_inscrite/B03483/exemplaires/btv1b10456470s/avers.jpg",
     "sha256": "43230aaa76712b33bcee0345310b48e75e62d9a73ac5c33c2947728a2969e54c",
     "bytes": 245270
   },
   {
-    "path": "catalogue\\Dagobert_I\\Atelier_palatin_localisation_non_inscrite\\B03483\\exemplaires\\btv1b10456470s\\revers.jpg",
+    "path": "catalogue/Dagobert_I/Atelier_palatin_localisation_non_inscrite/B03483/exemplaires/btv1b10456470s/revers.jpg",
     "sha256": "c2d785b4147a7c6daa8a2ad0e6b3a9d6059bfb7ae637bca395ff1af7276d771d",
     "bytes": 224439
   },
   {
-    "path": "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756\\exemplaires\\btv1b104560799\\avers.jpg",
+    "path": "catalogue/Theodebert_I/Reims_attribution_traditionnelle/B03756/exemplaires/btv1b104560799/avers.jpg",
     "sha256": "d583f9ce4674fe3c6fbc662ba2e581845b3203529a3b4a5aea22b4e1165361e6",
     "bytes": 246090
   },
   {
-    "path": "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756\\exemplaires\\btv1b104560799\\revers.jpg",
+    "path": "catalogue/Theodebert_I/Reims_attribution_traditionnelle/B03756/exemplaires/btv1b104560799/revers.jpg",
     "sha256": "e9b73845958a0d57cd62df0be31f08f348757b14510be318155ccecb85370d57",
     "bytes": 244039
   },
   {
-    "path": "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359\\exemplaires\\btv1b104560814\\avers.jpg",
+    "path": "catalogue/Theodebert_I/Toul_attribution_traditionnelle/B04359/exemplaires/btv1b104560814/avers.jpg",
     "sha256": "f1a6030f800fdeb64931b32ad12f7629ef5151d539ed039ae36e2acf0c2eaaae",
     "bytes": 251768
   },
   {
-    "path": "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359\\exemplaires\\btv1b104560814\\revers.jpg",
+    "path": "catalogue/Theodebert_I/Toul_attribution_traditionnelle/B04359/exemplaires/btv1b104560814/revers.jpg",
     "sha256": "e3245fee48b661143f3b19b683f764b976da800e7c9b36302606b72bfc760efd",
     "bytes": 256020
   },
   {
-    "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B04406\\exemplaires\\btv1b10456076z\\avers.jpg",
+    "path": "catalogue/Theodebert_I/Atelier_indetermine/B04406/exemplaires/btv1b10456076z/avers.jpg",
     "sha256": "a16b33a3cc2e05f273168d7705669fc2c7bdd44e022c8e80ab60e4d9dc533c4f",
     "bytes": 273445
   },
   {
-    "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B04406\\exemplaires\\btv1b10456076z\\revers.jpg",
+    "path": "catalogue/Theodebert_I/Atelier_indetermine/B04406/exemplaires/btv1b10456076z/revers.jpg",
     "sha256": "464baaba65c8bffe659f3e852b8de3a005f3fdc28572323e386d3bcbefc28bfe",
     "bytes": 263391
   },
   {
-    "path": "catalogue\\Sigebert_I\\Toul\\B04484\\exemplaires\\btv1b10457261d\\avers.jpg",
+    "path": "catalogue/Sigebert_I/Toul/B04484/exemplaires/btv1b10457261d/avers.jpg",
     "sha256": "73457156f201e16290b3d71617eb13db54b9822ea386ce4f3856de1e3a7f0e0e",
     "bytes": 240572
   },
   {
-    "path": "catalogue\\Sigebert_I\\Toul\\B04484\\exemplaires\\btv1b10457261d\\revers.jpg",
+    "path": "catalogue/Sigebert_I/Toul/B04484/exemplaires/btv1b10457261d/revers.jpg",
     "sha256": "f156273f76cd609363b3645375921222ee93d1dc871c317df7e8a1f3daa01f35",
     "bytes": 241515
   },
   {
-    "path": "catalogue\\Attribution_discutee_Dagobert_I_ou_II_attribution_discutee\\Atelier_indetermine\\B04486\\exemplaires\\complement_74\\avers.jpg",
+    "path": "catalogue/Attribution_discutee_Dagobert_I_ou_II_attribution_discutee/Atelier_indetermine/B04486/exemplaires/complement_74/avers.jpg",
     "sha256": "4017dd093ebf812be7fb6fe411ccaa87ba5ac0b6f36c7d3df3b073689dd1ab43",
     "bytes": 50370
   },
   {
-    "path": "catalogue\\Attribution_discutee_Dagobert_I_ou_II_attribution_discutee\\Atelier_indetermine\\B04486\\exemplaires\\complement_74\\revers.jpg",
+    "path": "catalogue/Attribution_discutee_Dagobert_I_ou_II_attribution_discutee/Atelier_indetermine/B04486/exemplaires/complement_74/revers.jpg",
     "sha256": "aa8d150b5f16a9402cec67fcb90aaf34cd3172ebea24dc678f38818a81106204",
     "bytes": 75805
   },
   {
-    "path": "catalogue\\Clotaire_II\\Uzes\\B04610\\exemplaires\\btv1b10458847w\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Uzes/B04610/exemplaires/btv1b10458847w/avers.jpg",
     "sha256": "1088f5e6d454ed304253e17588e457f1568dc0f197324e359dd3cdd5b597124b",
     "bytes": 228297
   },
   {
-    "path": "catalogue\\Clotaire_II\\Uzes\\B04610\\exemplaires\\btv1b10458847w\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Uzes/B04610/exemplaires/btv1b10458847w/revers.jpg",
     "sha256": "79cf16066f8265000922f7bef109dff5a14b9057fa30a03d0c85b93d3d60d010",
     "bytes": 221501
   },
   {
-    "path": "catalogue\\Clotaire_II\\Viviers\\B04927\\exemplaires\\btv1b104576576\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Viviers/B04927/exemplaires/btv1b104576576/avers.jpg",
     "sha256": "aa702ccbd0f79c35dd9f30a1210fdf5cf822a86f2cea0c8e9650ea42b6ee9a87",
     "bytes": 234471
   },
   {
-    "path": "catalogue\\Clotaire_II\\Viviers\\B04927\\exemplaires\\btv1b104576576\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Viviers/B04927/exemplaires/btv1b104576576/revers.jpg",
     "sha256": "87774719b9cd0134c67717992465079c1e643f5df51a99bd27324521f13107c4",
     "bytes": 232774
   },
   {
-    "path": "catalogue\\Thierry_I\\Atelier_indetermine\\B05450\\exemplaires\\complement_72\\avers.jpg",
+    "path": "catalogue/Thierry_I/Atelier_indetermine/B05450/exemplaires/complement_72/avers.jpg",
     "sha256": "2c28fa070a4f68745dd205367edccc3b9e8a22131e970bb35c1aad10c32dc030",
     "bytes": 26423
   },
   {
-    "path": "catalogue\\Thierry_I\\Atelier_indetermine\\B05450\\exemplaires\\complement_72\\revers.jpg",
+    "path": "catalogue/Thierry_I/Atelier_indetermine/B05450/exemplaires/complement_72/revers.jpg",
     "sha256": "846b9e064755df9532b436e678c75825fac89c3ac724437b0c78298b797b7541",
     "bytes": 33072
   },
   {
-    "path": "catalogue\\Clotaire_I\\Atelier_indetermine\\B05461\\exemplaires\\btv1b10456066j\\avers.jpg",
+    "path": "catalogue/Clotaire_I/Atelier_indetermine/B05461/exemplaires/btv1b10456066j/avers.jpg",
     "sha256": "78b225cbb2e70da0108b44eb8902e8ad5d783a22ad1721908c8959fba464d544",
     "bytes": 238352
   },
   {
-    "path": "catalogue\\Clotaire_I\\Atelier_indetermine\\B05461\\exemplaires\\btv1b10456066j\\revers.jpg",
+    "path": "catalogue/Clotaire_I/Atelier_indetermine/B05461/exemplaires/btv1b10456066j/revers.jpg",
     "sha256": "162dd4c5bda58e295d66af7cab8cdfb5278ece64be8017483c7e7af110646d16",
     "bytes": 241211
   },
   {
-    "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B05478\\exemplaires\\btv1b10459436v\\avers.jpg",
+    "path": "catalogue/Theodebert_I/Atelier_indetermine/B05478/exemplaires/btv1b10459436v/avers.jpg",
     "sha256": "d609ce2ad166dbbd996fa7542984648cf54c3723c36d6b3322f9084f07632033",
     "bytes": 255629
   },
   {
-    "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B05478\\exemplaires\\btv1b10459436v\\revers.jpg",
+    "path": "catalogue/Theodebert_I/Atelier_indetermine/B05478/exemplaires/btv1b10459436v/revers.jpg",
     "sha256": "dc74696b22703c5c41ca47504dd598ec2da536c866589cfe70e279e2d5830c5b",
     "bytes": 261283
   },
   {
-    "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B05479\\exemplaires\\btv1b10456069w\\avers.jpg",
+    "path": "catalogue/Theodebert_I/Atelier_indetermine/B05479/exemplaires/btv1b10456069w/avers.jpg",
     "sha256": "5fcd75b77d8cf74faa4296c0eddfb6306cc6ebf93e8f33f1afeb341a5548863d",
     "bytes": 291290
   },
   {
-    "path": "catalogue\\Theodebert_I\\Atelier_indetermine\\B05479\\exemplaires\\btv1b10456069w\\revers.jpg",
+    "path": "catalogue/Theodebert_I/Atelier_indetermine/B05479/exemplaires/btv1b10456069w/revers.jpg",
     "sha256": "125885dacc35e9325c7e4db828bdbf5650872b152eb9d1da40d15276a8370c61",
     "bytes": 273458
   },
   {
-    "path": "catalogue\\Childebert_I\\Atelier_indetermine\\B05492\\exemplaires\\btv1b10456062r\\avers.jpg",
+    "path": "catalogue/Childebert_I/Atelier_indetermine/B05492/exemplaires/btv1b10456062r/avers.jpg",
     "sha256": "9f590d383d86983cbeacc9eb6ec21e29b40dfaddf54977c066fc5243c7708531",
     "bytes": 265353
   },
   {
-    "path": "catalogue\\Childebert_I\\Atelier_indetermine\\B05492\\exemplaires\\btv1b10456062r\\revers.jpg",
+    "path": "catalogue/Childebert_I/Atelier_indetermine/B05492/exemplaires/btv1b10456062r/revers.jpg",
     "sha256": "b6b08e9b883eb2fa887e0ff7442e736937c512bf942884fabc8f37dfcdd6082e",
     "bytes": 248624
   },
   {
-    "path": "catalogue\\Clovis_II\\Atelier_indetermine\\B05503\\exemplaires\\btv1b10456102n\\avers.jpg",
+    "path": "catalogue/Clovis_II/Atelier_indetermine/B05503/exemplaires/btv1b10456102n/avers.jpg",
     "sha256": "9690ac95e3138fec8d0b528204b88f84b237e21e9b80867cdabfb772f95d8a4e",
     "bytes": 250391
   },
   {
-    "path": "catalogue\\Clovis_II\\Atelier_indetermine\\B05503\\exemplaires\\btv1b10456102n\\revers.jpg",
+    "path": "catalogue/Clovis_II/Atelier_indetermine/B05503/exemplaires/btv1b10456102n/revers.jpg",
     "sha256": "97abc5b2b1e4ff85bb688b7af4eb011213ea7ac053ff226bb1b9ff7a5c8bcd78",
     "bytes": 234293
   },
   {
-    "path": "catalogue\\Sigebert_III\\Banassac\\B06021\\exemplaires\\bmv_472343\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Banassac/B06021/exemplaires/bmv_472343/avers.jpg",
     "sha256": "6b9b116b26a8cfe52e87374fecc91d30d454e099ef8d3cb8a4dd2b8d4d957c82",
     "bytes": 123120
   },
   {
-    "path": "catalogue\\Sigebert_III\\Banassac\\B06021\\exemplaires\\bmv_472343\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Banassac/B06021/exemplaires/bmv_472343/revers.jpg",
     "sha256": "9cc54aefabf12582c363dea91f1dfceea46dc9837e2f1a52af80dc5f02d1c13f",
     "bytes": 140353
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B06248\\exemplaires\\btv1b10457703q\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B06248/exemplaires/btv1b10457703q/avers.jpg",
     "sha256": "fb0cc26f2bccff30136e475cc6ea15743cdb8deca141b04c4c27f5890ee6e8f7",
     "bytes": 239796
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B06248\\exemplaires\\btv1b10457703q\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B06248/exemplaires/btv1b10457703q/revers.jpg",
     "sha256": "8e17294dc84db299ccb12562ede872cf411dea3e87531c15b3cb74a4b4977c54",
     "bytes": 242436
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B06249\\exemplaires\\btv1b10457692m\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B06249/exemplaires/btv1b10457692m/avers.jpg",
     "sha256": "9e1fee9222c0f508228a81a3c2ba0a2d33bce63aa247e5a2f4e788c78d03aa63",
     "bytes": 235377
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\B06249\\exemplaires\\btv1b10457692m\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/B06249/exemplaires/btv1b10457692m/revers.jpg",
     "sha256": "2dd49f76fe2444609d990477c34351f9cb5609bb6b0fe165175320024fc62217",
     "bytes": 235306
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B06255\\exemplaires\\btv1b10457708z\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B06255/exemplaires/btv1b10457708z/avers.jpg",
     "sha256": "1ee5b1d77b18ab96f190c08d7450ce36ba44780350012ff2c7183043bf2d4e9a",
     "bytes": 267186
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B06255\\exemplaires\\btv1b10457708z\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B06255/exemplaires/btv1b10457708z/revers.jpg",
     "sha256": "b4b409544ffbd46b973dd20187f9253a743cd5af8a43bf33a8ac75ba250194b4",
     "bytes": 251586
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B06257\\exemplaires\\btv1b104577062\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B06257/exemplaires/btv1b104577062/avers.jpg",
     "sha256": "cb4708ac7c0c1bab76a62eb38e5fd8bfce9a6be3c6589ca132c7867da311b884",
     "bytes": 286542
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B06257\\exemplaires\\btv1b104577062\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B06257/exemplaires/btv1b104577062/revers.jpg",
     "sha256": "449017eaf7dbb49514ffc208bdf7c66dbb80d03278ae18d00b5f42461e74bd82",
     "bytes": 285309
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B06258\\exemplaires\\btv1b10457726w\\avers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B06258/exemplaires/btv1b10457726w/avers.jpg",
     "sha256": "3d54710440271ac80543897664cf553e9031e9d200d76ff9c15c30ce637846bd",
     "bytes": 344580
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B06258\\exemplaires\\btv1b10457726w\\revers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B06258/exemplaires/btv1b10457726w/revers.jpg",
     "sha256": "b0c4da03f9cfa972ac0cc62baafe1f6160e978b2228a6e191cb918193be2a965",
     "bytes": 327243
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B06258\\exemplaires\\btv1b104596355\\avers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B06258/exemplaires/btv1b104596355/avers.jpg",
     "sha256": "52e4063f158e7b5a2699974f67f7330b3244e0b47b9bffd46a9cd035b10d1ef5",
     "bytes": 275976
   },
   {
-    "path": "catalogue\\Childeric_II\\Marseille\\B06258\\exemplaires\\btv1b104596355\\revers.jpg",
+    "path": "catalogue/Childeric_II/Marseille/B06258/exemplaires/btv1b104596355/revers.jpg",
     "sha256": "8aec18a00ac3251b0227fb554c9635668272e0748d4f38ff8ed4223639e31c4d",
     "bytes": 266926
   },
   {
-    "path": "catalogue\\Clotaire_III\\Paris\\B06304\\exemplaires\\btv1b10459776n\\avers.jpg",
+    "path": "catalogue/Clotaire_III/Paris/B06304/exemplaires/btv1b10459776n/avers.jpg",
     "sha256": "c7cccce1cd0c4ac9087af1130e37900cb0c977606ae59f0bf231773df2fc12d3",
     "bytes": 207624
   },
   {
-    "path": "catalogue\\Clotaire_III\\Paris\\B06304\\exemplaires\\btv1b10459776n\\revers.jpg",
+    "path": "catalogue/Clotaire_III/Paris/B06304/exemplaires/btv1b10459776n/revers.jpg",
     "sha256": "3d1e882287fb06e2ae3a7613d5a1d6fe98f8f880399bc921d238274f451cdc24",
     "bytes": 213595
   },
   {
-    "path": "catalogue\\Childeric_II\\Tours\\B06463\\exemplaires\\btv1b10459904m\\avers.jpg",
+    "path": "catalogue/Childeric_II/Tours/B06463/exemplaires/btv1b10459904m/avers.jpg",
     "sha256": "0d8a126d29d743b39e6d34eb31c13bf11217d374e9ab22903e1e8cc13554c348",
     "bytes": 199608
   },
   {
-    "path": "catalogue\\Childeric_II\\Tours\\B06463\\exemplaires\\btv1b10459904m\\revers.jpg",
+    "path": "catalogue/Childeric_II/Tours/B06463/exemplaires/btv1b10459904m/revers.jpg",
     "sha256": "95f442dfe5864fbce0b9a7ce374b38562866ce8b2d1c6f8ca78ad983a3aff20b",
     "bytes": 209495
   },
   {
-    "path": "catalogue\\Childeric_II\\Tours\\B06463\\exemplaires\\bmv_951142\\avers.jpg",
+    "path": "catalogue/Childeric_II/Tours/B06463/exemplaires/bmv_951142/avers.jpg",
     "sha256": "d60fdd3c3d81f24783f68784bd2d619a07ab41af0816ab4d46566c847ec7b3dd",
     "bytes": 144132
   },
   {
-    "path": "catalogue\\Childeric_II\\Tours\\B06463\\exemplaires\\bmv_951142\\revers.jpg",
+    "path": "catalogue/Childeric_II/Tours/B06463/exemplaires/bmv_951142/revers.jpg",
     "sha256": "3634b8fa22ae64cbfb527793d92cdf3173e44905b972fb0166aae1e81957f648",
     "bytes": 145191
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02522\\exemplaires\\btv1b104577134\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02522/exemplaires/btv1b104577134/avers.jpg",
     "sha256": "b44d0e443123c4dc88849c760b673e66a6c18307b325d9bf59fb0c3660344ab3",
     "bytes": 313038
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02522\\exemplaires\\btv1b104577134\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02522/exemplaires/btv1b104577134/revers.jpg",
     "sha256": "95fe5652a4f8c08dc8112088d85f2d54ad70988f37419e08238b06cd552aa455",
     "bytes": 308255
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02519\\exemplaires\\btv1b104577151\\avers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02519/exemplaires/btv1b104577151/avers.jpg",
     "sha256": "04282a07594f1d87e11b20505e861536ac566e20096c3f7fae2a042d4f415472",
     "bytes": 288169
   },
   {
-    "path": "catalogue\\Sigebert_III\\Marseille\\B02519\\exemplaires\\btv1b104577151\\revers.jpg",
+    "path": "catalogue/Sigebert_III/Marseille/B02519/exemplaires/btv1b104577151/revers.jpg",
     "sha256": "337ffbf3c073790909d96967956128399e12e278ef1f5e3cbbaef588550f40b5",
     "bytes": 279437
   },
   {
-    "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02566\\exemplaires\\btv1b104577369\\avers.jpg",
+    "path": "catalogue/Childebert_lAdopte/Marseille/B02566/exemplaires/btv1b104577369/avers.jpg",
     "sha256": "0c867489e4847dca56e695a2dcefe1d6eb300254ad87e76c1f782e6b2d5ddbb9",
     "bytes": 280810
   },
   {
-    "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02566\\exemplaires\\btv1b104577369\\revers.jpg",
+    "path": "catalogue/Childebert_lAdopte/Marseille/B02566/exemplaires/btv1b104577369/revers.jpg",
     "sha256": "c9688c45a9bab6cf9ec81c6be5696209944422fbba90d925acd36850c7edbb60",
     "bytes": 301690
   },
   {
-    "path": "catalogue\\Clovis_II\\Amiens\\HB05\\exemplaires\\bmv_773300\\avers.jpg",
+    "path": "catalogue/Clovis_II/Amiens/HB05/exemplaires/bmv_773300/avers.jpg",
     "sha256": "c888b81f88d9a8429cb96afd5b9a54c533c5c8c0885dc722824eaad88446becf",
     "bytes": 163448
   },
   {
-    "path": "catalogue\\Clovis_II\\Amiens\\HB05\\exemplaires\\bmv_773300\\revers.jpg",
+    "path": "catalogue/Clovis_II/Amiens/HB05/exemplaires/bmv_773300/revers.jpg",
     "sha256": "de2967cdbd7d0858c619533ed123e3776f8ec882c6427089827cac3a1d362bb8",
     "bytes": 175216
   },
   {
-    "path": "catalogue\\Childebert_I\\Marseille\\HB06\\exemplaires\\bmv_1043927\\avers.jpg",
+    "path": "catalogue/Childebert_I/Marseille/HB06/exemplaires/bmv_1043927/avers.jpg",
     "sha256": "20cd0ed7c4ca3c346d2429219dd8e1adde6b779d05bd65af63a2ab5c68b34d31",
     "bytes": 108848
   },
   {
-    "path": "catalogue\\Childebert_I\\Marseille\\HB06\\exemplaires\\bmv_1043927\\revers.jpg",
+    "path": "catalogue/Childebert_I/Marseille/HB06/exemplaires/bmv_1043927/revers.jpg",
     "sha256": "d3d2dfac91900730d7f252e6af164b1384f29a900830b22b0ed10365c3f549f8",
     "bytes": 120406
   },
   {
-    "path": "catalogue\\Childebert_I\\Marseille\\HB07\\exemplaires\\bmv_951147\\avers.jpg",
+    "path": "catalogue/Childebert_I/Marseille/HB07/exemplaires/bmv_951147/avers.jpg",
     "sha256": "0598208002249fbccebda2bfb033ef65f9f841eae98d0253add56342ac370b10",
     "bytes": 132877
   },
   {
-    "path": "catalogue\\Childebert_I\\Marseille\\HB07\\exemplaires\\bmv_951147\\revers.jpg",
+    "path": "catalogue/Childebert_I/Marseille/HB07/exemplaires/bmv_951147/revers.jpg",
     "sha256": "a4c750eaec5c07376ed04329283b09a432ebc38495029f4ac566558cbd023177",
     "bytes": 134727
   },
   {
-    "path": "catalogue\\Attribution_discutee_Childebert_I_ou_II_attribution_a_resoudre\\Atelier_indetermine\\PHOTO_009\\exemplaires\\btv1b10456093f\\avers.jpg",
+    "path": "catalogue/Attribution_discutee_Childebert_I_ou_II_attribution_a_resoudre/Atelier_indetermine/PHOTO_009/exemplaires/btv1b10456093f/avers.jpg",
     "sha256": "62a5ca5e53b7456be4ea8cbb8aa7ad09f92952d3dc275058f0fe5c657469c032",
     "bytes": 246950
   },
   {
-    "path": "catalogue\\Attribution_discutee_Childebert_I_ou_II_attribution_a_resoudre\\Atelier_indetermine\\PHOTO_009\\exemplaires\\btv1b10456093f\\revers.jpg",
+    "path": "catalogue/Attribution_discutee_Childebert_I_ou_II_attribution_a_resoudre/Atelier_indetermine/PHOTO_009/exemplaires/btv1b10456093f/revers.jpg",
     "sha256": "6a97f1a36ad4f7d5e692a1fcf6385871cf246d3a075fbb320c7a26093440715e",
     "bytes": 259192
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\PHOTO_026\\exemplaires\\btv1b104577045\\avers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/PHOTO_026/exemplaires/btv1b104577045/avers.jpg",
     "sha256": "e4495199ce11ffb912dcb12492a6f8c4f9c99f37b2cdfbaddc34bbf6c7b98a89",
     "bytes": 259363
   },
   {
-    "path": "catalogue\\Clotaire_II\\Marseille\\PHOTO_026\\exemplaires\\btv1b104577045\\revers.jpg",
+    "path": "catalogue/Clotaire_II/Marseille/PHOTO_026/exemplaires/btv1b104577045/revers.jpg",
     "sha256": "614c10040a3f1cb58b8960fa3b311759cee76073b4ba65491aa0190f727c8025",
     "bytes": 250969
   },
   {
-    "path": "catalogue\\Caribert_I\\Aire_sur_lAdour_attribution_publiee\\PHOTO_058\\exemplaires\\btv1b10458801j\\avers.jpg",
+    "path": "catalogue/Caribert_I/Aire_sur_lAdour_attribution_publiee/PHOTO_058/exemplaires/btv1b10458801j/avers.jpg",
     "sha256": "0c0f4723d4d9e7eeea8df2019d4c9736dae9cd67bb5e256ea4523785a0da26d9",
     "bytes": 259290
   },
   {
-    "path": "catalogue\\Caribert_I\\Aire_sur_lAdour_attribution_publiee\\PHOTO_058\\exemplaires\\btv1b10458801j\\revers.jpg",
+    "path": "catalogue/Caribert_I/Aire_sur_lAdour_attribution_publiee/PHOTO_058/exemplaires/btv1b10458801j/revers.jpg",
     "sha256": "93ef68d7cef058097cd2008a01b8214af2069ba9055334c2f44dd6c6a635a6ce",
     "bytes": 258408
   },
   {
-    "path": "catalogue\\Gontran\\Chalon_sur_Saone_selon_la_legende_de_publication\\PHOTO_071\\exemplaires\\complement_71\\avers.jpg",
+    "path": "catalogue/Gontran/Chalon_sur_Saone_selon_la_legende_de_publication/PHOTO_071/exemplaires/complement_71/avers.jpg",
     "sha256": "b61bcb858074b0bb463d3a2e6a7418e76f4c0e9e193a5cafbb2506c140ba77c9",
     "bytes": 31697
   },
   {
-    "path": "catalogue\\Gontran\\Chalon_sur_Saone_selon_la_legende_de_publication\\PHOTO_071\\exemplaires\\complement_71\\revers.jpg",
+    "path": "catalogue/Gontran/Chalon_sur_Saone_selon_la_legende_de_publication/PHOTO_071/exemplaires/complement_71/revers.jpg",
     "sha256": "e751ef7d021b8e08a00ffcdf89b922c048044ada5da963e90a00030d56e00048",
     "bytes": 41259
   },
   {
-    "path": "annexes\\face_sans_nom_royal\\face_seule.jpg",
+    "path": "annexes/face_sans_nom_royal/face_seule.jpg",
     "sha256": "eb994ef4623549828511c078a364d92263fc503d41179adc0ca317e38d813f1e",
     "bytes": 242405
   },
   {
-    "path": "catalogue\\Chilperic_I\\Vermand\\HB01\\exemplaires\\Elsen_166_14\\avers.jpg",
+    "path": "catalogue/Chilperic_I/Vermand/HB01/exemplaires/Elsen_166_14/avers.jpg",
     "sha256": "79971a14cddd4a47720e3efe9457d0646be165db4d8a9bc49731fb21e1776cf2",
     "bytes": 98070
   },
   {
-    "path": "catalogue\\Chilperic_I\\Vermand\\HB01\\exemplaires\\Elsen_166_14\\revers.jpg",
+    "path": "catalogue/Chilperic_I/Vermand/HB01/exemplaires/Elsen_166_14/revers.jpg",
     "sha256": "6e484726395a3b3bb27b9f85598baa91d3e1581ac26b6e7239de41b87bd16f90",
     "bytes": 97629
   }

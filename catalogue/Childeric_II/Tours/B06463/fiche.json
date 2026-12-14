@@ -11,12 +11,12 @@
   "king_normalized": "Childéric II",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Childeric_II\\Tours\\B06463\\belfort\\face_1.png",
-    "catalogue\\Childeric_II\\Tours\\B06463\\belfort\\face_2.png"
+    "catalogue/Childeric_II/Tours/B06463/belfort/face_1.png",
+    "catalogue/Childeric_II/Tours/B06463/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Childeric_II\\Tours\\B06463\\exemplaires\\btv1b10459904m\\README.md",
-    "catalogue\\Childeric_II\\Tours\\B06463\\exemplaires\\bmv_951142\\README.md"
+    "catalogue/Childeric_II/Tours/B06463/exemplaires/btv1b10459904m/README.md",
+    "catalogue/Childeric_II/Tours/B06463/exemplaires/bmv_951142/README.md"
   ],
-  "path": "catalogue\\Childeric_II\\Tours\\B06463"
+  "path": "catalogue/Childeric_II/Tours/B06463"
 }

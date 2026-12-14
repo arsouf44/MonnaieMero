@@ -8,9 +8,9 @@
   "king_normalized": "Sigebert III",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Sigebert_III\\Banassac\\B06020\\belfort\\face_1.png",
-    "catalogue\\Sigebert_III\\Banassac\\B06020\\belfort\\face_2.png"
+    "catalogue/Sigebert_III/Banassac/B06020/belfort/face_1.png",
+    "catalogue/Sigebert_III/Banassac/B06020/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Sigebert_III\\Banassac\\B06020"
+  "path": "catalogue/Sigebert_III/Banassac/B06020"
 }

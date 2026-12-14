@@ -8,11 +8,11 @@
   "king_normalized": "Clovis II",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Clovis_II\\Paris\\B03354\\belfort\\face_1.png",
-    "catalogue\\Clovis_II\\Paris\\B03354\\belfort\\face_2.png"
+    "catalogue/Clovis_II/Paris/B03354/belfort/face_1.png",
+    "catalogue/Clovis_II/Paris/B03354/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Clovis_II\\Paris\\B03354\\exemplaires\\v41_1647\\README.md"
+    "catalogue/Clovis_II/Paris/B03354/exemplaires/v41_1647/README.md"
   ],
-  "path": "catalogue\\Clovis_II\\Paris\\B03354"
+  "path": "catalogue/Clovis_II/Paris/B03354"
 }

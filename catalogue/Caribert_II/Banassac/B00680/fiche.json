@@ -18,11 +18,11 @@
     "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
   },
   "gravures": [
-    "catalogue\\Caribert_II\\Banassac\\B00680\\belfort\\face_1.png",
-    "catalogue\\Caribert_II\\Banassac\\B00680\\belfort\\face_2.png"
+    "catalogue/Caribert_II/Banassac/B00680/belfort/face_1.png",
+    "catalogue/Caribert_II/Banassac/B00680/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Caribert_II\\Banassac\\B00680\\exemplaires\\btv1b104597002\\README.md"
+    "catalogue/Caribert_II/Banassac/B00680/exemplaires/btv1b104597002/README.md"
   ],
-  "path": "catalogue\\Caribert_II\\Banassac\\B00680"
+  "path": "catalogue/Caribert_II/Banassac/B00680"
 }

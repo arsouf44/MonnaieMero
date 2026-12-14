@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Clovis_II\\Paris\\B03365\\belfort\\face_1.png",
-    "catalogue\\Clovis_II\\Paris\\B03365\\belfort\\face_2.png"
+    "catalogue/Clovis_II/Paris/B03365/belfort/face_1.png",
+    "catalogue/Clovis_II/Paris/B03365/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Clovis_II\\Paris\\B03365\\exemplaires\\btv1b10459762f\\README.md"
+    "catalogue/Clovis_II/Paris/B03365/exemplaires/btv1b10459762f/README.md"
   ],
-  "path": "catalogue\\Clovis_II\\Paris\\B03365"
+  "path": "catalogue/Clovis_II/Paris/B03365"
 }

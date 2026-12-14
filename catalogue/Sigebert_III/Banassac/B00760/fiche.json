@@ -15,11 +15,11 @@
     "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
   },
   "gravures": [
-    "catalogue\\Sigebert_III\\Banassac\\B00760\\belfort\\face_1.png",
-    "catalogue\\Sigebert_III\\Banassac\\B00760\\belfort\\face_2.png"
+    "catalogue/Sigebert_III/Banassac/B00760/belfort/face_1.png",
+    "catalogue/Sigebert_III/Banassac/B00760/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Sigebert_III\\Banassac\\B00760\\exemplaires\\v32_0981\\README.md"
+    "catalogue/Sigebert_III/Banassac/B00760/exemplaires/v32_0981/README.md"
   ],
-  "path": "catalogue\\Sigebert_III\\Banassac\\B00760"
+  "path": "catalogue/Sigebert_III/Banassac/B00760"
 }

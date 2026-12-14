@@ -8,9 +8,9 @@
   "king_normalized": "Dagobert I",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Dagobert_I\\Paris\\B03353\\belfort\\face_1.png",
-    "catalogue\\Dagobert_I\\Paris\\B03353\\belfort\\face_2.png"
+    "catalogue/Dagobert_I/Paris/B03353/belfort/face_1.png",
+    "catalogue/Dagobert_I/Paris/B03353/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Dagobert_I\\Paris\\B03353"
+  "path": "catalogue/Dagobert_I/Paris/B03353"
 }

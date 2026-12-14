@@ -11,11 +11,11 @@
   "king_normalized": "Dagobert I",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Dagobert_I\\Limoges\\B02148\\belfort\\face_1.png",
-    "catalogue\\Dagobert_I\\Limoges\\B02148\\belfort\\face_2.png"
+    "catalogue/Dagobert_I/Limoges/B02148/belfort/face_1.png",
+    "catalogue/Dagobert_I/Limoges/B02148/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Dagobert_I\\Limoges\\B02148\\exemplaires\\btv1b10458270q\\README.md"
+    "catalogue/Dagobert_I/Limoges/B02148/exemplaires/btv1b10458270q/README.md"
   ],
-  "path": "catalogue\\Dagobert_I\\Limoges\\B02148"
+  "path": "catalogue/Dagobert_I/Limoges/B02148"
 }

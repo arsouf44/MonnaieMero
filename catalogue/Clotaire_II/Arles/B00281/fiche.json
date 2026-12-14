@@ -18,9 +18,9 @@
     "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
   },
   "gravures": [
-    "catalogue\\Clotaire_II\\Arles\\B00281\\belfort\\face_1.png",
-    "catalogue\\Clotaire_II\\Arles\\B00281\\belfort\\face_2.png"
+    "catalogue/Clotaire_II/Arles/B00281/belfort/face_1.png",
+    "catalogue/Clotaire_II/Arles/B00281/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Clotaire_II\\Arles\\B00281"
+  "path": "catalogue/Clotaire_II/Arles/B00281"
 }

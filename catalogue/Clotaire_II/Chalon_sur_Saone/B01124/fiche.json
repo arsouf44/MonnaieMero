@@ -15,9 +15,9 @@
     "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
   },
   "gravures": [
-    "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01124\\belfort\\face_1.png",
-    "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01124\\belfort\\face_2.png"
+    "catalogue/Clotaire_II/Chalon_sur_Saone/B01124/belfort/face_1.png",
+    "catalogue/Clotaire_II/Chalon_sur_Saone/B01124/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Clotaire_II\\Chalon_sur_Saone\\B01124"
+  "path": "catalogue/Clotaire_II/Chalon_sur_Saone/B01124"
 }

@@ -8,9 +8,9 @@
   "king_normalized": "Caribert",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Caribert\\Troyes\\B04360\\belfort\\face_1.png",
-    "catalogue\\Caribert\\Troyes\\B04360\\belfort\\face_2.png"
+    "catalogue/Caribert/Troyes/B04360/belfort/face_1.png",
+    "catalogue/Caribert/Troyes/B04360/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Caribert\\Troyes\\B04360"
+  "path": "catalogue/Caribert/Troyes/B04360"
 }

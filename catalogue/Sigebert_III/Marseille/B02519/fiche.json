@@ -11,10 +11,10 @@
   "king_normalized": "Sigebert III",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Sigebert_III\\Marseille\\B02519\\belfort\\face_1.png"
+    "catalogue/Sigebert_III/Marseille/B02519/belfort/face_1.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Sigebert_III\\Marseille\\B02519\\exemplaires\\btv1b104577151\\README.md"
+    "catalogue/Sigebert_III/Marseille/B02519/exemplaires/btv1b104577151/README.md"
   ],
-  "path": "catalogue\\Sigebert_III\\Marseille\\B02519"
+  "path": "catalogue/Sigebert_III/Marseille/B02519"
 }

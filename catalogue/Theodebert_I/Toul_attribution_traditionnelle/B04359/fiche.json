@@ -11,11 +11,11 @@
   "king_normalized": "Théodebert I",
   "notice_status": "transcription_integrale_manquante",
   "gravures": [
-    "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359\\belfort\\face_1.png",
-    "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359\\belfort\\face_2.png"
+    "catalogue/Theodebert_I/Toul_attribution_traditionnelle/B04359/belfort/face_1.png",
+    "catalogue/Theodebert_I/Toul_attribution_traditionnelle/B04359/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359\\exemplaires\\btv1b104560814\\README.md"
+    "catalogue/Theodebert_I/Toul_attribution_traditionnelle/B04359/exemplaires/btv1b104560814/README.md"
   ],
-  "path": "catalogue\\Theodebert_I\\Toul_attribution_traditionnelle\\B04359"
+  "path": "catalogue/Theodebert_I/Toul_attribution_traditionnelle/B04359"
 }

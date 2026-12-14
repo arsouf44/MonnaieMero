@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Clotaire_II\\Marseille\\B02482\\belfort\\face_1.png",
-    "catalogue\\Clotaire_II\\Marseille\\B02482\\belfort\\face_2.png"
+    "catalogue/Clotaire_II/Marseille/B02482/belfort/face_1.png",
+    "catalogue/Clotaire_II/Marseille/B02482/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Clotaire_II\\Marseille\\B02482\\exemplaires\\btv1b104576932\\README.md"
+    "catalogue/Clotaire_II/Marseille/B02482/exemplaires/btv1b104576932/README.md"
   ],
-  "path": "catalogue\\Clotaire_II\\Marseille\\B02482"
+  "path": "catalogue/Clotaire_II/Marseille/B02482"
 }

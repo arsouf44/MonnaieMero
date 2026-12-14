@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Childeric_II\\Marseille\\B02561\\belfort\\face_1.png",
-    "catalogue\\Childeric_II\\Marseille\\B02561\\belfort\\face_2.png"
+    "catalogue/Childeric_II/Marseille/B02561/belfort/face_1.png",
+    "catalogue/Childeric_II/Marseille/B02561/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Childeric_II\\Marseille\\B02561\\exemplaires\\btv1b10457728s\\README.md"
+    "catalogue/Childeric_II/Marseille/B02561/exemplaires/btv1b10457728s/README.md"
   ],
-  "path": "catalogue\\Childeric_II\\Marseille\\B02561"
+  "path": "catalogue/Childeric_II/Marseille/B02561"
 }

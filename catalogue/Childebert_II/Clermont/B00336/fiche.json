@@ -15,9 +15,9 @@
     "statut": "Texte de la couche OCR du scan ; graphies anciennes à contrôler"
   },
   "gravures": [
-    "catalogue\\Childebert_II\\Clermont\\B00336\\belfort\\face_1.png",
-    "catalogue\\Childebert_II\\Clermont\\B00336\\belfort\\face_2.png"
+    "catalogue/Childebert_II/Clermont/B00336/belfort/face_1.png",
+    "catalogue/Childebert_II/Clermont/B00336/belfort/face_2.png"
   ],
   "photographic_specimens": [],
-  "path": "catalogue\\Childebert_II\\Clermont\\B00336"
+  "path": "catalogue/Childebert_II/Clermont/B00336"
 }

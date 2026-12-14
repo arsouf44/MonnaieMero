@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Childebert_lAdopte\\Marseille\\B02574\\belfort\\face_1.png",
-    "catalogue\\Childebert_lAdopte\\Marseille\\B02574\\belfort\\face_2.png"
+    "catalogue/Childebert_lAdopte/Marseille/B02574/belfort/face_1.png",
+    "catalogue/Childebert_lAdopte/Marseille/B02574/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Childebert_lAdopte\\Marseille\\B02574\\exemplaires\\btv1b10457734d\\README.md"
+    "catalogue/Childebert_lAdopte/Marseille/B02574/exemplaires/btv1b10457734d/README.md"
   ],
-  "path": "catalogue\\Childebert_lAdopte\\Marseille\\B02574"
+  "path": "catalogue/Childebert_lAdopte/Marseille/B02574"
 }

@@ -24,11 +24,11 @@
     "statut": "Transcription documentaire retrouvée ; distincte de la lecture photographique"
   },
   "gravures": [
-    "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756\\belfort\\face_1.png",
-    "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756\\belfort\\face_2.png"
+    "catalogue/Theodebert_I/Reims_attribution_traditionnelle/B03756/belfort/face_1.png",
+    "catalogue/Theodebert_I/Reims_attribution_traditionnelle/B03756/belfort/face_2.png"
   ],
   "photographic_specimens": [
-    "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756\\exemplaires\\btv1b104560799\\README.md"
+    "catalogue/Theodebert_I/Reims_attribution_traditionnelle/B03756/exemplaires/btv1b104560799/README.md"
   ],
-  "path": "catalogue\\Theodebert_I\\Reims_attribution_traditionnelle\\B03756"
+  "path": "catalogue/Theodebert_I/Reims_attribution_traditionnelle/B03756"
 }
