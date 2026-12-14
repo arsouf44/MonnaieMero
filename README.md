@@ -1,6 +1,6 @@
 # MonnaieMero — monnaies royales mérovingiennes franques
 
-**364 références Belfort, 11 compléments ou photographies sans concordance exacte, 167 vues photographiques.**
+**364 références Belfort, 11 compléments ou photographies sans concordance exacte, 169 vues photographiques.**
 
 ## Parcourir par roi
 

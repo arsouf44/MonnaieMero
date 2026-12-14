@@ -15,7 +15,7 @@ for path in root.rglob('README.md'):
   target=url.split('#')[0]
   assert (path.parent/target).exists(),(path,url)
 photos=json.loads((root/'sources/empreintes_photographies.json').read_text(encoding='utf8'))
-assert len(photos)==167
+assert len(photos)==169
 for r in photos:
  p=root/r['path'];assert p.stat().st_size==r['bytes']<=1000000;assert hashlib.sha256(p.read_bytes()).hexdigest()==r['sha256']
 print(f'OK : {len(inventory)} fiches, {len(photos)} photos ; références, liens et empreintes vérifiés.')

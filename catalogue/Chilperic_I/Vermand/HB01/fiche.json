@@ -16,6 +16,8 @@
     "observations": ""
   },
   "king_normalized": "Chilpéric I",
-  "photographic_specimens": [],
+  "photographic_specimens": [
+    "catalogue\\Chilperic_I\\Vermand\\HB01\\exemplaires\\Elsen_166_14\\README.md"
+  ],
   "path": "catalogue\\Chilperic_I\\Vermand\\HB01"
 }

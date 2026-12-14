@@ -833,5 +833,15 @@
     "path": "annexes\\face_sans_nom_royal\\face_seule.jpg",
     "sha256": "eb994ef4623549828511c078a364d92263fc503d41179adc0ca317e38d813f1e",
     "bytes": 242405
+  },
+  {
+    "path": "catalogue\\Chilperic_I\\Vermand\\HB01\\exemplaires\\Elsen_166_14\\avers.jpg",
+    "sha256": "79971a14cddd4a47720e3efe9457d0646be165db4d8a9bc49731fb21e1776cf2",
+    "bytes": 98070
+  },
+  {
+    "path": "catalogue\\Chilperic_I\\Vermand\\HB01\\exemplaires\\Elsen_166_14\\revers.jpg",
+    "sha256": "6e484726395a3b3bb27b9f85598baa91d3e1581ac26b6e7239de41b87bd16f90",
+    "bytes": 97629
   }
 ]
