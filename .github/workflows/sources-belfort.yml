@@ -16,15 +16,16 @@ jobs:
         run: |
           import urllib.request, urllib.parse, json, pathlib
           out=pathlib.Path('sources');out.mkdir()
-          query='title:(description generale monnaies merovingiennes)'
-          url='https://archive.org/advancedsearch.php?'+urllib.parse.urlencode({'q':query,'output':'json','rows':50})
+          query='creator:(Belfort) AND mediatype:texts'
+          url='https://archive.org/advancedsearch.php?'+urllib.parse.urlencode({'q':query,'output':'json','rows':200})
           req=urllib.request.Request(url,headers={'User-Agent':'MonnaieMero-public-domain-catalogue/1.0'})
           data=json.load(urllib.request.urlopen(req,timeout=90))
           (out/'recherche.json').write_text(json.dumps(data,ensure_ascii=False,indent=2))
           docs=data.get('response',{}).get('docs',[])
           print('RESULTATS',len(docs))
           for d in docs:
-              ident=d['identifier'];print(ident,d.get('title'))
+              ident=d['identifier'];title=str(d.get('title',''));print(ident,title)
+              if 'monnai' not in title.lower(): continue
               try:
                   meta=json.load(urllib.request.urlopen('https://archive.org/metadata/'+ident,timeout=45))
                   (out/(ident+'.json')).write_text(json.dumps(meta,ensure_ascii=False,indent=2))
