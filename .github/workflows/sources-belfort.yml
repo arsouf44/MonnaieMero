@@ -16,29 +16,26 @@ jobs:
         run: |
           import urllib.request, json, pathlib, hashlib, concurrent.futures, time
           out=pathlib.Path('sources');out.mkdir()
-          ids=['1892descriptiongendesmonn','1893descriptiongendesmonn','1895descriptiongendesmonn']
-          def download(ident):
-              files=[]
-              for ext in ['.pdf','_djvu.txt','_djvu.xml']:
-                  name=ident+'-Access'+ext
-                  url='https://archive.org/download/'+ident+'/'+name
-                  target=out/name
-                  for attempt in range(3):
-                      try:
-                          urllib.request.urlretrieve(url,target)
-                          assert target.stat().st_size>10000
-                          break
-                      except Exception:
-                          if attempt==2:raise
-                          time.sleep(3)
-                  print('TELECHARGE',name,target.stat().st_size,flush=True)
-                  files.append(dict(file=name,url=url,bytes=target.stat().st_size,sha256=hashlib.sha256(target.read_bytes()).hexdigest()))
-              return files
-          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-              manifest=sum(pool.map(download,ids),[])
-          (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+          urls={
+            'google':'https://www.googleapis.com/books/v1/volumes?q=intitle:monnaies+inauthor:Belfort&maxResults=40',
+            'gallica2':'https://gallica.bnf.fr/ark:/12148/btv1b531700337/f1.pdf',
+            'gallica3':'https://gallica.bnf.fr/ark:/12148/btv1b531700193/f1.pdf',
+            'openlibrary':'https://openlibrary.org/search.json?title=Description+generale+monnaies+merovingiennes&limit=10',
+            'academia':'https://www.academia.edu/attachments/117169258/download_file?s=profile',
+            'ocr1':'https://archive.org/download/1892descriptiongendesmonn/1892descriptiongendesmonn-Access_djvu.txt',
+            'ocr2':'https://archive.org/download/1893descriptiongendesmonn/1893descriptiongendesmonn-Access_djvu.txt'
+          }
+          def download(item):
+              name,url=item
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=60) as response:
+                      data=response.read();ctype=response.headers.get('Content-Type','');print('SOURCE',name,ctype,len(data),flush=True)
+                  (out/name).write_bytes(data)
+                  if 'json' in ctype: print(data[:16000].decode(errors='replace'),flush=True)
+              except Exception as e: print('ECHEC',name,str(e),flush=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=7) as pool:list(pool.map(download,urls.items()))
       - uses: actions/upload-artifact@v4
         with:
-          name: sources-belfort-volumes
+          name: sources-belfort-probes
           path: sources/
           retention-days: 7
